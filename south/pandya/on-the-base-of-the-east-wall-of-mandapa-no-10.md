@@ -1,0 +1,9 @@
++++
+title = "On the base of the east wall of mandapa (No. 10)"
+unicode_script = "devanagari"
++++
+
+- **Pramāṇa:** [`inp.epigraphy.south.pandya.on-the-base-of-the-east-wall-of-mandapa-no-10`](https://indike.org/pramana/inp.epigraphy.south.pandya.on-the-base-of-the-east-wall-of-mandapa-no-10) · **Language:** `ta`
+- **Published edition:** [No. 8 — On the base of the east wall of maṇḍapa](/epigraphy_corpora/tas/v06/no_008_on_the_base_of_the_east_wall_of_ma_apa/)
+
+<div class="js_include" url="/epigraphy_corpora/tas/v06/no_008_on_the_base_of_the_east_wall_of_ma_apa" newLevelForH1="2"></div>

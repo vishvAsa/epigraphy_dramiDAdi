@@ -1,0 +1,17 @@
++++
+title = "Nāṅgupaṭṭi (Maḍattukkōyil) donative of the time of Māṟavarman Sundarapāṇḍya I"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.south.pandya.nangupatti-madattukkoyil-donative-of-the-time-of-maravarman`](https://indike.org/pramana/inp.epigraphy.south.pandya.nangupatti-madattukkoyil-donative-of-the-time-of-maravarman) · **Language:** `ta` · **Date:** 1229
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+⟨१⟩ स्वस्तिश्री क्[ऒमाऱपऩ्]मराऩ तिरिपुवऩच्चक्करवत्तिकळ् चॊणाटु वऴङ्कियरुळिय श्री- ⟨२⟩ चुन्तरपाण्टिय तेवऱ्क्कु याण्टु १३ वतु मेष नायऱ्ऱु पूर्वपक्षत्तु पतिनालान्तिय- ⟨३⟩ [तियु] चत्तमियुम् चनिक्किऴमैयुम् पॆऱ्ऱ उत्तिरत्तु नाळ् इरट्टपाटिकॊण्ट चो[ळ] वळ- ⟨४⟩ ऩाट्टु उऱतूर् कूऱ्ऱत्तु [व]टको नाट्टु उटैयार् तिरुप्पॆरुमाऩाण्ट नायनार् चित्तिरै ⟨५⟩ •••तिरुनाळ् •••आवुटैयारैयुम् नाच्चियारैयुम् [ति]रुक्काप्पु नाळ् चात्ति ऎऴु- ⟨६⟩ ••••••••••••नाट्टु पॆरुवायि नाट्टु •••प्पूर् उटैयार् तिरुवकत्ती- ⟨७⟩ चुरमुटैय नायऩार् कोयिल् तेवरटियारिल् अऴकियनाच्चि पिळ्ळाण्टाराऩ तिरुवॆणाऴिकै ⟨८⟩ माणिक्क कूत्तन् इत्तन्मम् इऩक्कु वेणुमॆन्ऱु चॆयकटवपटिक्कु आतिचण्टेचुरतेवर् कन्- ⟨९⟩ मिकळ् कैयिल् नीर्वात्तु तिरुक्काप्पु नाण् चात्ति ऎऴुन्तरुळ वेण्टुमॆऩ्ऱु चन्तिरातित्तवऱ् चॆल्लक् क- ⟨१०⟩ टवताक[प्] पण्टारत्तु ऒटुक्कु कॊण्ट काचु १००० इक्काचु आयिरमुम् ची पण्टारत्ते ऒटुक्कु कॊण्टु इ- ⟨११⟩ तिरुकाप्पु नाणुक्कु पॊन् ऎट्टु मावुम् तिरुमन्तिरकॊटियुम् तिरुविळक्कॆण्णैयुम् तिरुमुन् वऴङ्- ⟨१२⟩ क पाक्कु वॆऱ्ऱिलैयुम् तिरुक्काप्पु नाण् चात्तवुम् परप्पवुम् पुण्णियाक अरिचि उळ्ळिट्ट अरि- ⟨१३⟩ चिक् कुऱुणि नानाऴि आक अटिक्कीऴ्परप्पुम् नॆल् कुऱुणियुम् अमुतुपटि अरिचि तूणि नाऴियुम् कऱिय- ⟨१४⟩ मुतु उळ्ळिट्ट विञ्चऩङ्कळुम् चात्तियरुळत् तिरुमेल् पूच्चुम् चॆङ्कऴिनीर् तिरुप्पळित्ताममुम् इ[प्*]पटियाल् वन्तऩ ⟨१५⟩ चीपण्टारत्ते इट्टु इत्तन्मम् इवऱ्क्कु चन्तिरातित्तवऱ् चॆल्लक्कटवताक इप्पटि ⟨१६⟩ चम्मतित्तु इक्काचु आइरमुम् चीपण्टारत्तु ऒटुक्कु कॊण्टु कल्वॆट्टिक्कुटुत्तोम् अऴकिय- ⟨१७⟩ नाच्चि पिळ्ळाण्टाळाऩ तिरुवॆणाऴिकै माणिक्कत्तुक्कु आतिचण्टेचुवरते[व]र् कन्मिकळोम् §
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
+⟨1⟩ svastiśrī k[Omāṟapaṉ]marāṉa tiripuvaṉaccakkaravattikaḷ cOṇāṭu vaḻaṅkiyaruḷiya śrī- ⟨2⟩ cuntarapāṇṭiya tēvaṟkku yāṇṭu 13 vatu mēṣa nāyaṟṟu pūrvapakṣattu patinālāntiya- ⟨3⟩ [tiyu] cattamiyum canikkiḻamaiyum peṟṟa Uttirattu nāḷ Iraṭṭapāṭikoṇṭa cō[ḷa] vaḷa- ⟨4⟩ ṉāṭṭu Uṟatūr kūṟṟattu [va]ṭakō nāṭṭu Uṭaiyār tirupperumāṉāṇṭa nāyanār cittirai ⟨5⟩ •••tirunāḷ •••āvuṭaiyāraiyum nācciyāraiyum [ti]rukkāppu nāḷ cātti Eḻu- ⟨6⟩ ••••••••••••nāṭṭu peruvāyi nāṭṭu •••ppūr Uṭaiyār tiruvakattī- ⟨7⟩ curamuṭaiya nāyaṉār kōyil tēvaraṭiyāril Aḻakiyanācci piḷḷāṇṭārāṉa tiruveṇāḻikai ⟨8⟩ māṇikka kūttan Ittanmam Iṉakku vēṇumenṟu ceyakaṭavapaṭikku Āticaṇṭēcuratēvar kan- ⟨9⟩ mikaḷ kaiyil nīrvāttu tirukkāppu nāṇ cātti Eḻuntaruḷa vēṇṭumeṉṟu cantirātittavaṟ cellak ka- ⟨10⟩ ṭavatāka[p] paṇṭārattu Oṭukku koṇṭa kācu 1000 Ikkācu Āyiramum cī paṇṭārattē Oṭukku koṇṭu I- ⟨11⟩ tirukāppu nāṇukku pon Eṭṭu māvum tirumantirakoṭiyum tiruviḷakkeṇṇaiyum tirumun vaḻaṅ- ⟨12⟩ ka pākku veṟṟilaiyum tirukkāppu nāṇ cāttavum parappavum puṇṇiyāka Arici Uḷḷiṭṭa Ari- ⟨13⟩ cik kuṟuṇi nānāḻi Āka Aṭikkīḻparappum nel kuṟuṇiyum Amutupaṭi Arici tūṇi nāḻiyum kaṟiya- ⟨14⟩ mutu Uḷḷiṭṭa viñcaṉaṅkaḷum cāttiyaruḷat tirumēl pūccum ceṅkaḻinīr tiruppaḷittāmamum I[p*]paṭiyāl vantaṉa ⟨15⟩ cīpaṇṭārattē Iṭṭu Ittanmam Ivaṟkku cantirātittavaṟ cellakkaṭavatāka Ippaṭi ⟨16⟩ cammatittu Ikkācu Āiramum cīpaṇṭārattu Oṭukku koṇṭu kalveṭṭikkuṭuttōm Aḻakiya- ⟨17⟩ nācci piḷḷāṇṭāḷāṉa tiruveṇāḻikai māṇikkattukku Āticaṇṭēcuvaratē[va]r kanmikaḷōm §
+</details>

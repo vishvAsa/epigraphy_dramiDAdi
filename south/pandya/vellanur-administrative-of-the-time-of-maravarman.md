@@ -1,0 +1,17 @@
++++
+title = "Veḷḷanūr administrative of the time of Māṟavarman Sundarapāṇḍya I"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.south.pandya.vellanur-administrative-of-the-time-of-maravarman`](https://indike.org/pramana/inp.epigraphy.south.pandya.vellanur-administrative-of-the-time-of-maravarman) · **Language:** `ta` · **Date:** 1239
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+⟨१⟩ माऱपऩ्मराऩ तिरिपुवऩ चक्करवत्तिकळ् चोणा- ⟨२⟩ टु वऴङ्किय[रुळि] चुन्तरपाण्टिय तेवऱ्कु याण्टु ⟨३⟩ २३ वतु चॆयचिङ्ककुल काल वळनाट्टुत् तॆऩ्वायिल् नाट्टु [वॆ]ळ्ळै नल्लूर् ऊरायिचैन्त ऊरॊम् ⟨४⟩ [ऎङ्कळ्] नायऩार् तिरुवकत्तीश्वर मुटै[य] नायऩार् चित्तिरै चित्तिरैत्तिरुनाळ् ऎऴुन्तरुळुविक्कक् कटवोमाकत् तिरुक्कै मल- ⟨५⟩ रिल् नीर् वार्त्तु नाङ्कळ् निच्चयित्तपटि पिळ्ळैयार् विऴा इक्- ⟨६⟩ कोयिल् ताऩत्तार् ऎऴुन्तरुळिविक्कक् कटवोमाकवुम् इरण्- ⟨७⟩ टान्तिरुनाळ् चॆम्पियऩ् तॆऩ्करैनाट्टु विऴुप्परैयर् रटैवि- ⟨८⟩ लुळ्ळारुम् चॆयङ्कॊण्ट वेळार् रटैविलुळ्ळारुम् मॆऴुन्तरु- ⟨९⟩ ळिविक्कक् कटवोमाकवुम् मूऩ्ऱान् तिरुनाळ् कुलोत्तुङ्क वे[ळा] ⟨१०⟩ र् अटैविलुळ्ळारुम् मुटिकॊण्ट वेळाऩटैविलुळ्ळारुम् मॆ- ⟨११⟩ ऴुन्तरुळिविक्क कटवोमाकवु नाऩ्काम् तिरुनाळ् चॆयङ्कॊण्ट क्क •••••••••• ⟨१२⟩ • • ऩटै •••वेळाऩटैविल् उळ्ळा •••••••••• ⟨१३⟩ • म्पिय •••• य •••••••••• ⟨१४⟩ [किऴव] •••वेळा •••विऴुतवेळार् अटैविलुळ्ळार् ⟨१५⟩ ऎऴुन्तरुळिविप्पोमाकवुम् आऱान् तिरुनाळ् इराच कॆम्पीर वेळार् अटैविल् ⟨१६⟩ उळ्ळारुम् तॆ[ऩ्]करैनाट्टु वेळा •••• रिटैयिल् उळ्ळारुम् ऎऴुन्तरुळिवि •••••• ⟨१७⟩ •••••••••• रटैवि ••••••••••••••••••••••••• ⟨१८⟩ [प्पॊमाकवुम्] ऩ् •••ऩाट्टु कणक्कु मत्तियत्तऩ् मातवऩ् [तिरुवाऴु] ⟨१९⟩ म् मुटैयारिर् •••यचोऴ •••वायल् नाट्टु मूवेन्त वॆळ्ळार्रुळ् [इ]ट्टा- ⟨२०⟩ र् तिरुक्काय •••ऩ् ऎऴुन्तरुळिविक्क कटवोमाकवुम् तिरुवॆऴुच् • • मुटि ⟨२१⟩ कॊण्ट चोऴनाटाऴ्वा •••रुळि •••••••••••••••••••••••••••••••••••••••••• ⟨२२⟩ ••••••••••••••••••••• ⟨२३⟩ यरुळिवित्तु •••••••••• ⟨२४⟩ र् पुलाप्पुऱम् ••••••••••••••••••••••••••••••••••••••••••••• ⟨२५⟩ कवुम् तिरुप्प ••••••••••
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
+⟨1⟩ māṟapaṉmarāṉa tiripuvaṉa cakkaravattikaḷ cōṇā- ⟨2⟩ ṭu vaḻaṅkiya[ruḷi] cuntarapāṇṭiya tēvaṟku yāṇṭu ⟨3⟩ 23 vatu ceyaciṅkakula kāla vaḷanāṭṭut teṉvāyil nāṭṭu [ve]ḷḷai nallūr Ūrāyicainta ŪrOm ⟨4⟩ [eṅkaḷ] nāyaṉār tiruvakattīśvara muṭai[ya] nāyaṉār cittirai cittiraittirunāḷ Eḻuntaruḷuvikkak kaṭavōmākat tirukkai mala- ⟨5⟩ ril nīr vārttu nāṅkaḷ niccayittapaṭi piḷḷaiyār viḻā Ik- ⟨6⟩ kōyil tāṉattār Eḻuntaruḷivikkak kaṭavōmākavum Iraṇ- ⟨7⟩ ṭāntirunāḷ cempiyaṉ teṉkaraināṭṭu viḻupparaiyar raṭaivi- ⟨8⟩ luḷḷārum ceyaṅkoṇṭa vēḷār raṭaiviluḷḷārum meḻuntaru- ⟨9⟩ ḷivikkak kaṭavōmākavum mūṉṟān tirunāḷ kulōttuṅka vē[ḷā] ⟨10⟩ r Aṭaiviluḷḷārum muṭikoṇṭa vēḷāṉaṭaiviluḷḷārum me- ⟨11⟩ ḻuntaruḷivikka kaṭavōmākavu nāṉkām tirunāḷ ceyaṅkoṇṭa kka •••••••••• ⟨12⟩ • • ṉaṭai •••vēḷāṉaṭaivil Uḷḷā •••••••••• ⟨13⟩ • mpiya •••• ya •••••••••• ⟨14⟩ [kiḻava] •••vēḷā •••viḻutavēḷār Aṭaiviluḷḷār ⟨15⟩ Eḻuntaruḷivippōmākavum Āṟān tirunāḷ Irāca kempīra vēḷār Aṭaivil ⟨16⟩ Uḷḷārum te[ṉ]karaināṭṭu vēḷā •••• riṭaiyil Uḷḷārum Eḻuntaruḷivi •••••• ⟨17⟩ •••••••••• raṭaivi ••••••••••••••••••••••••• ⟨18⟩ [ppomākavum] ṉ •••ṉāṭṭu kaṇakku mattiyattaṉ mātavaṉ [tiruvāḻu] ⟨19⟩ m muṭaiyārir •••yacōḻa •••vāyal nāṭṭu mūvēnta veḷḷārruḷ [i]ṭṭā- ⟨20⟩ r tirukkāya •••ṉ Eḻuntaruḷivikka kaṭavōmākavum tiruveḻuc • • muṭi ⟨21⟩ koṇṭa cōḻanāṭāḻvā •••ruḷi •••••••••••••••••••••••••••••••••••••••••• ⟨22⟩ ••••••••••••••••••••• ⟨23⟩ yaruḷivittu •••••••••• ⟨24⟩ r pulāppuṟam ••••••••••••••••••••••••••••••••••••••••••••• ⟨25⟩ kavum tiruppa ••••••••••
+</details>

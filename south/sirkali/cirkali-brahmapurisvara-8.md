@@ -1,0 +1,45 @@
++++
+title = "Cīrkāḻi, Brahmapurīśvara, time of Rājarāja, year 10"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.south.sirkali.cirkali-brahmapurisvara-8`](https://indike.org/pramana/inp.epigraphy.south.sirkali.cirkali-brahmapurisvara-8) · **Language:** `ta` · **Date:** 994
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+[…]
+
+लुम् पटि आळुटैय-नायऩाऱ्कु विरुतु-राय-पयङ्कर-वळ-नाट्टु नाक-मङ्कलत्तु इटैयूर्-आऩ जयङ्-कॊण्ट-चोऴ-नल्लूरिलुम् मतट्टै-य्-आऩ तॆऩ्-चात्तङ्-कुटियिलुम् तिरु-नामत्तु-क्-काणि-य्-आऩ ऩिलम् उटैयार् तिरु-त्-तोणि-पुरम्-उटैयाऱ्कुम् उटैयार् तिरु-क्-कॊटिक्का-उटैयाऱ्क्कुम् तेव-ताऩमुम् तिऱ-प्-पुमाकैयालै इन्-निलम् इवर् माऱि तेव-ताऩम् आकवुम् […] काणि माऱिऩ निलत्तुक्कुम् उटैयार् तिरु-त्-तोणि-पुरम्-उटैयाऱ्क्कु मेल्-आऱ्ऱूर्-आऩ क्षत्रिय-चिकामणि-चरुप्पेति-मङ्कलत्तु-प् पिरिन्त विक्किरम-चोऴ-मरुतूरिल् तेव-ताऩम्-आऩ निल माऱि आळुटैय-नायऩार्क्कु दॆवताऩम्-आक इट्ट निलम् ऐ-वेलिक्कुम् तलै-माऱु तिरुवालि-य्-आऩ मु-म्-मुटि-चोऴ-च्-चरुप्पेति-मङ्कलत्तु-प् पऴण्तिऱप्पिल् तेव-ताऩम्-आऩ निलत्तु उटैयार् तिरु-त्-तोणि-पुरम्-उटैयार् तिरु-नामत्तु-क् का
+
+णि-य्-आऩ निलम् इरु-पत्त्’ आऱे इरण्टु मावुम् पत्त्-आवतु मुतल् तेव-ताऩत्तु माऱि इऩ्-ऩायऩाऱ्कु तेव-तानम्-आक इट्टु प्रसातञ् चॆय्त्-अरुळिऩ चॆय्युम् पटि वऩ्तत्तु चॆय्युम् पटि-प् पटिये इऩ्-ऩिलम् इरु-पत्त्’ आऱे इरण्टु मावुम् तेव-ताऩम्-आक व्-इट्टु-क् कुटुक्क-प् पण्णुवते इप्-पटि-च् चॊल्लुवतु . चेति-कुल-रायर्क्कु-च् चॊल्लुम् पटि उटैयार् तिरु-त्-तोणि-पुरम्-उटैयाऱ्कु विरित-राय-पयङ्कर-वळनाट्टिल् तेव-ताऩम्-आऩ ऩिलत्तु चेर्व्-इल्लात निल माऱि इऩ्-ऩिलत्तुक्कु-त् तलै-माऱु इटुकिऱ निलत्तुक्क्’ उटल्-आक तिरुवालि-य्-आऩ मु-म्-मुटि-चोऴ-च्-चरु-प्-पेति-मङ्कलत्तु-त् तिऱप्पिल् इऩ्-ऩायऩार् तिरु-नामत्तु-क् काणि-य्-आऩ निलम् पतिऩ् ऒऩ्ऱ्’ अरैये मुऩ्ऱु मा-क्-काणि मुन्तिरिकै-च् चिऩ्ऩमुम् पत्त्-आवतु मुतल् तेव-ताऩम्-आक इट्टु प्रसातञ् चॆय्त्-अरुळिऩ तिरु-मुक
+
+पॊऩत्तु इऩ्-ऩिलम् तेव-ताऩम्-आक विट्टु-क् कुटुक्क-प् पण्णुवते इप्-पटि चॊल्लुवते .. कऩक-रायर्क्कु-च् चॊल्लुम् पटि उटैयार् तिरु-त्-तोणि-पुरम्-उटैयाऱ्कु विरुतराय-पयङ्कर-वळनाट्टु-त् तेव-ताऩम्-आऩ ऊर्कळिल् चेर्व्-अल्लामै माऱिऩ ऊर्कळुक्कु-त् तलै-माऱु राजातिराय-वळऩाट्टु वट-काविरि-नल्लूर्-आऩ ऎतिरिलि-चोऴऩ्मण-कुटियिल् तिऱप्पु निलम् पत्ते मुऩ्ऱु मा-क्-काणि मुन्तिरिकै-क् कीऴ् अऱु मा वरैयुम् पत्त्-आवतु मुतल् तेव-ताऩम्-आक इट्टु प्रसातञ् चॆय्त्-अरुळिऩ तिरुचकम् पॊऩत्तु तिरु-मुक-प् पटिये इऩ्-ऩिलम् तेव-ताऩम्-आक व्-इट्टु-क् कुटुक्क-प् पण्णुवते इप्-पटि चॊल्लुवतु . तिरि-पुवऩ-च्-चक्कर-वर्कळ् श्री-इराजराज-तेवऱ्कु याण्टु पत्त्-आवतु इराजाधिराज-वळऩाट्टु-त् तिरु-क्-कऴुमल-नाट्टु-त् तिरु-क्-कऴुमलत्तु उटैयार् तिरु-त्-तोणि-पुरम्-उटैयार् को
+
+यिल् आति-चण्टेश्वरर् तिरु-व्-अरुळाल् इऩ्-ऩायऩार् कोयिल् श्री-माहॆश्वर-क्-कण्काणि चॆय्वार्कळुम् ची-कारियम् चॆय्वाऩुम् तेवकऩ्मि कोयिल्-कणक्कऩुम् इव्व्-अऩैवोम् इऩ्-ऩायऩार् तेव-ताऩम् वट-काविरि-नल्लूर्-आऩ ऎतिरिलि-चोऴऩ्-मण-क्-कुटि-क् कुटि-मक्कळुक्कु इऱुक्क निच्चयित्तु-क् काणि य्-इट्टु-क् कुटुत्त परिच्’ आवतु इऩ्-ऩायऩाऱ्कु विरित-राय-पयङ्कर-वळ-नाट्टु तेव-ताऩम्-आऩ निलत्तु-च् चेर्व्-अल्लामैयिल् माऱि पऱ्ऱुक्कु ऒक्क-तेव-ताऩम् इटुकिऱ निलत्तुक्कु ऒऩ्पत्-आवतु नाळ् मु-ऩ्-ऩूऱ्ऱु ऐम्-पतिन् आऱु इट्ट निणैप्पिऩ् पटि मलैय-प्-पिय-रायरै-प् पऱ्ऱु माऱि इव्व्-ऊरिल् तेव-ताऩम् इट्ट निलम् १० ३ १/८० १/३२०+ किऴ् १/४ १/८० १/२ इऩ्-ऩिलम् पत्ते मुऩ्ऱु मा-क्-काणि मुऩ्तिरिकै-क् किऴ् अऱु मा व्-अरैयुम् पत्त्-आवतु कार् मुतल्
+
+कटमै य्-इरुक्कुम् इटत्तु मुऩ्पु इव्व्-ऊरिल् इऩ्-ऩायऩाऱ्कु तेव-ताऩम्-आऩ निलम् आऱ्’ अरै वेलिक्कुम् कटमै कॊळ्ळुम् पटिक्कु इवर्कळुक्कु कुटुत्त कटै-प् पटि-प् पटिये वेलि ऒऩ्ऱुक्कु नूऱ्ऱु इरु-पतिऩ् कलम्-आक वन्त नॆल्लु इरुक्कवुम् इरुक्कुम् इटत्तु नाट्टुक्कु इट्ट निणैप्पुम् अकमुम् पॆऱवुम् ऒट्टु-प् पटि नॆल् कलत्तु-क् कुऱुणि ना-ऩाऴि-य्-आक वन्त नॆल्लु तरविटुपूरिति-य्-आक निक्कवुम् निक्कि निऩ्ऱ नॆल्लुक्कु तलैयक-प् पटि काचु इटवुम् कुटिमै-प् पॊत्तक-प् पटि वेलि ऒऩ्ऱुक्कु इरु-कलम्-आक वऩ्त नॆल्लु-त् तरविटुपूरिट्टऩे कूट्टि-क्-कै विलै-प् पटि काचु इटवुम् अरै नाऴि कोयिऱ् पॆऱु इऱुक्क-क् कटवर्कळ् आकवुम् मऱ्ऱु ऒऩ्ऱुम् कटवत्-अल्लात्-अत्’ आकवुम् इऩ्-ऩिलम् १० ३ १/८० १/३२०+ किऴ् १/४ १/८० १/२ रयुम् मुऩ्पु इव्व्-ऊरिल् तेव-ताऩम्-आऩ निलम् ६ १/२ वेलियुम्
+
+-आक निलम् १० ६ १/२ ३ १/८० १/३२०+ किऴ् १/४ १/८० १/२ क्कुम् इप्-पटिये चऩ्तिरातित्त-वऱ् इरुक्क-क् कटवर्कळ्-आक-क् कल्वॆट्टि-क् कुटुत्तोम् उटैयार् तिरु-त्-तोणि-पुरम्-उटैयार् कोयिल् आति-चण्टेश्वर-तेवऱ् तिरु-व्-अरुळाल् इन्-ऩायऩार् कोयिल् श्री-माहॆश्वर-क्-कण्काणि चॆय्वार्कळुम् चि-कारियम् चॆय्वाऩुम् तेवकऩ्मि कोयिऱ्-कणक्कऩुम् इव्व्-अणैवोम् इप्-पटिक्कु इवै कोयिऱ्-कणक्कु विराणम्-उटैयाऩ् ऎऴुत्तु इप्-पटिक्कु इवै कोयिऱ्-कणक्कु-त् तिरुनिऩ्ऱ-ऊर्-उटैयाऩ् ऎऴुत्तु इप्-पटिक्कु इवै कोयिल् कणक्कु पुङ्कूर्-उटैयाऩ् ऎऴुत्तु इप्-पटिक्कु इवै कॊयिल् कणक्कु तालूर्-उटैयाऩ् ऎऴुत्तु इप्-पटिक्कु इवै कन्मि नाऱ्पत्त्-ऎण्-ण्-आयिर-पट्टन् कणक्कु पॊऱ्-कोयिल्-पट्टऩ् ऎऴुत्तु इप्-पटिक्कु इवै तेवकऩ्मि मुटिवऴङ्कु-चोऴ-पट्टऩ् ऎऴुत्तु
+
+इप्-पटिक्कु इवै चि-माहॆश्वर-कण्काणि-क् कणक्कु कणिच्चै-प्-पाक्कम्-उटैयाऩ् ऎऴुत्तु .
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
+[…]
+
+lum paṭi Āḷuṭaiya-nāyaṉāṟku virutu-rāya-payaṅkara-vaḷa-nāṭṭu nāka-maṅkalattu Iṭaiyūr-āṉa jayaṅ-koṇṭa-cōḻa-nallūrilum mataṭṭai-y-āṉa teṉ-cāttaṅ-kuṭiyilum tiru-nāmattu-k-kāṇi-y-āṉa ṉilam Uṭaiyār tiru-t-tōṇi-puram-uṭaiyāṟkum Uṭaiyār tiru-k-koṭikkā-Uṭaiyāṟkkum tēva-tāṉamum tiṟa-p-pumākaiyālai In-nilam Ivar māṟi tēva-tāṉam ākavum […] kāṇi māṟiṉa nilattukkum Uṭaiyār tiru-t-tōṇi-puram-uṭaiyāṟkku mēl-āṟṟūr-āṉa kṣatriya-cikāmaṇi-caruppēti-maṅkalattu-p pirinta vikkirama-cōḻa-marutūril tēva-tāṉam-āṉa nila māṟi Āḷuṭaiya-nāyaṉārkku devatāṉam-āka Iṭṭa nilam Ai-vēlikkum talai-māṟu tiruvāli-y-āṉa mu-m-muṭi-cōḻa-c-caruppēti-maṅkalattu-p paḻaṇtiṟappil tēva-tāṉam-āṉa nilattu Uṭaiyār tiru-t-tōṇi-puram-uṭaiyār tiru-nāmattu-k kā
+
+ṇi-y-āṉa nilam Iru-patt' āṟē Iraṇṭu māvum patt-āvatu mutal tēva-tāṉattu māṟi Iṉ-ṉāyaṉāṟku tēva-tānam-āka Iṭṭu prasātañ ceyt-aruḷiṉa ceyyum paṭi vaṉtattu ceyyum paṭi-p paṭiyē Iṉ-ṉilam Iru-patt' āṟē Iraṇṭu māvum tēva-tāṉam-āka v-iṭṭu-k kuṭukka-p paṇṇuvatē Ip-paṭi-c colluvatu . cēti-kula-rāyarkku-c collum paṭi Uṭaiyār tiru-t-tōṇi-puram-uṭaiyāṟku virita-rāya-payaṅkara-vaḷanāṭṭil tēva-tāṉam-āṉa ṉilattu cērv-illāta nila māṟi Iṉ-ṉilattukku-t talai-māṟu Iṭukiṟa nilattukk' uṭal-āka tiruvāli-y-āṉa mu-m-muṭi-cōḻa-c-caru-p-pēti-maṅkalattu-t tiṟappil Iṉ-ṉāyaṉār tiru-nāmattu-k kāṇi-y-āṉa nilam patiṉ Oṉṟ' araiyē muṉṟu mā-k-kāṇi muntirikai-c ciṉṉamum patt-āvatu mutal tēva-tāṉam-āka Iṭṭu prasātañ ceyt-aruḷiṉa tiru-muka
+
+poṉattu Iṉ-ṉilam tēva-tāṉam-āka viṭṭu-k kuṭukka-p paṇṇuvatē Ip-paṭi colluvatē .. kaṉaka-rāyarkku-c collum paṭi Uṭaiyār tiru-t-tōṇi-puram-uṭaiyāṟku virutarāya-payaṅkara-vaḷanāṭṭu-t tēva-tāṉam-āṉa Ūrkaḷil cērv-allāmai māṟiṉa Ūrkaḷukku-t talai-māṟu rājātirāya-vaḷaṉāṭṭu vaṭa-kāviri-nallūr-āṉa Etirili-cōḻaṉmaṇa-kuṭiyil tiṟappu nilam pattē muṉṟu mā-k-kāṇi muntirikai-k kīḻ aṟu mā varaiyum patt-āvatu mutal tēva-tāṉam-āka Iṭṭu prasātañ ceyt-aruḷiṉa tirucakam poṉattu tiru-muka-p paṭiyē Iṉ-ṉilam tēva-tāṉam-āka v-iṭṭu-k kuṭukka-p paṇṇuvatē Ip-paṭi colluvatu . tiri-puvaṉa-c-cakkara-varkaḷ śrī-Irājarāja-tēvaṟku yāṇṭu patt-āvatu Irājādhirāja-vaḷaṉāṭṭu-t tiru-k-kaḻumala-nāṭṭu-t tiru-k-kaḻumalattu Uṭaiyār tiru-t-tōṇi-puram-uṭaiyār kō
+
+yil Āti-caṇṭēśvarar tiru-v-aruḷāl Iṉ-ṉāyaṉār kōyil śrī-māheśvara-k-kaṇkāṇi ceyvārkaḷum cī-kāriyam ceyvāṉum tēvakaṉmi kōyil-kaṇakkaṉum Ivv-aṉaivōm Iṉ-ṉāyaṉār tēva-tāṉam vaṭa-kāviri-nallūr-āṉa Etirili-cōḻaṉ-maṇa-k-kuṭi-k kuṭi-makkaḷukku Iṟukka niccayittu-k kāṇi y-iṭṭu-k kuṭutta paric' āvatu Iṉ-ṉāyaṉāṟku virita-rāya-payaṅkara-vaḷa-nāṭṭu tēva-tāṉam-āṉa nilattu-c cērv-allāmaiyil māṟi paṟṟukku Okka-tēva-tāṉam iṭukiṟa nilattukku Oṉpat-āvatu nāḷ mu-ṉ-ṉūṟṟu Aim-patin āṟu Iṭṭa niṇaippiṉ paṭi malaiya-p-piya-rāyarai-p paṟṟu māṟi Ivv-ūril tēva-tāṉam iṭṭa nilam 10 3 1/80 1/320+ kiḻ 1/4 1/80 1/2 Iṉ-ṉilam pattē muṉṟu mā-k-kāṇi muṉtirikai-k kiḻ aṟu mā v-araiyum patt-āvatu kār mutal
+
+kaṭamai y-irukkum iṭattu muṉpu Ivv-ūril Iṉ-ṉāyaṉāṟku tēva-tāṉam-āṉa nilam āṟ' arai vēlikkum kaṭamai koḷḷum paṭikku Ivarkaḷukku kuṭutta kaṭai-p paṭi-p paṭiyē vēli Oṉṟukku nūṟṟu Iru-patiṉ kalam-āka vanta nellu Irukkavum Irukkum iṭattu nāṭṭukku Iṭṭa niṇaippum Akamum peṟavum Oṭṭu-p paṭi nel kalattu-k kuṟuṇi nā-ṉāḻi-y-āka vanta nellu taraviṭupūriti-y-āka nikkavum nikki niṉṟa nellukku talaiyaka-p paṭi kācu Iṭavum kuṭimai-p pottaka-p paṭi vēli Oṉṟukku Iru-kalam-āka vaṉta nellu-t taraviṭupūriṭṭaṉē kūṭṭi-k-kai vilai-p paṭi kācu Iṭavum arai nāḻi kōyiṟ peṟu Iṟukka-k kaṭavarkaḷ ākavum maṟṟu Oṉṟum kaṭavat-allāt-at' ākavum Iṉ-ṉilam 10 3 1/80 1/320+ kiḻ 1/4 1/80 1/2 rayum muṉpu Ivv-ūril tēva-tāṉam-āṉa nilam 6 1/2 vēliyum
+
+-āka nilam 10 6 1/2 3 1/80 1/320+ kiḻ 1/4 1/80 1/2 kkum Ip-paṭiyē caṉtirātitta-vaṟ Irukka-k kaṭavarkaḷ-āka-k kalveṭṭi-k kuṭuttōm Uṭaiyār tiru-t-tōṇi-puram-uṭaiyār kōyil Āti-caṇṭēśvara-tēvaṟ tiru-v-aruḷāl In-ṉāyaṉār kōyil śrī-māheśvara-k-kaṇkāṇi ceyvārkaḷum ci-kāriyam ceyvāṉum tēvakaṉmi kōyiṟ-kaṇakkaṉum Ivv-aṇaivōm Ip-paṭikku Ivai kōyiṟ-kaṇakku virāṇam-uṭaiyāṉ Eḻuttu Ip-paṭikku Ivai kōyiṟ-kaṇakku-t tiruniṉṟa-Ūr-uṭaiyāṉ Eḻuttu Ip-paṭikku Ivai kōyil kaṇakku puṅkūr-uṭaiyāṉ Eḻuttu Ip-paṭikku Ivai koyil kaṇakku tālūr-uṭaiyāṉ Eḻuttu Ip-paṭikku Ivai kanmi nāṟpatt-eṇ-ṇ-āyira-paṭṭan kaṇakku poṟ-kōyil-paṭṭaṉ Eḻuttu Ip-paṭikku Ivai tēvakaṉmi muṭivaḻaṅku-cōḻa-paṭṭaṉ Eḻuttu
+
+Ip-paṭikku Ivai ci-māheśvara-kaṇkāṇi-k kaṇakku kaṇiccai-p-pākkam-uṭaiyāṉ Eḻuttu .
+</details>

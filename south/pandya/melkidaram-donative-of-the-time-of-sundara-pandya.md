@@ -1,0 +1,17 @@
++++
+title = "Mēlkiḍāram donative of the time of [Sundara-pāṇḍya]"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.south.pandya.melkidaram-donative-of-the-time-of-sundara-pandya`](https://indike.org/pramana/inp.epigraphy.south.pandya.melkidaram-donative-of-the-time-of-sundara-pandya) · **Language:** `ta` · **Date:** 1350
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+⟨१⟩ ••••• श्वरप्पिळ्ळैयाऱ्कुम् [इ]न्नाट्टु तिरुवाप्पनूरा यिचैन्त वूरॊम् चक्करपाणि पूवऩान तॆन्ऩवन् यिटैकुळ नाट्टरैयऩुम् नाण्मालै कूत्तनाऩ अऴकियप्पाण्टिय अरुम्पूर् नाटाळ्वाऩुम् कळ्वऩ्नाण्मालैयाऩ कुलचॆकरच्चॆतियरायऩुम् वॆलवन्तॆवऩाऩ तॆऩ्ऩवऩ् पॆरैयऩुम् उय्यवन्ताऩ् मुत्तनाऩ तॊऩ्ऱियरायम् म • • टै उय्यवन्तानाऩ मायन् मुत्तरैयऩुम् नारायणऩ्तॆवनाऩ करुकुटियरायऩुम् • • माट • • रऩ्परचु • • पाण्टि मुत्तरैयऩ् ••••• ⟨२⟩ •••लावतु इऩ्ऩाट्टु तॆवऩाऩ तॆचप्पुकळ्नल्लूऱ् वळैयिऱ् चुऱ्ऱुम् विऱ्ऱुक्कॊटुत्ततऱ् कॆल्लै कूव्वऩ् किऴॆल्लै करैयक्कुळत्तॆल्लैक्कु मॆऱ्कुन् तॆन्नॆल्लै मिनङ्कुटिन निर्कॊवैक्कु वटक्कुम् मॆलॆल्लै नक्कनॆरियॆल्लैक्कुम् नक्कऩॆरियिऱ्क् कि[ऴ*]क्कण्टरैक्कुम् पॊन्तु वटक्कुम् अरुमुऩै विरक्कॊऩ् वयक्कियुऴुत चॆय्क्कु तॆऩ्वरम्पु पॆऱ्ऱ आयत्तुक्कु • • क्कलॆप्पमङ्क •••आयत्तुक्कुम् काटऩ्ऩॆरि ऎल्लैक्कुम् किऴक्कु वटवॆल्लै काटऩॆरि यॆल्लैकुप् पॊऩ ••••• ⟨३⟩ • • टु काटुम् पटितुऱैयुम्[म्*] मऱ्ऱुमॆप्पॆयऱ्पट्टतु मिऱैयिलि मुऱ्चूट्टाक चन्द्रादित्[य*]वऱ् चॆल्वताकवुम् ऎम्मिलिचैन्त विलैप्पॊरुळुक्कु विलैक्कु विऱ्ऱुप्पॊरुळऱक् कॊण्टु विऱ्ऱु विलैकलञ् चॆय्तु कॊटुत्तॊम् नायऩार् तिरुवऩन्दीश्वरमुटैनायऩार् कॊयिलिल् आदिचण्धेश्वरप्पिळ्ळैयार् तिरुवाप्पाऩूर् [ऊ]रायिचैन्त ऊरॊम् इव्वॆम्पलाल् वन्त कटमै कुटिमै [काणि]क्कै विऩियॊकम् अन्तरायम् ऎच्चॊऱु •••चिल्वरि चॆतारम् तिरुवॆऴुत्तु उकवैओलै मुट्टावाळ् पञ्चुपिलि चन्तिविक्किरमप्पॆऱु कलै ••••• ⟨४⟩ •••ऎम्मिलिचैन्त विलैप्पॊरुळुक्कु विलैक्कुऱ विऱ्ऱु पॊरुळऱक् कॊण्टु विऱ्ऱु विलैप्रमाणम् पण्णिक्कॊटुतोम् तिरुवाप्पऩूर् ऊरायिचन्त ऊरॊम् तिरुवनन्दीमुटैय नयिऩार् कॊयिलिल् आदिचण्ढेश्वरप्पिळ्ळैयाऱ्कु इप्पटिक्किवै • • •••
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
+⟨1⟩ ••••• śvarappiḷḷaiyāṟkum [i]nnāṭṭu tiruvāppanūrā yicainta vūrom cakkarapāṇi pūvaṉāna tenṉavan yiṭaikuḷa nāṭṭaraiyaṉum nāṇmālai kūttanāṉa Aḻakiyappāṇṭiya Arumpūr nāṭāḷvāṉum kaḷvaṉnāṇmālaiyāṉa kulacekaraccetiyarāyaṉum velavantevaṉāṉa teṉṉavaṉ peraiyaṉum Uyyavantāṉ muttanāṉa toṉṟiyarāyam ma • • ṭai Uyyavantānāṉa māyan muttaraiyaṉum nārāyaṇaṉtevanāṉa karukuṭiyarāyaṉum • • māṭa • • raṉparacu • • pāṇṭi muttaraiyaṉ ••••• ⟨2⟩ •••lāvatu Iṉṉāṭṭu tevaṉāṉa tecappukaḷnallūṟ vaḷaiyiṟ cuṟṟum viṟṟukkoṭuttataṟ kellai kūvvaṉ kiḻellai karaiyakkuḷattellaikku meṟkun tennellai minaṅkuṭina nirkovaikku vaṭakkum melellai nakkaneriyellaikkum nakkaṉeriyiṟk ki[ḻa*]kkaṇṭaraikkum pontu vaṭakkum Arumuṉai virakkoṉ vayakkiyuḻuta ceykku teṉvarampu peṟṟa Āyattukku • • kkaleppamaṅka •••āyattukkum kāṭaṉṉeri Ellaikkum kiḻakku vaṭavellai kāṭaṉeri yellaikup poṉa ••••• ⟨3⟩ • • ṭu kāṭum paṭituṟaiyum[m*] maṟṟumeppeyaṟpaṭṭatu miṟaiyili muṟcūṭṭāka candrādit[ya*]vaṟ celvatākavum Emmilicainta vilaipporuḷukku vilaikku viṟṟupporuḷaṟak koṇṭu viṟṟu vilaikalañ ceytu koṭuttom nāyaṉār tiruvaṉandīśvaramuṭaināyaṉār koyilil Ādicaṇdhēśvarappiḷḷaiyār tiruvāppāṉūr [ū]rāyicainta Ūrom Ivvempalāl vanta kaṭamai kuṭimai [kāṇi]kkai viṉiyokam Antarāyam Eccoṟu •••cilvari cetāram tiruveḻuttu Ukavaiōlai muṭṭāvāḷ pañcupili cantivikkiramappeṟu kalai ••••• ⟨4⟩ •••emmilicainta vilaipporuḷukku vilaikkuṟa viṟṟu poruḷaṟak koṇṭu viṟṟu vilaipramāṇam paṇṇikkoṭutōm tiruvāppaṉūr Ūrāyicanta Ūrom tiruvanandīmuṭaiya nayiṉār koyilil Ādicaṇḍhēśvarappiḷḷaiyāṟku Ippaṭikkivai • • •••
+</details>
