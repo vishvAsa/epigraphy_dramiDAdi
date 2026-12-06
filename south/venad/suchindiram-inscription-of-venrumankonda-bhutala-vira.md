@@ -4,6 +4,6 @@ unicode_script = "devanagari"
 +++
 
 - **Pramāṇa:** [`inp.epigraphy.south.venad.suchindiram-inscription-of-venrumankonda-bhutala-vira`](https://indike.org/pramana/inp.epigraphy.south.venad.suchindiram-inscription-of-venrumankonda-bhutala-vira) · **Language:** `ta` · **Date:** 1544
-- **Published edition:** [No. 22 — Suchindiram inscription of Venrumankonda-Bhutala](/epigraphy_corpora/tas/v04/no_022_suchindiram_inscription_of_venrumankonda-bhut/)
+- **Published edition:** [No. 22 — Suchindiram inscription of Venrumankonda-Bhutala](/epigraphy_dramiDAdi/corpora/tas/v04/no_022_suchindiram_inscription_of_venrumankonda-bhut/)
 
-<div class="js_include" url="/epigraphy_corpora/tas/v04/no_022_suchindiram_inscription_of_venrumankonda-bhut" newLevelForH1="2"></div>
+<div class="js_include" url="/epigraphy_dramiDAdi/corpora/tas/v04/no_022_suchindiram_inscription_of_venrumankonda-bhut" newLevelForH1="2"></div>

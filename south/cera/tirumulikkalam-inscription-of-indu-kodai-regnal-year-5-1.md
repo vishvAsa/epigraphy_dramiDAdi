@@ -4,6 +4,6 @@ unicode_script = "devanagari"
 +++
 
 - **Pramāṇa:** [`inp.epigraphy.south.cera.tirumulikkalam-inscription-of-indu-kodai-regnal-year-5-1`](https://indike.org/pramana/inp.epigraphy.south.cera.tirumulikkalam-inscription-of-indu-kodai-regnal-year-5-1) · **Language:** `ta` · **Date:** 975
-- **Published edition:** [No. 48 — Tirumulikkalam inscription of Indu Kodai:](/epigraphy_corpora/tas/v03-1/no_048_tirumulikkalam_inscription_of_indu_kodai/)
+- **Published edition:** [No. 48 — Tirumulikkalam inscription of Indu Kodai:](/epigraphy_dramiDAdi/corpora/tas/v03-1/no_048_tirumulikkalam_inscription_of_indu_kodai/)
 
-<div class="js_include" url="/epigraphy_corpora/tas/v03-1/no_048_tirumulikkalam_inscription_of_indu_kodai" newLevelForH1="2"></div>
+<div class="js_include" url="/epigraphy_dramiDAdi/corpora/tas/v03-1/no_048_tirumulikkalam_inscription_of_indu_kodai" newLevelForH1="2"></div>

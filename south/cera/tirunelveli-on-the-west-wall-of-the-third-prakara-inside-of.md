@@ -4,6 +4,6 @@ unicode_script = "devanagari"
 +++
 
 - **Pramāṇa:** [`inp.epigraphy.south.cera.tirunelveli-on-the-west-wall-of-the-third-prakara-inside-of`](https://indike.org/pramana/inp.epigraphy.south.cera.tirunelveli-on-the-west-wall-of-the-third-prakara-inside-of) · **Language:** `ta`
-- **Published edition:** [No. 24 — Nelliyappar temple inscriptions (Tirunelveli)](/epigraphy_corpora/tas/v09/no_024_nelliyappar_temple_inscriptions_tirunelveli/)
+- **Published edition:** [No. 24 — Nelliyappar temple inscriptions (Tirunelveli)](/epigraphy_dramiDAdi/corpora/tas/v09/no_024_nelliyappar_temple_inscriptions_tirunelveli/)
 
-<div class="js_include" url="/epigraphy_corpora/tas/v09/no_024_nelliyappar_temple_inscriptions_tirunelveli" newLevelForH1="2"></div>
+<div class="js_include" url="/epigraphy_dramiDAdi/corpora/tas/v09/no_024_nelliyappar_temple_inscriptions_tirunelveli" newLevelForH1="2"></div>

@@ -4,6 +4,6 @@ unicode_script = "devanagari"
 +++
 
 - **Pramāṇa:** [`inp.epigraphy.south.varia.tamil-inscriptions-of-alagiyapandiyapuram-balikkal`](https://indike.org/pramana/inp.epigraphy.south.varia.tamil-inscriptions-of-alagiyapandiyapuram-balikkal) · **Language:** `ta` · **Date:** 1689
-- **Published edition:** [No. 25 — Tamil inscriptions of Alagiyapandiyapuram](/epigraphy_corpora/tas/v07-2/no_025_tamil_inscriptions_of_alagiyapandiyapuram/)
+- **Published edition:** [No. 25 — Tamil inscriptions of Alagiyapandiyapuram](/epigraphy_dramiDAdi/corpora/tas/v07-2/no_025_tamil_inscriptions_of_alagiyapandiyapuram/)
 
-<div class="js_include" url="/epigraphy_corpora/tas/v07-2/no_025_tamil_inscriptions_of_alagiyapandiyapuram" newLevelForH1="2"></div>
+<div class="js_include" url="/epigraphy_dramiDAdi/corpora/tas/v07-2/no_025_tamil_inscriptions_of_alagiyapandiyapuram" newLevelForH1="2"></div>
