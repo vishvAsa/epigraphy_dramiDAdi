@@ -1,0 +1,17 @@
++++
+title = "Avanāshi land grant inscription (No. 212)"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.south.coimbatore.avanashi-land-grant-inscription-no-212`](https://indike.org/pramana/inp.epigraphy.south.coimbatore.avanashi-land-grant-inscription-no-212) · **Language:** `ta` · **Date:** 1499
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+[तॆxत्.] ⟨१⟩ •• जयात्भुदैय शालिवाहन शक • • आ- ⟨२⟩ यिरत्तु नाऩूऱ्ऱु इरुपत्तु ऒऩ्ऱुक्कुमॆल् सिद्धार्तति वरुषम् ⟨३⟩ कात्तिकै ø १७नाळ् स्वस्ति समस्तजगदाधिपतियप्पश्रीकै- ⟨४⟩ लासनिवासन् पार्पतिप्राणनातऩ् ऎल्लादेवरवल्- ⟨५⟩ लवन् तॆक्षण वाराणाचि अविऩाचि इलिङ्कऩुक्कु श्री- ⟨६⟩ मऩ् महामण्टलीश्वरन् श्रीविरनञ्चराय उटैयर् ⟨७⟩ स्तिरराज्यम् पण्णि अरुळानिऩ्ऱ कालत्तु नञ्चऱाय उटै- ⟨८⟩ यर् • प्रधा •••तिणैक्कणाम्पैनाट्टु ऎम्मऱ्कालत्तु ⟨९⟩ नन्तकण चॆट्टियार् मकऩ् ऒऩ्ऩक्कळच् चॆट्टियार् धम्मशा- ⟨१०⟩ सनम् पण्णिक्कुटुत्तपटियावतु अवऩाचियिल् कुटिक्किऴ् उटै- ⟨११⟩ यवर् निलत्तिल् उटैयवर् पण्टारत्तुक्कु किऱैयम् पतिनञ्चु पॊ- ⟨१२⟩ ऩ् कुटुत्तु नाम् कॊण्ट निलम् चल्[आ*]कै मुऩ्ऱु इन्त निलम् मु- ⟨१३⟩ ऩ्ऱु चल्[आ*]कैक्कुम् आयिरम् तॆऩ्ऩम् पऴम् पॊट्टु तॊट्ट- ⟨१४⟩ म् पण्णि इन्त तॊट्टत्तिलुण्टाऩ आताय • • ⟨१५⟩ उटैयवर् अङ्काङ्क पॊरुत्तुक्कु नटत्तक्कटवताकवुम् ⟨१६⟩ इन्त धम्मम् वटपरिचारनाट्टु त •• ण्टु • १०० चॆवूर् आण्टि ⟨१७⟩ मक्कळ् कॊऴियाण्टार् चूरियतॆवऩ् मचाऩ् उळ्ळि- ⟨१८⟩ ट्टार् मक्कळ् मक्कळ् चन्ति[रा]तित्तियवरै नटत्तिवर- ⟨१९⟩ क् कटवाराकवुम् इन्त धम्मत्तुक्कु अऴिवु पण्णिऩ- ⟨२०⟩ वऩ् कॆङ्कैक् करैयिल् कॊवैक्कॊऩ्ऱ पाव- ⟨२१⟩ त्तिलॆ पॊकक्कटवाराकवुम् इप्पटि चम्मतित्तु धम्म- ⟨२२⟩ शासनम् पण्णिक्कुटुत्तॆऩ् अविऩाचि इलिङ्कऩुक्कु ⟨२३⟩ ऒऩ्ऩक्कळच्चॆट्टियार् चॆवूर् कवुण्टर्कळ् कॊ- ⟨२४⟩ ऴियाण्टार् चूरियतॆवर् मचाप्पऩ् ऎऴुत्तु अविऩाचि ⟨२५⟩ ••••• यिल् • रैनाट्टु नम्पियार् ऎऴुत्तु आतियर्[ऐ]व- ⟨२६⟩ [न्तार्] ऎऴुत्तु इप्पटिक्कु इन्त चातऩम् ऎऴुतिनमैक्- ⟨२७⟩ कु तिरु अविऩाचियिल् कणक्कु तिम्मैयऩ् ऎऴुत्तु ः || श्री ⟨२८⟩ चॆल्लपिळ्ळै •• ऎऴुत्तु ••• [इलक्कऩ्] ऎऴुत्तु ⟨२९⟩ [आ]रियूर् तिम्मैयऩ् ऎऴुत्तु ॥
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
+[Text.] ⟨1⟩ •• jayātbhudaiya śālivāhana śaka • • Ā- ⟨2⟩ yirattu nāṉūṟṟu Irupattu Oṉṟukkumel siddhārtati varuṣam ⟨3⟩ kāttikai ø 17nāḷ svasti samastajagadādhipatiyappaśrīkai- ⟨4⟩ lāsanivāsan pārpatiprāṇanātaṉ Ellādēvaraval- ⟨5⟩ lavan tekṣaṇa vārāṇāci Aviṉāci Iliṅkaṉukku śrī- ⟨6⟩ maṉ mahāmaṇṭalīśvaran śrīviranañcarāya Uṭaiyar ⟨7⟩ stirarājyam paṇṇi Aruḷāniṉṟa kālattu nañcaṟāya Uṭai- ⟨8⟩ yar • pradhā •••tiṇaikkaṇāmpaināṭṭu Emmaṟkālattu ⟨9⟩ nantakaṇa ceṭṭiyār makaṉ Oṉṉakkaḷac ceṭṭiyār dhammaśā- ⟨10⟩ sanam paṇṇikkuṭuttapaṭiyāvatu Avaṉāciyil kuṭikkiḻ Uṭai- ⟨11⟩ yavar nilattil Uṭaiyavar paṇṭārattukku kiṟaiyam patinañcu po- ⟨12⟩ ṉ kuṭuttu nām koṇṭa nilam cal[ā*]kai muṉṟu Inta nilam mu- ⟨13⟩ ṉṟu cal[ā*]kaikkum Āyiram teṉṉam paḻam poṭṭu toṭṭa- ⟨14⟩ m paṇṇi Inta toṭṭattiluṇṭāṉa Ātāya • • ⟨15⟩ Uṭaiyavar Aṅkāṅka poruttukku naṭattakkaṭavatākavum ⟨16⟩ Inta dhammam vaṭaparicāranāṭṭu ta •• ṇṭu • 100 cevūr Āṇṭi ⟨17⟩ makkaḷ koḻiyāṇṭār cūriyatevaṉ macāṉ Uḷḷi- ⟨18⟩ ṭṭār makkaḷ makkaḷ canti[rā]tittiyavarai naṭattivara- ⟨19⟩ k kaṭavārākavum Inta dhammattukku Aḻivu paṇṇiṉa- ⟨20⟩ vaṉ keṅkaik karaiyil kovaikkoṉṟa pāva- ⟨21⟩ ttile pokakkaṭavārākavum Ippaṭi cammatittu dhamma- ⟨22⟩ śāsanam paṇṇikkuṭutteṉ Aviṉāci Iliṅkaṉukku ⟨23⟩ Oṉṉakkaḷacceṭṭiyār cevūr kavuṇṭarkaḷ ko- ⟨24⟩ ḻiyāṇṭār cūriyatevar macāppaṉ Eḻuttu Aviṉāci ⟨25⟩ ••••• yil • raināṭṭu nampiyār Eḻuttu Ātiyar[ai]va- ⟨26⟩ [ntār] Eḻuttu Ippaṭikku Inta cātaṉam Eḻutinamaik- ⟨27⟩ ku tiru Aviṉāciyil kaṇakku timmaiyaṉ Eḻuttu ḥ || śrī ⟨28⟩ cellapiḷḷai •• Eḻuttu ••• [ilakkaṉ] Eḻuttu ⟨29⟩ [ā]riyūr timmaiyaṉ Eḻuttu [||*]
+</details>

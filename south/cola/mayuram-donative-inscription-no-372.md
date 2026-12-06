@@ -1,0 +1,17 @@
++++
+title = "Māyūram donative inscription (No. 372)"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.south.cola.mayuram-donative-inscription-no-372`](https://indike.org/pramana/inp.epigraphy.south.cola.mayuram-donative-inscription-no-372) · **Language:** `ta` · **Date:** 1229
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+⟨१⟩ स्वस्तिश्री ॥ तिरिपुवऩच्चक्करवत्तिकळ् श्री राजरा- ⟨२⟩ जदेवऱ्कु याण्टु पतिऩ्नालावतु तुलानायऱ्ऱु ⟨३⟩ [अप]रपक्षत्तु त्रितियैयुम् नायऱ्ऱुक्किऴमैयुम् पॆऱ्ऱ ⟨४⟩ रॊहणि नाळ् उटैयार् [ति]रुमैयिलाटुतुऱै उट्[ऐ]- ⟨५⟩ यार् कॊयिलिल् उय्यक्कॊण्टार् वळनाट्टु पॊ- ⟨६⟩ रॊचैक्कुटैयाऩ् अरैयऩ् तिरुवॆकम्पमुटै- ⟨७⟩ याऩ् ऎऴुन्तरुळुवित्त तिरुप्पळ्ळि अऱै नाच्चियार्- ⟨८⟩ क्कु तिरुप्पळ्ळियॆऴुच्चिक् कालत्तु अमुतु चॆ[य्*]तरुळ ब्रह्म ⟨९⟩ देचम् नल्लॊर्पुतुक्कुटियिल् पाला••• तॆव[र्]ति- ⟨१०⟩ रुमयिलाटुतुऱै उटैयानुम् इवऩ्••• क्कल् विलै- ⟨११⟩ कॊण्टु विट्ट चॊऴकुलचुन्तरिव[ति]क्कु किऴक्कु राजॆन्ति- ⟨१२⟩ रचॊऴवा[य्*]क्कालुक्कु वटक्कु ३- [आम्] चतिरत्तु अञ्चॊला- ⟨१३⟩ ऩ् विळाकम् ऎऩ्ऩुम् पॆराल् निलम् व-ऩाल् कुऴि ५००- म् इव्वूर् अटै- ⟨१४⟩ प्पुमुतलिकळुम् मासभैयुम् अन्तरायम् पाट्ट मुट्पट इऱैयि- ⟨१५⟩ लियाक विट्टमैयिल्••••• उटल्कॊण्टु चन्तिरातित्तवरै इऱ्ऱ्[ऐ]- ⟨१६⟩ नाल् मुतल् नाळ् ऒऩ्ऱुक्कु नाऩाऴि अरिचि अरिचि अमुतु चॆ[य्*]तरुळवुम् इच्- ⟨१७⟩ चॊऱ्ऱिलॆ अञ्चॊलारै तिरुप्परियट्टञ् चात्तुङ् कैवित्तार् ⟨१८⟩ ••• नाऴि अरिचि चॊऱुपॆऱवुम् इतु मुप्पतु वट्टत्तु चिवप्पिरा- ⟨१९⟩ मणऱ्कॆ क••• याकवुम् तिरुप्पळ्ळि अऱै वाचल्कावलाय् ⟨२०⟩ निऱ्कुम् तिरु[मॆय्क्]आप्पाऱ्कु नाऴिअरिचिचॊऱु पॆऱवुम् पॊरॊ- ⟨२१⟩ चैक्कुटैयाऩ् तम्पिराऩ् वन्ताऩ् ऎऩ्ऱु तिरुच्चिऩ्ऩम् प- ⟨२२⟩ ••• इक्कॊयिल्•••• णिउटैय चटैयऩाऩ आ- ⟨२३⟩ ••• चॆय्वाऩ्••••• क्कुम् म[यि]लऩाऩ चिकरणवाच्- ⟨२४⟩ ••• ऩुक्कुम् इ••••• च्चॊऱु पॆऱवुम् इप्पटि इऱ्- ⟨२५⟩ [ऱैनाळ्]मुतल् चन्तिरातित्तवरै चॆल्वताक ताऩत्ता- ⟨२६⟩ [रॊमुङ्] कूट निच्चयित्तु तिरुप्पळ्ळियऱै वाचलिल् कल्- ⟨२७⟩ •••••कुटुत्तॆऩ् पॊरॊचैक्कुटैयाऩ् तिरु- ⟨२८⟩ वॆकम्प[म्*]उटैयाऩॆऩ् ||௳
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
+⟨1⟩ svastiśrī [||*] tiripuvaṉaccakkaravattikaḷ śrī rājarā- ⟨2⟩ jadēvaṟku yāṇṭu patiṉnālāvatu tulānāyaṟṟu ⟨3⟩ [apa]rapakṣattu tritiyaiyum nāyaṟṟukkiḻamaiyum peṟṟa ⟨4⟩ rohaṇi nāḷ Uṭaiyār [ti]rumaiyilāṭutuṟai Uṭ[ai]- ⟨5⟩ yār koyilil Uyyakkoṇṭār vaḷanāṭṭu po- ⟨6⟩ rocaikkuṭaiyāṉ Araiyaṉ tiruvekampamuṭai- ⟨7⟩ yāṉ Eḻuntaruḷuvitta tiruppaḷḷi Aṟai nācciyār- ⟨8⟩ kku tiruppaḷḷiyeḻuccik kālattu Amutu ce[y*]taruḷa brahma ⟨9⟩ dēcam nallorputukkuṭiyil pālā••• teva[r]ti- ⟨10⟩ rumayilāṭutuṟai Uṭaiyānum Ivaṉ••• kkal vilai- ⟨11⟩ koṇṭu viṭṭa coḻakulacuntariva[ti]kku kiḻakku rājenti- ⟨12⟩ racoḻavā[y*]kkālukku vaṭakku 3- [ām] catirattu Añcolā- ⟨13⟩ ṉ viḷākam Eṉṉum perāl nilam va-ṉāl kuḻi 500- m Ivvūr Aṭai- ⟨14⟩ ppumutalikaḷum māsabhaiyum Antarāyam pāṭṭa muṭpaṭa Iṟaiyi- ⟨15⟩ liyāka viṭṭamaiyil••••• Uṭalkoṇṭu cantirātittavarai Iṟṟ[ai]- ⟨16⟩ nāl mutal nāḷ Oṉṟukku nāṉāḻi Arici Arici Amutu ce[y*]taruḷavum Ic- ⟨17⟩ coṟṟile Añcolārai tiruppariyaṭṭañ cāttuṅ kaivittār ⟨18⟩ ••• nāḻi Arici coṟupeṟavum Itu muppatu vaṭṭattu civappirā- ⟨19⟩ maṇaṟke ka••• yākavum tiruppaḷḷi Aṟai vācalkāvalāy ⟨20⟩ niṟkum tiru[meyk]āppāṟku nāḻiaricicoṟu peṟavum poro- ⟨21⟩ caikkuṭaiyāṉ tampirāṉ vantāṉ Eṉṟu tirucciṉṉam pa- ⟨22⟩ ••• Ikkoyil•••• ṇiuṭaiya caṭaiyaṉāṉa Ā- ⟨23⟩ ••• ceyvāṉ••••• kkum ma[yi]laṉāṉa cikaraṇavāc- ⟨24⟩ ••• ṉukkum I••••• ccoṟu peṟavum Ippaṭi Iṟ- ⟨25⟩ [ṟaināḷ]mutal cantirātittavarai celvatāka tāṉattā- ⟨26⟩ [romuṅ] kūṭa niccayittu tiruppaḷḷiyaṟai vācalil kal- ⟨27⟩ •••••kuṭutteṉ porocaikkuṭaiyāṉ tiru- ⟨28⟩ vekampa[m*]uṭaiyāṉeṉ ||௳
+</details>

@@ -1,0 +1,17 @@
++++
+title = "Tiruppaḻanam land endowment inscription (No. 29)"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.south.cola.tiruppalanam-land-endowment-inscription-no-29`](https://indike.org/pramana/inp.epigraphy.south.cola.tiruppalanam-land-endowment-inscription-no-29) · **Language:** `ta` · **Date:** 973
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+⟨१⟩ स्वस्तिश्री ॥ कॊप्परकॆसरिपऩ्मऱ्क्कु याण्टु २ आवतु मिऱैक्कूऱ्ऱत्तु देवताऩम् तिरु[प्पऴऩ]मुटैयार् कॊयिलिलॆ निचति नालवर् ब्राह्मणर् ⟨२⟩ चन्द्रातितवल् उण्ण इव्वूर् तॆवताऩम् पॆरङ्कालक्कुटि ऎलियूतु पुऩ्चॆय् तिटल् इवा[ति] चण्डेश्व[र]रिटैयुम् पतिपातमुल[त्*]तारिटैयुम् उ- ⟨३⟩ टैयार् अरुमॊऴितॆवतॆरिञ्च कैकॊळरिल् कऱ्ऱळि पट्टालकऩ् विलैकॊण्टु मयक्किऩ निलत्तुक्कु किऴ्पार्[क्*]कॆ[ल्*]लै पॆऱ्ऱाऩ्मयक्कलुक्कुम् नङ्- ⟨४⟩ कारिय्मयक्कलुक्कु मॆऱ्क्कु तॆऩ्पार्[क्*]कॆ[ल्*]लै नङ्कारिमयक्कलुक्कु वटक्कुम् मॆल्पाऱ्कॆ[ल्*]लै मातॆविमयक्कलुक्कु पा[य्*]ञ्च उळ्[चिऱु]वा[य्*]क्कालुक्कु [किऴ]- ⟨५⟩ क्कु किऴ्पार्क्कॆ••••त्तिटल्क्का•••• कालुक्कु मॆऱ्क्कुम् तॆऩ्पार्••••वुट् चिऱुवा[य्*]क्कालु- ⟨६⟩ क्कु वटक्कुम् मॆल्पा[ऱ्*]क्कॆ••••• क्कुम् वटपार्[क्*]कॆ[ल्*]लै चात्तिमयक्कलु•• •••••इव्[विचैत्त] पॆ- ⟨७⟩ रुनाऩ्कॆल्लै••••••• [ऩु]म् इवऩु[क्*]कॆ विऱ्ऱुक्कुटुत्त निलत्तुक्कु किऴ् पार्क्कॆ[ल्]- ⟨८⟩ लै मूऩ्•••••••• लै ऒरु मावरै[क्*]कु वटक्कुम् मॆल्पाऱ्कॆ[ल्*]लै उळ् चिऱुवाय्क्का- ⟨९⟩ लुक्कु किऴक्कुम् वटपाऱ्कॆ[ल्*]लै ना- ⟨१०⟩ ऱ्ऱुकालुक्कु तॆऱ्क्कुम् इव्विचैत्त ⟨११⟩ पॆरुनाऩ्कॆ[ल्*]लैयुळ् अकप्पट्ट निल- ⟨१२⟩ मुम् इतुव[ल्*]लतु इऩ्ऩुम् इ[व]ऩु[क्*]कॆ विऱ्ऱुक्कुटुत्- ⟨१३⟩ त निलम् कि[ऴ्*]प्पार्[क्*]कॆ[ल्*]लै कि[ऴा]ऩ् काणिक्क•••• ⟨१४⟩ ••य्[क्]कुम् मॆऱ्कुम् तॆऩ्पार्[क्*]कॆल्लै प[ऴ]ङ् चॆय्क्- ⟨१५⟩ कु वटक्कु मॆल्पार्[क्*]कॆ[ल्*]लै तॊटि मुऩ्ऱुमावुक्कु किऴक्कुम् वटपाऱ्कॆ[ल्*]लै ऒरु मावरैक् कुम् तिट- ⟨१६⟩ [लु]क्कुम् तिरुवटिमयक्कलुक्कुम् तॆऱ्क्कुम् इव्विचैत्त पॆरुनाऩ्कॆ[ल्*]लैयुळ् ळकप्पट्ट निल- ⟨१७⟩ मुम् इतुवल्लतु इ[ऩ्*]ऩुम् इवऩु[क्*]कॆय् मण्णिलैयाक ⟨१८⟩ विऱ्ऱुक्कुटुत्त पुऩ्चॆय् तिटल् इरण्टु मावुम् इ- १
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
+⟨1⟩ svastiśrī [||*] kopparakesaripaṉmaṟkku yāṇṭu 2 Āvatu miṟaikkūṟṟattu dēvatāṉam tiru[ppaḻaṉa]muṭaiyār koyilile nicati nālavar brāhmaṇar ⟨2⟩ candrātitaval Uṇṇa Ivvūr tevatāṉam peraṅkālakkuṭi Eliyūtu puṉcey tiṭal Ivā[ti] caṇḍēśva[ra]riṭaiyum patipātamula[t*]tāriṭaiyum U- ⟨3⟩ ṭaiyār Arumoḻitevateriñca kaikoḷaril kaṟṟaḷi paṭṭālakaṉ vilaikoṇṭu mayakkiṉa nilattukku kiḻpār[k*]ke[l*]lai peṟṟāṉmayakkalukkum naṅ- ⟨4⟩ kāriymayakkalukku meṟkku teṉpār[k*]ke[l*]lai naṅkārimayakkalukku vaṭakkum melpāṟke[l*]lai mātevimayakkalukku pā[y*]ñca Uḷ[ciṟu]vā[y*]kkālukku [kiḻa]- ⟨5⟩ kku kiḻpārkke••••ttiṭalkkā•••• kālukku meṟkkum teṉpār••••vuṭ ciṟuvā[y*]kkālu- ⟨6⟩ kku vaṭakkum melpā[ṟ*]kke••••• kkum vaṭapār[k*]ke[l*]lai cāttimayakkalu•• •••••iv[vicaitta] pe- ⟨7⟩ runāṉkellai••••••• [ṉu]m Ivaṉu[k*]ke viṟṟukkuṭutta nilattukku kiḻ pārkke[l]- ⟨8⟩ lai mūṉ•••••••• lai Oru māvarai[k*]ku vaṭakkum melpāṟke[l*]lai Uḷ ciṟuvāykkā- ⟨9⟩ lukku kiḻakkum vaṭapāṟke[l*]lai nā- ⟨10⟩ ṟṟukālukku teṟkkum Ivvicaitta ⟨11⟩ perunāṉke[l*]laiyuḷ Akappaṭṭa nila- ⟨12⟩ mum Ituva[l*]latu Iṉṉum I[va]ṉu[k*]ke viṟṟukkuṭut- ⟨13⟩ ta nilam ki[ḻ*]ppār[k*]ke[l*]lai ki[ḻā]ṉ kāṇikka•••• ⟨14⟩ ••y[k]kum meṟkum teṉpār[k*]kellai pa[ḻa]ṅ ceyk- ⟨15⟩ ku vaṭakku melpār[k*]ke[l*]lai toṭi muṉṟumāvukku kiḻakkum vaṭapāṟke[l*]lai Oru māvaraik kum tiṭa- ⟨16⟩ [lu]kkum tiruvaṭimayakkalukkum teṟkkum Ivvicaitta perunāṉke[l*]laiyuḷ ḷakappaṭṭa nila- ⟨17⟩ mum Ituvallatu I[ṉ*]ṉum Ivaṉu[k*]key maṇṇilaiyāka ⟨18⟩ viṟṟukkuṭutta puṉcey tiṭal Iraṇṭu māvum I- 1
+</details>

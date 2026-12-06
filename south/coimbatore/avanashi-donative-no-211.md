@@ -1,0 +1,17 @@
++++
+title = "Avanāshi donative (No. 211)"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.south.coimbatore.avanashi-donative-no-211`](https://indike.org/pramana/inp.epigraphy.south.coimbatore.avanashi-donative-no-211) · **Language:** `ta` · **Date:** 1508
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+[तॆxत्.] ⟨१⟩ स्वस्ति ॥ समस्तजगदातिपतिप्पय ⟨२⟩ श्री कैयिलाच निवाचपार्व- ⟨३⟩ (प)तिप्राणनात ऎल्ला तॆ- ⟨४⟩ वर् वल्लपऩ् देक्षण व्[आ*]- ⟨५⟩ राणाचि अविऩाचिलिङ्कऩुक्- ⟨६⟩ कु श्री विरनञ्चराय उटै[य]- ⟨७⟩ र् कुमारराऩ विरचिक्कराय उ- ⟨८⟩ टैयऱ्कु चॆल्लानिऩ्ऱ चा- ⟨९⟩ लिवाकऩ चकरयाण्टु १४३० ⟨१०⟩ क्कु मॆल् विप वरुषम् कात्ति- ⟨११⟩ कै मातम् ५§ तिऩैक्क- ⟨१२⟩ णाटपै नाट्टु ऎम्मऱका- ⟨१३⟩ लत्तु चॆट्टिकळिल् नञ्च- ⟨१४⟩ ण चॆट्टियार् मकऩ् ओतु- ⟨१५⟩ वनञ्चैयनवरु तऱुमम् चा- ⟨१६⟩ तऩम् पण्णिक्कुटुत्तप- ⟨१७⟩ टियावतु इऩ्ऩायनाऱ्कु ⟨१८⟩ नम्मिटपॆराल् कट्टुप्प- ⟨१९⟩ ण्णि अवचरम् ः१ः क्कु- ⟨२०⟩ नैवॆत्तियत्तुक्कु न्चि पटि ⟨२१⟩ २ः परुप्पु पटि ः(१/४)ः वऴुतलङ्- ⟨२२⟩ काय् ः१ः नॆय् चॊल्ल- ⟨२३⟩ कै ः(१/४)ः विळैयत्तुक्कु ⟨२४⟩ पाक्कु ः४ः वॆऱ्ऱिलै ः५ः ⟨२५⟩ तीपम् ः२ः इम्मरुवाति नट- ⟨२६⟩ त्तुम्पटिक्कु मातु ः१ः क्कु मा १ ⟨२७⟩ आक चान्तनायिऩार् अविनाचिपण्टि- ⟨२८⟩ तर् आवुटै अविनाचिअप्पऩ् [व]- ⟨२९⟩ चम् कटऩाक कुटुत्त ø२० इप्- ⟨३०⟩ पॊऩ्ऩिरुपतुक्कुम् वट्टि नालु ⟨३१⟩ पणत्तिलॆ इम्मरुवाति नै- ⟨३२⟩ वॆत्तियक् कट्टळै तानिकर् कु- ⟨३३⟩ टङ्कॊण्टु कॊयिल् पु- ⟨३४⟩ कुन्तवऩ् च[न्ति]रातित्तवरै न- ⟨३५⟩ टत्तिवरक्कटवार्कळाकवुम् इ- ⟨३६⟩ न्त तऩ्मत्तुक्कु अकुतम् पण्- ⟨३७⟩ णिनवऩ् कॆङ्कै करैयि- ⟨३८⟩ ल् कुराम्पचुवैक् कॊऩ्[ऱ]पा- ⟨३९⟩ वत्तिलॆ पॊवक्कटवराकवु- ⟨४०⟩ म्ः इप्पटिक्कु तानिकर् नयिऩार् ⟨४१⟩ अविऩाचि पण्टितर् आवुटै अवि- ⟨४२⟩ नाचि अप्पऩ् उळ्ळिट्टार् ऎऴु- ⟨४३⟩ त्तुः इप्पटिक्कु इन्त चातऩम् ⟨४४⟩ ऎऴुतिनमैक्[कु] कणक्कु अऴै- ⟨४५⟩ प्पिच्चार् ऎऴुत्तुः ⟨४६-५९⟩ थिस् फ़चॆ इस् ऎन्तिरॆल्य् दमगॆद् ⟨६०⟩ ततुम्पटिक्कु ⟨६१⟩ इऩ्ऩायिऩा- ⟨६२⟩ र् तॆवताऩमा- ⟨६३⟩ ऩ इल ••• ⟨६४⟩ कुळतन्म- ⟨६५⟩ तल् नाम् कॊ- ⟨६६⟩ ण्टु कुटुत्त • • १
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
+[Text.] ⟨1⟩ svasti [||*] samastajagadātipatippaya ⟨2⟩ śrī kaiyilāca nivācapārva- ⟨3⟩ (pa)tiprāṇanāta Ellā te- ⟨4⟩ var vallapaṉ dēkṣaṇa v[ā*]- ⟨5⟩ rāṇāci Aviṉāciliṅkaṉuk- ⟨6⟩ ku śrī viranañcarāya Uṭai[ya]- ⟨7⟩ r kumārarāṉa viracikkarāya U- ⟨8⟩ ṭaiyaṟku cellāniṉṟa cā- ⟨9⟩ livākaṉa cakarayāṇṭu 1430 ⟨10⟩ kku mel vipa varuṣam kātti- ⟨11⟩ kai mātam 5§ tiṉaikka- ⟨12⟩ ṇāṭapai nāṭṭu Emmaṟakā- ⟨13⟩ lattu ceṭṭikaḷil nañca- ⟨14⟩ ṇa ceṭṭiyār makaṉ Ōtu- ⟨15⟩ vanañcaiyanavaru taṟumam cā- ⟨16⟩ taṉam paṇṇikkuṭuttapa- ⟨17⟩ ṭiyāvatu Iṉṉāyanāṟku ⟨18⟩ nammiṭaperāl kaṭṭuppa- ⟨19⟩ ṇṇi Avacaram ḥ1ḥ kku- ⟨20⟩ naivettiyattukku nci paṭi ⟨21⟩ 2ḥ paruppu paṭi ḥ(1/4)ḥ vaḻutalaṅ- ⟨22⟩ kāy ḥ1ḥ ney colla- ⟨23⟩ kai ḥ(1/4)ḥ viḷaiyattukku ⟨24⟩ pākku ḥ4ḥ veṟṟilai ḥ5ḥ ⟨25⟩ tīpam ḥ2ḥ Immaruvāti naṭa- ⟨26⟩ ttumpaṭikku mātu ḥ1ḥ kku mā 1 ⟨27⟩ Āka cāntanāyiṉār Avinācipaṇṭi- ⟨28⟩ tar Āvuṭai Avināciappaṉ [va]- ⟨29⟩ cam kaṭaṉāka kuṭutta ø20 Ip- ⟨30⟩ poṉṉirupatukkum vaṭṭi nālu ⟨31⟩ paṇattile Immaruvāti nai- ⟨32⟩ vettiyak kaṭṭaḷai tānikar ku- ⟨33⟩ ṭaṅkoṇṭu koyil pu- ⟨34⟩ kuntavaṉ ca[nti]rātittavarai na- ⟨35⟩ ṭattivarakkaṭavārkaḷākavum I- ⟨36⟩ nta taṉmattukku Akutam paṇ- ⟨37⟩ ṇinavaṉ keṅkai karaiyi- ⟨38⟩ l kurāmpacuvaik koṉ[ṟa]pā- ⟨39⟩ vattile povakkaṭavarākavu- ⟨40⟩ mḥ Ippaṭikku tānikar nayiṉār ⟨41⟩ Aviṉāci paṇṭitar Āvuṭai Avi- ⟨42⟩ nāci Appaṉ Uḷḷiṭṭār Eḻu- ⟨43⟩ ttuḥ Ippaṭikku Inta cātaṉam ⟨44⟩ Eḻutinamaik[ku] kaṇakku Aḻai- ⟨45⟩ ppiccār Eḻuttuḥ ⟨46-59⟩ this face is entirely damaged ⟨60⟩ tatumpaṭikku ⟨61⟩ Iṉṉāyiṉā- ⟨62⟩ r tevatāṉamā- ⟨63⟩ ṉa Ila ••• ⟨64⟩ kuḷatanma- ⟨65⟩ tal nām ko- ⟨66⟩ ṇṭu kuṭutta • • 1
+</details>

@@ -1,0 +1,17 @@
++++
+title = "Perungaḷūr donative of the time of Kulottuṅga I"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.south.cola.perungalur-donative-of-the-time-of-kulottunga-i`](https://indike.org/pramana/inp.epigraphy.south.cola.perungalur-donative-of-the-time-of-kulottunga-i) · **Language:** `ta` · **Date:** 1115
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+⟨१⟩ •••चक्करवत्तिकळ् श्री कुलोत्तुङ्क चोऴदेवऱ्कुयाण्टु नाऱ्पत्तैञ्चावतु पॆ- ⟨२⟩ ••••••इचैञ्च ऊरोम् ऎङ्कळ् नायऩार् उटैयार् कुलोत्तुङ्क चोळीचुवरम् उटैयाऱ्कु ⟨३⟩ •••••••••त्तेवताऩम् तिरुक्कॊक्कुऱोणि वयलुक्कु कीऴ्पाऱ्कॆल्लै चिऱुकळूर् कुळत्तङ्करैयिल् पालैम- ⟨४⟩ ••••• रुच्चूलक्कल्लुक्कुम् मेऱ्कुम् करुविटै वयक्कलुक्कुम् मूवेन्तऩ् वयक्कलुक्कुम् चिऱुकळूर् नाटा- ⟨५⟩ •••••••••• म् तॆऱ्ऱ कुप्पै तिरुत्तुक्कुन् तिरुच्चूलक्कल्लुक्कुम् मेऱ्कुम् तॆन्पाऱ्कॆल्लै किऴक्कोटिय आऱ् ⟨६⟩ ऱुक्कुम् मेल्पा- ⟨७⟩ र्क्कॆल्लै त- ⟨८⟩ नमल कुळत्तु ⟨९⟩ कटैविट्टु ⟨१०⟩ व • • टाल् ⟨११⟩ क्कुम् वयलुक्कुम् किऴक्कुम् वटपाऱ्- ⟨१२⟩ कॆल्लै कुळक्कोवैक्कुम् पॆरु- ⟨१३⟩ ङ्कळुर् वयलिल् कूत्तन् वयक्कल् ⟨१४⟩ तॆन्वरम्पे मेऱ्कु नोक्कि मुळ्- ⟨१५⟩ ळिक्कुऴि अकप्पटत् तॆऱ्कुम् आक इ- ⟨१६⟩ चैन्तपॆरु- ⟨१७⟩ नाऩ्कॆल्- ⟨१८⟩ लै उळ् अक- ⟨१९⟩ प्पटक् कुळ- ⟨२०⟩ मुम् इळ नि- ⟨२१⟩ लमुम् मेऩोक्किऩ मरमुन् कीऴ्नोक्किय किणऱुम् पु- ⟨२२⟩ ऱ्ऱुन् तॆऱ्ऱियुम् उटुम्पोटि यामै तविऴ्न्त निल- ⟨२३⟩ मुम् ऒऴिविऩ्ऱिये उचर्पिल् उचत्तियुम् कुऴिप्पि- ⟨२४⟩ लि कुऴित्तुम् कॊळ्ळप् पॆऱुवताक इप्पटि इचै- ⟨२५⟩ न्तु इतु चन्तरातित्तवरै ऊऱ्कीऴिऱैयिलि- ⟨२६⟩ याक अत्तिरतेवर् तिरुक्कैय्यिले ⟨२७⟩ नीर् वार्त्तु प्र ••••••••• ⟨२८⟩ ••••••••••••••••• ⟨२९⟩ ••••••••••••••••• ⟨३०⟩ •••••••••• ङ्किळि ना- ⟨३१⟩ ट्टु मुरु •••••••••वेळाऩ् ऎ- ⟨३२⟩ ऴुत्तु इप्पटिक्कु इवै चोऱऩ् पकैयिटऱि ऎऴुत्तु इतु चात्तऩ् ⟨३३⟩ तिट • • टयाऩ् करिकालचोऴप्पेरयऩ् सयिञै इतु नावलूरुटै- ⟨३४⟩ याऩ् नीऱणिञ्चाऩ् आतित्तऩाऩ जयङ्कॊण्टचोऴक् कीऴ्चूत नाट्टु ⟨३५⟩ वेळाऩॆऴुत्तु इतु वीरऩ् चात्तऩाऩ तिकैविळङ्कुचोऴच् चिऱुकळूर् नाटा ⟨३६⟩ ऴ्वार् सयिञै इतु मणयाऩै सयिञै इतु कणवति • • •
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
+⟨1⟩ •••cakkaravattikaḷ śrī kulōttuṅka cōḻadēvaṟkuyāṇṭu nāṟpattaiñcāvatu pe- ⟨2⟩ ••••••icaiñca Ūrōm Eṅkaḷ nāyaṉār Uṭaiyār kulōttuṅka cōḷīcuvaram Uṭaiyāṟku ⟨3⟩ •••••••••ttēvatāṉam tirukkokkuṟōṇi vayalukku kīḻpāṟkellai ciṟukaḷūr kuḷattaṅkaraiyil pālaima- ⟨4⟩ ••••• ruccūlakkallukkum mēṟkum karuviṭai vayakkalukkum mūvēntaṉ vayakkalukkum ciṟukaḷūr nāṭā- ⟨5⟩ •••••••••• m teṟṟa kuppai tiruttukkun tiruccūlakkallukkum mēṟkum tenpāṟkellai kiḻakkōṭiya Āṟ ⟨6⟩ ṟukkum mēlpā- ⟨7⟩ rkkellai ta- ⟨8⟩ namala kuḷattu ⟨9⟩ kaṭaiviṭṭu ⟨10⟩ va • • ṭāl ⟨11⟩ kkum vayalukkum kiḻakkum vaṭapāṟ- ⟨12⟩ kellai kuḷakkōvaikkum peru- ⟨13⟩ ṅkaḷur vayalil kūttan vayakkal ⟨14⟩ tenvarampē mēṟku nōkki muḷ- ⟨15⟩ ḷikkuḻi Akappaṭat teṟkum Āka I- ⟨16⟩ caintaperu- ⟨17⟩ nāṉkel- ⟨18⟩ lai Uḷ Aka- ⟨19⟩ ppaṭak kuḷa- ⟨20⟩ mum Iḷa ni- ⟨21⟩ lamum mēṉōkkiṉa maramun kīḻnōkkiya kiṇaṟum pu- ⟨22⟩ ṟṟun teṟṟiyum Uṭumpōṭi yāmai taviḻnta nila- ⟨23⟩ mum Oḻiviṉṟiyē Ucarpil Ucattiyum kuḻippi- ⟨24⟩ li kuḻittum koḷḷap peṟuvatāka Ippaṭi Icai- ⟨25⟩ ntu Itu cantarātittavarai Ūṟkīḻiṟaiyili- ⟨26⟩ yāka Attiratēvar tirukkaiyyilē ⟨27⟩ nīr vārttu pra ••••••••• ⟨28⟩ ••••••••••••••••• ⟨29⟩ ••••••••••••••••• ⟨30⟩ •••••••••• ṅkiḷi nā- ⟨31⟩ ṭṭu muru •••••••••vēḷāṉ E- ⟨32⟩ ḻuttu Ippaṭikku Ivai cōṟaṉ pakaiyiṭaṟi Eḻuttu Itu cāttaṉ ⟨33⟩ tiṭa • • ṭayāṉ karikālacōḻappērayaṉ sayiñai Itu nāvalūruṭai- ⟨34⟩ yāṉ nīṟaṇiñcāṉ Ātittaṉāṉa jayaṅkoṇṭacōḻak kīḻcūta nāṭṭu ⟨35⟩ vēḷāṉeḻuttu Itu vīraṉ cāttaṉāṉa tikaiviḷaṅkucōḻac ciṟukaḷūr nāṭā ⟨36⟩ ḻvār sayiñai Itu maṇayāṉai sayiñai Itu kaṇavati • • •
+</details>

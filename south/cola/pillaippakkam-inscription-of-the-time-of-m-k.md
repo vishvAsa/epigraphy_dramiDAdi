@@ -1,0 +1,17 @@
++++
+title = "Piḷḷaippākkam inscription of the time of M.K. Parakēsarivarman (Parāntaka I)"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.south.cola.pillaippakkam-inscription-of-the-time-of-m-k`](https://indike.org/pramana/inp.epigraphy.south.cola.pillaippakkam-inscription-of-the-time-of-m-k) · **Language:** `ta` · **Date:** 926
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+⟨१⟩ स्वस्तिश्री ॥ ⟨२⟩ मतिरै कॊण्टकॊ- ⟨३⟩ प्परकॆचरिपन्मऱ्कु या- ⟨४⟩ ण्टु १९ आवतु पल्कु- ⟨५⟩ [ऩ्ऱ]क् कॊट्टत्तु निऩ्ऱ- ⟨६⟩ वूर् सभै पॆरुमक्कळुम् कु- ⟨७⟩ टुम्पिऩाल् मऩ्ऱाटुकिऩ्ऱ पॆ- ⟨८⟩ रुमक्कळुम् [नम्]पान् तॆय्व ⟨९⟩ तॆयाकिय •• र् तिरुवटिमा[रु*]ङ् ⟨१०⟩ [कू]टि इरुन्तु चॆ[य्*]त जवस्थ • • ⟨११⟩ •• तु १ इरुपतावतु मुतलाक प[ण्]- ⟨१२⟩ • ऩ[प]टि अऱियातार् कुटुम्[पिल्] ⟨१३⟩ •• इरण्टु पॆर् मऩ्ऱाटु ⟨१४⟩ •• वुम् २ [प]ण्णिऩ मणि ⟨१५⟩ •• क्कुटुम्पिऩ् वऴियॆ इऱै इ- ⟨१६⟩ ••• ताकवुम् २ कुटुम्पिल् इऱै • ⟨१७⟩ •• भुमि पा[क*]ङ् कॊळ्पता[क] ⟨१८⟩ •• ऩ्ऱाटुम् वॆण्टि • • ⟨१९⟩ •• प् पॆर् मऩ्ऱाटुवाऩ् ⟨२०⟩ तुकु पॊवाराकवुम् व ⟨२१⟩ •••• सभैयारॆय् ••• ⟨२२⟩ ••• र्[आ]कवुम् पुऱप्पॊव- ⟨२३⟩ ••• र् निचति मञ्चाटि पॊऩ् ⟨२४⟩ ••• टम् पटुवताकवुम् नि ⟨२५⟩ ••• य तण्टम् तण्[टु]- ⟨२६⟩ ••• तॊम् आकवुम् तण्टत् ⟨२७⟩ ••• यॆ तण्टिप्पार् आक[वु] ⟨२८⟩ ••• कुऱ्ऱ मुऱैयाऩ कुऱ्ऱ[त्*]तु[क्*]कु ⟨२९⟩ ••• इव्वॆ ••• ⟨३०⟩ •••• मक्कळुक्कु •••• ⟨३१⟩ •• पिरमाण[ञ्*] चॆतु[वि]टु ••• ⟨३२⟩ • मध्यस्तऩ् •••• ⟨३३⟩ •• याऩाकवुम् •••• ⟨३४⟩ [मध्य] स्तऩु[क्] कॆ • क ⟨३५⟩ [ऴ]ञ्चुम् [आऱु] तिङ्कळ् कूऱ्[ऐयु]- ⟨३६⟩ म् इरण्टु [पॊऩ्ऩु]म् कुटु[प्प]ता[क] ⟨३७⟩ वुम् पॆरुमक्कळ् वारित[प्*]ऎरुम ⟨३८⟩ •••• ऒरुव[नु*]क्कुमाक मुवर्क्कु ⟨३९⟩ म् तिङ्कळ् कऴञ्चरैयुम् आ[क] ⟨४०⟩ तिङ्कळ् कूऱैयुम् इरण्टु प्[ऒ*] ⟨४१⟩ ऩ्ऩुम् कुटुप्पताकवुम् • पा ⟨४२⟩ • म् तिरुवटियार्क्कुप् पणि चॆय् ⟨४३⟩ • [तिरुवटि] ऩाऩ कण[क्कु] ⟨४४⟩ •• पिरमाण चॆ[य्*]तु विट्ट ⟨४५⟩ [ऎरि]वारियप् पॆरुमक्कळु[म्] ⟨४६⟩ [तॊट्ट]वारिय पॆरुमक्कळु[म्] ⟨४७⟩ •••• वारिय पॆरुमक्क ⟨४८⟩ ळु •• पॊऩ् [वा]रियप् पॆरु ⟨४९⟩ ••• ••• ••••• ⟨५०⟩ प • ट पॆरु ••• ••• ⟨५१⟩ ••• ••• १
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
+⟨1⟩ svastiśrī [||*] ⟨2⟩ matirai koṇṭako- ⟨3⟩ pparakecaripanmaṟku yā- ⟨4⟩ ṇṭu 19 Āvatu palku- ⟨5⟩ [ṉṟa]k koṭṭattu niṉṟa- ⟨6⟩ vūr sabhai perumakkaḷum ku- ⟨7⟩ ṭumpiṉāl maṉṟāṭukiṉṟa pe- ⟨8⟩ rumakkaḷum [nam]pān teyva ⟨9⟩ teyākiya •• r tiruvaṭimā[ru*]ṅ ⟨10⟩ [kū]ṭi Iruntu ce[y*]ta javastha • • ⟨11⟩ •• tu 1 Irupatāvatu mutalāka pa[ṇ]- ⟨12⟩ • ṉa[pa]ṭi Aṟiyātār kuṭum[pil] ⟨13⟩ •• Iraṇṭu per maṉṟāṭu ⟨14⟩ •• vum 2 [pa]ṇṇiṉa maṇi ⟨15⟩ •• kkuṭumpiṉ vaḻiye Iṟai I- ⟨16⟩ ••• tākavum 2 kuṭumpil Iṟai • ⟨17⟩ •• bhumi pā[ka*]ṅ koḷpatā[ka] ⟨18⟩ •• ṉṟāṭum veṇṭi • • ⟨19⟩ •• p per maṉṟāṭuvāṉ ⟨20⟩ tuku povārākavum va ⟨21⟩ •••• sabhaiyārey ••• ⟨22⟩ ••• r[ā]kavum puṟappova- ⟨23⟩ ••• r nicati mañcāṭi poṉ ⟨24⟩ ••• ṭam paṭuvatākavum ni ⟨25⟩ ••• ya taṇṭam taṇ[ṭu]- ⟨26⟩ ••• tom Ākavum taṇṭat ⟨27⟩ ••• ye taṇṭippār Āka[vu] ⟨28⟩ ••• kuṟṟa muṟaiyāṉa kuṟṟa[t*]tu[k*]ku ⟨29⟩ ••• Ivve ••• ⟨30⟩ •••• makkaḷukku •••• ⟨31⟩ •• piramāṇa[ñ*] cetu[vi]ṭu ••• ⟨32⟩ • madhyastaṉ •••• ⟨33⟩ •• yāṉākavum •••• ⟨34⟩ [madhya] staṉu[k] ke • ka ⟨35⟩ [ḻa]ñcum [āṟu] tiṅkaḷ kūṟ[aiyu]- ⟨36⟩ m Iraṇṭu [poṉṉu]m kuṭu[ppa]tā[ka] ⟨37⟩ vum perumakkaḷ vārita[p*]eruma ⟨38⟩ •••• Oruva[nu*]kkumāka muvarkku ⟨39⟩ m tiṅkaḷ kaḻañcaraiyum Ā[ka] ⟨40⟩ tiṅkaḷ kūṟaiyum Iraṇṭu p[o*] ⟨41⟩ ṉṉum kuṭuppatākavum • pā ⟨42⟩ • m tiruvaṭiyārkkup paṇi cey ⟨43⟩ • [tiruvaṭi] ṉāṉa kaṇa[kku] ⟨44⟩ •• piramāṇa ce[y*]tu viṭṭa ⟨45⟩ [eri]vāriyap perumakkaḷu[m] ⟨46⟩ [toṭṭa]vāriya perumakkaḷu[m] ⟨47⟩ •••• vāriya perumakka ⟨48⟩ ḷu •• poṉ [vā]riyap peru ⟨49⟩ ••• ••• ••••• ⟨50⟩ pa • ṭa peru ••• ••• ⟨51⟩ ••• ••• 1
+</details>

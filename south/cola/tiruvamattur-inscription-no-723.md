@@ -1,0 +1,17 @@
++++
+title = "Tiruvamattur inscription (No. 723)"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.south.cola.tiruvamattur-inscription-no-723`](https://indike.org/pramana/inp.epigraphy.south.cola.tiruvamattur-inscription-no-723) · **Language:** `ta` · **Date:** 976
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+⟨१⟩ स्वस्ति श्री ॥ कॊप्पर के[स]रि प न्म र्- ⟨२⟩ क्कु याण्टु ५ - आवतु वावलूर्ना- ⟨३⟩ ट्टुत् तॆवताऩन् तिरुवामात्- ⟨४⟩ तूरुटैय परमस्वामि कळुक्कु- ⟨५⟩ त् तिरुमुऩैप्पाटिक् किऴाऩ्मुर्नाट्टु ⟨६⟩ •• चत्तुप् पऩैप्पाक्कत्तु [इ]रु- ⟨७⟩ न्त नन्ति पुत्तऩाऩ [च्*]ऎम्पियऩ्मु- ⟨८⟩ वॆन्तवॆळाऩ् वैत्त न न्ता विळक्कु ऒऩ्- ⟨९⟩ ऱॆकाल् इव्वॊऩ्ऱॆकालुक्कु इत्तॆवताऩ[म्*] ⟨१०⟩ तिरुवामात्तूर् आरितऩ् न न्ति नारायणऩ् ब्रा- ⟨११⟩ ह्म णि पॆरुमाऩ[ग्]कैच्चाऩि तऩक्कु अतिया च- ⟨१२⟩ [ऩ्]मऩ् तियै मुतुकण्णाक विऱ्ऱ पूमि तऩ् ब्रा- ⟨१३⟩ ह्म णऩै ऎक्किऱ ऎप्पॆर्प्पट्ट पूमियिलु ⟨१४⟩ मटमाऩ पु[ल]त्तिलुग् कळम् म••• पिलुग् का- ⟨१५⟩ ऱ्ऱित्तम् पुळियङ्कॊल्लैयिलुम् अऴिञ्चिल्- ⟨१६⟩ क्[कॊल्लैयि[लु]म् वटवॆळ्ळै [चॆ]वि[लु]म् मुता- ⟨१७⟩ त्तत्ति[लु]म् पुऱत्तिलुग् कुट्टिऎरियिलु- ⟨१८⟩ ग् क्[आ]रि[लु]ग् कुळच्चॆ[व्विलुग्]क् काट्टकत्ति[लु]म् ⟨१९⟩ पाक्क[ग्]क्[आणि]यिलुग् कुळ[नॆ]ल्लुऴात्तियिलुम् प- ⟨२०⟩ [ऴै]पुतियिलुम् मऱ्[ऱु]म् इव्वूर्क्कु वन्त निलम् ऎप्- ⟨२१⟩ पॆर्प्पट्ट पूमियुम् इवळु[क्]कुच् चॊ[ऱु] कूऱ्ऱुक्कु ⟨२२⟩ इतु [इक्]कुटि [आ]रि[त]ऩ् न न्ति [चा]त्त[ऩु]म् वटुकऩ् ति• ⟨२३⟩ • तॆव•• रियुम् तॆवऩ् कॊवि न्त ऩुन् तॆवऩ् व• ⟨२४⟩ यऩुमाक इव्वऩैवर् वच्च विळक्कु ऒऩ्ऱॆका• ⟨२५⟩ •• नॆयत्तुक् कुरित्ताक विट्ट••• ⟨२६⟩ नन्तिनारायणऩ् ब्राह्मणि पॆरुमाऩङ्कै- ⟨२७⟩ च्चाऩि चन्मऩ्[ति]यै मुतुकण्णाक लिऱ्- ⟨२८⟩ ऱ वि• नन्ति पुत्तऩाकिय चॆम्पियऩ्मुवॆ- ⟨२९⟩ न्तवॆळाऩॆ ना[ऩ्] विलैकॊण्टवण्णमॆ इप्पूमि कॊण्टु इ[त्]तॆवताऩ न्त्रि- ⟨३०⟩ रुवामत्तूर्त् तिरुवुण्णाऴि[कै] सभै य्[ऒम्] इव्वॊऩ्ऱॆकाल् विळक्कुच् च न्त्रि रा[ति]त्तवल् ऎरिक्कक्कट- ⟨३१⟩ वाराक [क्कुटु]त्तॆऩ् नन्ति पुत्तऩाकि- ⟨३२⟩ य चॆम्पियऩ् मुवॆ[न्*]तवॆळाऩ् वच्च ⟨३३⟩ विळक्कु प [न्म] माहॆ श्वर र क्षै ॥
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
+⟨1⟩ svasti śrī [||*] koppara kē[sa]ri pa nma r- ⟨2⟩ kku yāṇṭu 5 - Āvatu vāvalūrnā- ⟨3⟩ ṭṭut tevatāṉan tiruvāmāt- ⟨4⟩ tūruṭaiya paramasvāmi kaḷukku- ⟨5⟩ t tirumuṉaippāṭik kiḻāṉmurnāṭṭu ⟨6⟩ •• cattup paṉaippākkattu [i]ru- ⟨7⟩ nta nanti puttaṉāṉa [c*]empiyaṉmu- ⟨8⟩ ventaveḷāṉ vaitta na ntā viḷakku Oṉ- ⟨9⟩ ṟekāl Ivvoṉṟekālukku Ittevatāṉa[m*] ⟨10⟩ tiruvāmāttūr Āritaṉ na nti nārāyaṇaṉ brā- ⟨11⟩ hma ṇi perumāṉa[g]kaiccāṉi taṉakku Atiyā ca- ⟨12⟩ [ṉ]maṉ tiyai mutukaṇṇāka viṟṟa pūmi taṉ brā- ⟨13⟩ hma ṇaṉai Ekkiṟa Epperppaṭṭa pūmiyilu ⟨14⟩ maṭamāṉa pu[la]ttilug kaḷam ma••• pilug kā- ⟨15⟩ ṟṟittam puḷiyaṅkollaiyilum Aḻiñcil- ⟨16⟩ k[kollaiyi[lu]m vaṭaveḷḷai [ce]vi[lu]m mutā- ⟨17⟩ ttatti[lu]m puṟattilug kuṭṭieriyilu- ⟨18⟩ g k[ā]ri[lu]g kuḷacce[vvilug]k kāṭṭakatti[lu]m ⟨19⟩ pākka[g]k[āṇi]yilug kuḷa[ne]lluḻāttiyilum pa- ⟨20⟩ [ḻai]putiyilum maṟ[ṟu]m Ivvūrkku vanta nilam Ep- ⟨21⟩ perppaṭṭa pūmiyum Ivaḷu[k]kuc co[ṟu] kūṟṟukku ⟨22⟩ Itu [ik]kuṭi [ā]ri[ta]ṉ na nti [cā]tta[ṉu]m vaṭukaṉ ti• ⟨23⟩ • teva•• riyum tevaṉ kovi nta ṉun tevaṉ va• ⟨24⟩ yaṉumāka Ivvaṉaivar vacca viḷakku Oṉṟekā• ⟨25⟩ •• neyattuk kurittāka viṭṭa••• ⟨26⟩ nantinārāyaṇaṉ brāhmaṇi perumāṉaṅkai- ⟨27⟩ ccāṉi canmaṉ[ti]yai mutukaṇṇāka liṟ- ⟨28⟩ ṟa vi• nanti puttaṉākiya cempiyaṉmuve- ⟨29⟩ ntaveḷāṉe nā[ṉ] vilaikoṇṭavaṇṇame Ippūmi koṇṭu I[t]tevatāṉa ntri- ⟨30⟩ ruvāmattūrt tiruvuṇṇāḻi[kai] sabhai y[om] Ivvoṉṟekāl viḷakkuc ca ntri rā[ti]ttaval Erikkakkaṭa- ⟨31⟩ vārāka [kkuṭu]tteṉ nanti puttaṉāki- ⟨32⟩ ya cempiyaṉ muve[n*]taveḷāṉ vacca ⟨33⟩ viḷakku pa [nma] māhe śvara ra kṣai [||*]
+</details>

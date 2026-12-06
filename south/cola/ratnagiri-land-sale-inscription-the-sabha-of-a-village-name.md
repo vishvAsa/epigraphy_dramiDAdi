@@ -1,0 +1,17 @@
++++
+title = "Ratnagiri land sale inscription: the sabhā of a village (name lost"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.south.cola.ratnagiri-land-sale-inscription-the-sabha-of-a-village-name`](https://indike.org/pramana/inp.epigraphy.south.cola.ratnagiri-land-sale-inscription-the-sabha-of-a-village-name) · **Language:** `ta` · **Date:** 1033
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+⟨१⟩ उटैयार् श्रीराजॆन्त्रचोऴदेवऱ्के याण्टु २१ आवते केरळान्तकवळनाट्टु उऱैऊर्क् कूऱ्ऱत्तु ब्रह्मदेयम् • • • ⟨२⟩ तुर्व्वेदिमङ्कलत्तु पॆरुङ्कुऱि सभैयोम् इऱैकावलाक विऱ्ऱुक्कुटुत्त निलविलै आवाणम् इन्नाट्टु मीकॊट्टु नाट्टु ⟨३⟩ तिरुमेऱ्कोयिलाऩ जननात विण्णकर् आऴ्वार्क्कु नाङ्कळे चन्त्रातित्तवल् इऱै इऱुत्तु कुटुक्क कटवोमाक विऱ्ऱुक्कुटुत्त निल ••••••••••••••••••••••••••••••••• ⟨४⟩ कवऩ् • • यिल् तिरुवरङ्क वाय्क्कालुक्कु तॆऱ्कु चोऴमातेवि वतिक्कुक् किऴक्कु नालाङ् कण्णाऱ्ऱुम् अञ्चाङ् कण्णाऱ्ऱुम् •••वटक्कटै ••• ⟨५⟩ ट्टिवित्तन् निलत्तिल्प् प • • क्कु तॆऱ्कु निलत्तिल् वटक्कटैय सभैयोमिताऩ चन्त्रात्त वल् इऱै ⟨६⟩ इऱुत्तु कॊळ्ळक् कटवोमाक विऱ्ऱुक्कुटुत्तुक्कॊण्ट विलैप्पॊरुळ् कुऱ्ऱ मऱ्ऱ •••अऩ्ऱाटु नऱ्काचु ⟨७⟩ १२० इक्काचु नूऱ्ऱिरुपतुम् कॊण्टु इन्निलम् १/२ युम् इऱैकावलाक विऱ्ऱुक्कुटुत्तॊम् इत्तिरु •••••••••• ⟨८⟩ शतुर्व्वेति मङ्कलत्तुप्पॆरुङ्कुऱि सभैयॊम् इन्निलत्तुक्कु इतुवॆ विलैयावणमुम् पॊरुळ्मा • • • ⟨९⟩ पॊरुळ् ओलै काट्टक्कटवरल्लाताराकवुम् इप्परिचु चुट्टि पॆरुवरि चिल्वरि ऎच्चोऱु वॆट्टि • • • ⟨१०⟩ वाचलिल् पोन्त कुटिमै ऎप्पेर् पट्टतुम् नाङ्कळे इऱुक्क कटवोमाकवुम् इन्नीर् वॆट्टि पाच्चि • • • ⟨११⟩ तुम् आवणक्कळिये • • च् चॆल्ल अऱक्कॊण्टु इन्निलम् विऱ्ऱु इप्पिरमाणप्पटि कल्वॆट्टिक् • • ⟨१२⟩ ऱक्कॊण्टु विऱ्ऱु विलैयावणञ् चेतुकुटुत्तोम् ••••••••••••••••••••• ⟨१३⟩ चतुर्व्वेतिमङ्कलत्तु सभैयोम् अमित्तनूर् •••••••••• ⟨१४⟩ कॊऩ्ऱै तिरुवरङ्कनारायणक् किरमवित्तऩुम् पणियाल् •••••••••• ⟨१५⟩ • • पतिलुम् इनिलम् अरैक्कुम् विलैकाणि •••इऱैकावलाक •••••••••••••••••• ⟨१६⟩ कुऱि सभैयोम् पणियाल् ••••••••••
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
+⟨1⟩ Uṭaiyār śrīrājentracōḻadēvaṟkē yāṇṭu 21 Āvatē kēraḷāntakavaḷanāṭṭu Uṟaiūrk kūṟṟattu brahmadēyam • • • ⟨2⟩ turvvēdimaṅkalattu peruṅkuṟi sabhaiyōm Iṟaikāvalāka viṟṟukkuṭutta nilavilai Āvāṇam Innāṭṭu mīkoṭṭu nāṭṭu ⟨3⟩ tirumēṟkōyilāṉa jananāta viṇṇakar Āḻvārkku nāṅkaḷē cantrātittaval Iṟai Iṟuttu kuṭukka kaṭavōmāka viṟṟukkuṭutta nila ••••••••••••••••••••••••••••••••• ⟨4⟩ kavaṉ • • yil tiruvaraṅka vāykkālukku teṟku cōḻamātēvi vatikkuk kiḻakku nālāṅ kaṇṇāṟṟum Añcāṅ kaṇṇāṟṟum •••vaṭakkaṭai ••• ⟨5⟩ ṭṭivittan nilattilp pa • • kku teṟku nilattil vaṭakkaṭaiya sabhaiyōmitāṉa cantrātta val Iṟai ⟨6⟩ Iṟuttu koḷḷak kaṭavōmāka viṟṟukkuṭuttukkoṇṭa vilaipporuḷ kuṟṟa maṟṟa •••aṉṟāṭu naṟkācu ⟨7⟩ 120 Ikkācu nūṟṟirupatum koṇṭu Innilam 1/2 yum Iṟaikāvalāka viṟṟukkuṭuttOm Ittiru •••••••••• ⟨8⟩ śaturvvēti maṅkalattupperuṅkuṟi sabhaiyOm Innilattukku ItuvE vilaiyāvaṇamum poruḷmā • • • ⟨9⟩ poruḷ Ōlai kāṭṭakkaṭavarallātārākavum Ipparicu cuṭṭi peruvari cilvari Eccōṟu veṭṭi • • • ⟨10⟩ vācalil pōnta kuṭimai Eppēr paṭṭatum nāṅkaḷē Iṟukka kaṭavōmākavum Innīr veṭṭi pācci • • • ⟨11⟩ tum Āvaṇakkaḷiyē • • c cella Aṟakkoṇṭu Innilam viṟṟu Ippiramāṇappaṭi kalveṭṭik • • ⟨12⟩ ṟakkoṇṭu viṟṟu vilaiyāvaṇañ cētukuṭuttōm ••••••••••••••••••••• ⟨13⟩ caturvvētimaṅkalattu sabhaiyōm Amittanūr •••••••••• ⟨14⟩ koṉṟai tiruvaraṅkanārāyaṇak kiramavittaṉum paṇiyāl •••••••••• ⟨15⟩ • • patilum Inilam Araikkum vilaikāṇi •••iṟaikāvalāka •••••••••••••••••• ⟨16⟩ kuṟi sabhaiyōm paṇiyāl ••••••••••
+</details>

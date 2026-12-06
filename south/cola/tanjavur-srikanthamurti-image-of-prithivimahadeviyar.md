@@ -1,0 +1,17 @@
++++
+title = "Tañjāvūr Śrīkaṇṭhamūrti Image of Pṛithivīmahādēviyār"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.south.cola.tanjavur-srikanthamurti-image-of-prithivimahadeviyar`](https://indike.org/pramana/inp.epigraphy.south.cola.tanjavur-srikanthamurti-image-of-prithivimahadeviyar) · **Language:** `ta`
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+फ़िर्स्त् फ़चॆ. ⟨१⟩ [स्व]स्ति श्रीः ॥ उटै- ⟨२⟩ [या]र् श्रीराजराजदॆ- ⟨३⟩ [व]र् [नम्पिरा]ट्टियार् ⟨४⟩ [प्ड़िथुवि]महाद्[ऎ]वि- ⟨५⟩ [य्]आर् श्रीराजरा[जीश्व]- ⟨६⟩ [रम्] उटै[यार् कॊयि]- ⟨७⟩ [लि]ल् [याण्]टु इ[रुपत्]- ⟨८⟩ [तॊऩ्]पता[वतु वरै] ⟨९⟩ [ऎऴुन्तरुळुवित्त चॆ ?]- ⟨१०⟩ प्पुत्[तिरुमॆऩि उटै ?]- ⟨११⟩ [य्]आर् कॊयि[लि]ल् [मुऴ]- ⟨१२⟩ त्ताल् अ[ळन्तुम्] ⟨१३⟩ पॊऩ् [आटवल्ला ?]- ⟨१४⟩ [ऩ् ऎऩ्ऩु]ङ्कल्ल्[आ]- ⟨१५⟩ ल् निऱै ऎटु[त्तुङ्]- ⟨१६⟩ [क]ल्लिल् वॆट्टि[ऩ]- ⟨१७⟩ [पटि] ||— [१*] पा[दा]दिकॆश्[आ]- ⟨१८⟩ [न्त]म् [मु]क्कालॆ ना[ल्] ⟨१९⟩ [वि]र[ल् उच]रत्तु [नालु] ⟨२०⟩ श्रीह[स्त]त्तॊटु[म्] ⟨२१⟩ सुखासनमा[कक्क]न[मा]- ⟨२२⟩ क ऎऴुन्तरुळु[वि]त्त श्री- ⟨२३⟩ कण्ठ[मू][र्]त्तिकळ् ति[रु]- ⟨२४⟩ [मॆऩि] ऒऩ्ऱु ||— [२*] र[त्न]- ⟨२५⟩ न्यासञ्चॆय्तु ⟨२६⟩ [इ]वर् ऎऴुन्तरुळि इ- सॆचॊन्द् फ़चॆ. ⟨२७⟩ रुन्त ना[ल्] विरल् उच- ⟨२८⟩ रत्तु पत्मम् ऒऩ्ऱु [||— ३*] ⟨२९⟩ ऒऩ्ऱरैयॆ अ- ⟨३०⟩ रैक्काल् मुऴनीळ- ⟨३१⟩ त्तु मुक्कालॆ नाल् ⟨३२⟩ [वि]रलरै अकलत्- ⟨३३⟩ [तु] अऱुविरलरै उ- ⟨३४⟩ [च]रत्तु पीठम् ऒऩ् ⟨३५⟩ ऱु ||— [४*] इवरैक्कवित्- ⟨३६⟩ त मूऩ्ऱॆ मुक्कालॆ ⟨३७⟩ ऒरुविरलरैच्चुऱ्- ⟨३८⟩ [ऱिऱ्]कऩमाकच्चॆ[य्]त ⟨३९⟩ [प्र]भै ऒऩ्ऱु [||— ५*] इव- ⟨४०⟩ र्क्कुक्कुटुत्तऩ |— [६*] ⟨४१⟩ [ति]रुक्कम्पि ऒरणै- ⟨४२⟩ [यिन्]आ[ऱ्]पॊऩ् इरु- ⟨४३⟩ क[ऴ]ञ्चॆय् कुऩ्ऱि [||— ७*] ⟨४४⟩ [ति]रुक्कैय्क्काऱै ⟨४५⟩ ऒऩ्ऱु पॊऩ् ना- ⟨४६⟩ [ऱ्]कऴञ्चॆय् मुक्का- ⟨४७⟩ लाक इरण्टिनाऱ्- ⟨४८⟩ पॊऩ् ऒऩ्पतिऩ् क- ⟨४९⟩ ऴञ्चरै ||— [८*] तिरुक्कै- ⟨५०⟩ य्क्[क्]आऱै ऒऩ्ऱु ⟨५१⟩ पॊऩ् नाऱ्कऴञ्चॆ- ⟨५२⟩ य् मुक्कालॆ इरण्टु थिर्द् फ़चॆ. ⟨५३⟩ मञ्चाटि ||— [९*] तिरुक्कै- ⟨५४⟩ य्क्काऱै ऒऩ्ऱु ⟨५५⟩ पॊऩ् नाऱ्क[ऴ]ञ्- ⟨५६⟩ चरैयॆ मूऩ्ऱु ⟨५७⟩ मञ्चाटि [||— १०*] ⟨पगॆ ४०१⟩
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
+First face. ⟨1⟩ [sva]sti śrīḥ [||*] Uṭai- ⟨2⟩ [yā]r śrīrājarājade- ⟨3⟩ [va]r [nampirā]ṭṭiyār ⟨4⟩ [pṛithuvi]mahād[e]vi- ⟨5⟩ [y]ār śrīrājarā[jīśva]- ⟨6⟩ [ram] Uṭai[yār koyi]- ⟨7⟩ [li]l [yāṇ]ṭu I[rupat]- ⟨8⟩ [toṉ]patā[vatu varai] ⟨9⟩ [eḻuntaruḷuvitta ce ?]- ⟨10⟩ pput[tirumeṉi Uṭai ?]- ⟨11⟩ [y]ār koyi[li]l [muḻa]- ⟨12⟩ ttāl A[ḷantum] ⟨13⟩ poṉ [āṭavallā ?]- ⟨14⟩ [ṉ Eṉṉu]ṅkall[ā]- ⟨15⟩ l niṟai Eṭu[ttuṅ]- ⟨16⟩ [ka]llil veṭṭi[ṉa]- ⟨17⟩ [paṭi] ||— [1*] pā[dā]dikeś[ā]- ⟨18⟩ [nta]m [mu]kkāle nā[l] ⟨19⟩ [vi]ra[l Uca]rattu [nālu] ⟨20⟩ śrīha[sta]ttoṭu[m] ⟨21⟩ sukhāsanamā[kakka]na[mā]- ⟨22⟩ ka Eḻuntaruḷu[vi]tta śrī- ⟨23⟩ kaṇṭha[mū][r]ttikaḷ ti[ru]- ⟨24⟩ [meṉi] Oṉṟu ||— [2*] ra[tna]- ⟨25⟩ nyāsañceytu ⟨26⟩ [i]var Eḻuntaruḷi I- Second face. ⟨27⟩ runta nā[l] viral Uca- ⟨28⟩ rattu patmam Oṉṟu [||— 3*] ⟨29⟩ Oṉṟaraiye A- ⟨30⟩ raikkāl muḻanīḷa- ⟨31⟩ ttu mukkāle nāl ⟨32⟩ [vi]ralarai Akalat- ⟨33⟩ [tu] Aṟuviralarai U- ⟨34⟩ [ca]rattu pīṭham Oṉ ⟨35⟩ ṟu ||— [4*] Ivaraikkavit- ⟨36⟩ ta mūṉṟe mukkāle ⟨37⟩ Oruviralaraiccuṟ- ⟨38⟩ [ṟiṟ]kaṉamākacce[y]ta ⟨39⟩ [pra]bhai Oṉṟu [||— 5*] Iva- ⟨40⟩ rkkukkuṭuttaṉa |— [6*] ⟨41⟩ [ti]rukkampi Oraṇai- ⟨42⟩ [yin]ā[ṟ]poṉ Iru- ⟨43⟩ ka[ḻa]ñcey kuṉṟi [||— 7*] ⟨44⟩ [ti]rukkaiykkāṟai ⟨45⟩ Oṉṟu poṉ nā- ⟨46⟩ [ṟ]kaḻañcey mukkā- ⟨47⟩ lāka Iraṇṭināṟ- ⟨48⟩ poṉ Oṉpatiṉ ka- ⟨49⟩ ḻañcarai ||— [8*] tirukkai- ⟨50⟩ yk[k]āṟai Oṉṟu ⟨51⟩ poṉ nāṟkaḻañce- ⟨52⟩ y mukkāle Iraṇṭu Third face. ⟨53⟩ mañcāṭi ||— [9*] tirukkai- ⟨54⟩ ykkāṟai Oṉṟu ⟨55⟩ poṉ nāṟka[ḻa]ñ- ⟨56⟩ caraiye mūṉṟu ⟨57⟩ mañcāṭi [||— 10*] ⟨Page 401⟩
+</details>

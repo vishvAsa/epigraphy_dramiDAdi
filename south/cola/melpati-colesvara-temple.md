@@ -1,0 +1,65 @@
++++
+title = "Mēlpāṭi, Cōḻēśvara temple, time of Rājakesarivarman Rājarāja, year 29"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.south.cola.melpati-colesvara-temple`](https://indike.org/pramana/inp.epigraphy.south.cola.melpati-colesvara-temple) · **Language:** `ta` · **Date:** 1013
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+स्वस्ति श्री तिरु-मकळ् पोल-प् पॆरु-निल-च्-चॆल्वियुन्= तऩक्के य्-उरिमै [पूण्]टमै मऩ-क्-कॊळ-क् कान्=त[ळुर्]-⟨च्⟩ च्[आ]लै कलम् अऱुत्त्-अरु[ळि] व्[ए]ङ्कै-नाटुङ् कङ्क-पाटियु [नु]ळम्प-पाटियुन् तटीकै-पाटियुङ् कुट-मलै-नाटुङ् कॊल्लमुङ् कलिङ्कमुम् ऎण्-टिचै पुकऴ् तर व्-ईऴ-मण्टलमुम् इरट्ट-पाटि य्-एऴ्’ अरै य्-इलक्कमुन्= तिण्-टिऱल् वॆऩ्ऱि-त् तण्टाऱ्-क् कॊण्ट तन्ऩ् ऎऴिल् वळर् ऊऴि एल्ला [य्]आ[ण्]टुन्= तॊऴुत⟨क्⟩ऐ विळङ्कुम् याण्टे-य् चॆऴियरै-त् तेचु कॊळ् श्री-को-व्-इराज-राज-कॆसरि-पन्मर्-आन श्री-राज-राज-दॆवर्क्कु याण्टु २ १० ९-आवतु जयङ्-कॊण्ट-चॊऴ-मण्टलत्तु-प् पॆरुम्-पाण-प्-पाटि-त्-तू-ञाट्टु म्[ए]ऱ्-प्-पाटि-य्-आ[कि]य राजाश्रय-पुरत्तु नकरत्तोम् आऱ्ऱुरर्-त् तुञ्चिऩ तेवर्क्=कु-प्-पळ्ळि-पटै-य्-आक उटैयार् श्री-राज-राज-दॆवर् ऎङ्कळ् नकरत्[ति]ल् ऎटुप्पित्त्-अरु[ळि]ऩ [ति]रु-अऱिञ्चिकै-[ई]श्वरत्तु महा-दॆवर् [श्री]-को[यि]लुक्कुन् [ति]रु-च्-चुऱ्ऱालैक्कुन् [ति]रु-मुऱ्ऱत्तुक्कुन् [ति]रु-नन्तऩ-वऩत्तुक्कुम्
+
+मट-विळाकत्तुक्कुम्-आ[क] नाङ् कळि-त्-तेवऱ्कु-क् कुटुत्त निलत्तुक्क्’ ऎल्लै नुका व्-ऎऩ्ऩु[म्] आऱ्ऱुक्कु मेऱ्कुम् इव्व्-ऊर् [मु]-म्-मुटि-चोऴ-प्-[प्]ऎरुन्-तॆरुविल् व्यापारि आच्चॆरुमाऩ् वयिर-मेकऩ् तॊट्ट-प्-पा[ऴ्]-आऩ [नि]लत्तिऩ् वट-व्-अरुके-य् नुका-व्-आऱ्ऱि निऩ्ऱुम् इरु-कोल्-अकलत्ताल् मेऱ्कु नोक्कि-[प्] पोऩ पॆरु-वऴि ऎण्-पत्त्’ ऎऴु-[को]ल्-आचऱुतिक्कु वटक्कुम् इव्व्-आचऱुतिये-य् वटक्कु नोक्कि-च् चोळेन्त्र-सिं[हि]श्वरम्-उटैय तेवर् तेव[र]टियार् मत्तवाण-च्-चेरिये-य् ऎ[ऱ]-प् पोऩ तॆरुवुक्कु-क् किऴक्कुञ् चो[ळेन्त्र]-सिंहीश्वरम्-उटैयार् कोयिलिऩ् तॆऱ्किल् ति[रु]-नन्तऩ-वऩत्तिऩ् त्[ऎ]ऩ्ऩ्-अरुके-य् नुका व्-ऎऩ्ऩुम् आऱ्ऱुक्के-य् किऴक्कु नोक्कि नाऱ्-कोल्-अकलत्ताऱ् पोऩ पॆ[रु]-वऴिक्कु-त् तॆऱ्कुम् इन्-नाऱ्-पेर्-ऎल्लैयुळ्ळुम् अक-प्-पट्ट निलम् ऎङ्कळुर् अळन्तु कूऱ्-इट्ट पतिऩ्-ऎण्-चाण् कोल्लाऱ् कुऴि ऐ-य्य्-आयिरत्त्’ [ऒरु-नु]{र}ऱ्ऱु मु-⟨प्⟩-पत्त्’ आऱ्’ अरैयुम् इत्-तेव[ऱ्]कु-त् तेवताऩ-इऱै-य्-इलि-य्-आक-क् कुटुत्तो[म्] इ[न्]-नि[ल]त्त्[आऱे-य्] नुका व्-ऎऩ्ऩु[म्] आऱ्ऱि ऩिऩ्ऱुम् इत्-ते
+
+वर् इन्-निलत्तुक्कुम् इलुप्प्[ऐ]-क् कऴऩिक्कु नीर् पाय्न्त वाय्क्काल् काऱ्-कोल्-अकलत्ताल् इत्-तेवर् इन्-निलत्तुक्कुम् इलुप्पै-क् कऴऩिक्कु निर् पाय-प् पॆऱवुम् इप्-परि[चु] तेवताऩ-[इ]ऱै-य्-इलि-य्-आक-च् चिला-लेकै चॆय्तु कुटुत्तो मेऱ्-पाटि-य्-आऩ राजाश्रय-पुरत्तु नकरत्तोम् इन्-नकरत्तार् चॊल्ल ऎऴुतिऩेऩ् इन्-नकर-क्-करणत्ताऩ् नारायणऩ् अटैक्कलवऩ्-एऩ् इवै य्-ऎऩ्ऩ् ऎऴुत्तु . इतु [प]ऩ्-माहॆश्व⟨र⟩-रक्षै.
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
+svasti śrī tiru-makaḷ pōla-p peru-nila-c-celviyun= taṉakkē y-urimai [pūṇ]ṭamai maṉa-k-koḷa-k kān=ta[ḷur]-⟨c⟩ c[ā]lai kalam aṟutt-aru[ḷi] v[ē]ṅkai-nāṭuṅ kaṅka-pāṭiyu [nu]ḷampa-pāṭiyun taṭīkai-pāṭiyuṅ kuṭa-malai-nāṭuṅ kollamuṅ kaliṅkamum eṇ-ṭicai pukaḻ tara v-īḻa-maṇṭalamum iraṭṭa-pāṭi y-Ēḻ' arai y-ilakkamun= tiṇ-ṭiṟal veṉṟi-t taṇṭāṟ-k koṇṭa tanṉ eḻil vaḷar ūḻi Ēllā [y]ā[ṇ]ṭun= toḻuta⟨k⟩ai viḷaṅkum yāṇṭē-y ceḻiyarai-t tēcu koḷ śrī-kō-v-irāja-rāja-kesari-panmar-āna śrī-rāja-rāja-devarkku yāṇṭu 2 10 9-Āvatu jayaṅ-koṇṭa-coḻa-maṇṭalattu-p perum-pāṇa-p-pāṭi-t-tū-ñāṭṭu m[ē]ṟ-p-pāṭi-y-ā[ki]ya rājāśraya-purattu nakarattōm Āṟṟurar-t tuñciṉa tēvark=ku-p-paḷḷi-paṭai-y-āka Uṭaiyār śrī-rāja-rāja-devar Eṅkaḷ nakarat[ti]l eṭuppitt-aru[ḷi]ṉa [ti]ru-Aṟiñcikai-[Ī]śvarattu mahā-devar [śrī]-kō[yi]lukkun [ti]ru-c-cuṟṟālaikkun [ti]ru-muṟṟattukkun [ti]ru-nantaṉa-vaṉattukkum
+
+maṭa-viḷākattukkum-ā[ka] nāṅ kaḷi-t-tēvaṟku-k kuṭutta nilattukk' ellai nukā v-eṉṉu[m] āṟṟukku mēṟkum Ivv-ūr [mu]-m-muṭi-cōḻa-p-[p]erun-teruvil vyāpāri Āccerumāṉ vayira-mēkaṉ toṭṭa-p-pā[ḻ]-āṉa [ni]lattiṉ vaṭa-v-arukē-y nukā-v-āṟṟi niṉṟum iru-kōl-akalattāl mēṟku nōkki-[p] pōṉa peru-vaḻi Eṇ-patt' eḻu-[kō]l-ācaṟutikku vaṭakkum ivv-ācaṟutiyē-y vaṭakku nōkki-c cōḷēntra-siṁ[hi]śvaram-uṭaiya tēvar tēva[ra]ṭiyār mattavāṇa-c-cēriyē-y e[ṟa]-p pōṉa teruvukku-k kiḻakkuñ cō[ḷēntra]-siṁhīśvaram-uṭaiyār kōyiliṉ teṟkil ti[ru]-nantaṉa-vaṉattiṉ t[e]ṉṉ-arukē-y nukā v-eṉṉum āṟṟukkē-y kiḻakku nōkki nāṟ-kōl-akalattāṟ pōṉa pe[ru]-vaḻikku-t teṟkum in-nāṟ-pēr-ellaiyuḷḷum aka-p-paṭṭa nilam Eṅkaḷur aḷantu kūṟ-iṭṭa patiṉ-eṇ-cāṇ kōllāṟ kuḻi Ai-yy-āyiratt' [oru-nu]{ra}ṟṟu mu-⟨p⟩-patt' āṟ' araiyum it-tēva[ṟ]ku-t tēvatāṉa-Iṟai-y-ili-y-āka-k kuṭuttō[m] I[n]-ni[la]tt[āṟē-y] nukā v-eṉṉu[m] āṟṟi ṉiṉṟum It-tē
+
+var in-nilattukkum ilupp[ai]-k kaḻaṉikku nīr pāynta vāykkāl kāṟ-kōl-akalattāl It-tēvar in-nilattukkum iluppai-k kaḻaṉikku nir pāya-p peṟavum ip-pari[cu] tēvatāṉa-[I]ṟai-y-ili-y-āka-c cilā-lēkai ceytu kuṭuttō mēṟ-pāṭi-y-āṉa rājāśraya-purattu nakarattōm In-nakarattār colla Eḻutiṉēṉ In-nakara-k-karaṇattāṉ nārāyaṇaṉ aṭaikkalavaṉ-ēṉ Ivai y-eṉṉ eḻuttu . Itu [pa]ṉ-māheśva⟨ra⟩-rakṣai.
+</details>
+
+<details open><summary>Translation (en) — English translation by Hultzsch</summary>
+
+(Line 1.) Hail ! Prosperity ! In the 29th year (of the reign) of the glorious king Rājarāja-Kēsarivarman, alias Śrī-Rājarājadēva, who, (in) his life of growing strength, during which,—(in) the belief that, as well as the goddess of fortune, the goddess of the great earth had become his wife,—(he) was pleased to destroy the ships (at) Kāndaḷūr-Śālai and conquered by (his) army, which was victorious in great battles, Vēṅgai-nāḍu, Gaṅga-pāḍi, Nuḷamba-pāḍi, Taḍīga-pāḍi, Kuḍamalai-nāḍu, Kollam, Kaliṅgam, Īḻa-maṇḍalam, (the conquest of which) made (him) famous (in) the eight directions, and the seven and a half lakshas of Iraṭṭa-pāḍi,—deprived the Śeḻiyas of (their) splendour at the very moment when Udag[ai], which is worshipped everywhere, was (most) resplendent;—we, the citizens of Mēṟpāḍi, alias Rājāśrayapuram, in Tūñāḍu, (a subdivision) of Perumbāṇa-pāḍi in Jayaṅkoṇḍa-Śōḻa-maṇḍalam, gave land to the god Mahādēva (Śiva) of the holy Aṟiñjigai-Īśvara (temple),—which the lord Śrī-Rājarājadēva had been pleased to build in our city as a resting-place (? paḷḷi-paḍai) for the king who fell asleep at Āṟṟūr,—for the sacred temple, for the temple enclosure, for the temple court, for the temple garden, and for the environs of the temple.
+(L. 2.) The (four) boundaries of (this land are) to the west of the river called Nugā; to the north of the limit, eighty-seven rods (in length), of the high-road which, at a breadth of two rods, leads westward from the Nugā river along the northern extremity of the waste land of the garden of the merchant (vyāpārin) Āchcherumāṉ Vayiramēgaṉ, (who resides) in the high-street of Mummaḍi-Śōḻa in this village; to the east of the street which leads up northward from this limit to Mattavāṇachchēri, (the quarter) of the dancing-girls of the god of the Śōḷēndrasiṁhīśvara (temple); and to the south of the high-road which, at a breadth of four rods, leads eastward to the river called Nugā along the southern extremity of the temple garden on the south of the temple of the lord Śōḷēndrasiṁhīśvara. The land enclosed within these four great boundaries, (which measures) five thousand one hundred and thirty-six and a half kuḻi by the rod of eighteen spans, by which our village is measured and divided, we gave to this god as tax-free temple land. The channel, a quarter rod in breadth, (which flows) through this land from the river called Nugā (and) supplies water to this land and to the iluppai field of this god, shall (continue to) supply water to this land and to the iluppai field of this god.
+(L. 3.) Thus we, the citizens of Mēṟpāḍi, alias Rājāśrayapuram, having engraved (this) on stone, gave (this land) as tax-free temple land. At the bidding of these citizens, I, the accountant (karaṇattāṉ) of this city, Nārāyaṇaṉ Aḍaikkalavaṉ, wrote (this). This is my writing. This (gift is placed under) the protection of all Māhēśvaras.
+</details>
+
+<details open><summary>Translation (en) — English translation by Emmanuel Francis</summary>
+
+Prosperity! Fortune!
+29th year of the glorious king Rājarāja,aliasthe glorious king Rājarājakesarivarman,
+who ... [meykkīrtti of Rājarāja I Cōḷa]
+The boundaries tot the land that ... has given ... are as follows: west of the river named Nukā; north of ...; east of ...; south of ....
+
+The land comprised between these four great boundaries ... We have given ...
+We, the members of nakaram of ...
+
+...
+...
+...
+</details>
+
+<details open><summary>Translation (en) — English translation by Hultzsch</summary>
+
+Hail! Prosperity! In the 29th year of the reign of the glorious king Rājarāja-Kesarivarman, alias Śrī-Rājarājadeva, who, in his life of growing strength, during which,——in the belief that, as well as the goddess of fortune, the goddess of the great earth had become his wife,——he was pleased to destroy the ships at Kāntaḷūr-Cālai and conquered by his army, which was victorious in great battles, Vēṅkai-nāṭu, Kaṅka-pāṭi, Nuḷampa-pāṭi, Taṭīka-pāṭi, Kuṭamalai-nāṭu, Kollam, Kaliṅkam, Īḻa-maṇṭalam, the conquest of which made him famous in the eight directions, and the seven and a half lakṣas of Iraṭṭa-pāṭi,——deprived the Ceḻiyas of their splendour at the very moment when Utakai, which is worshipped everywhere, was most resplendent;——we, the citizens of Mēṟpāṭi, alias Rājāśrayapuram, in Tūñāṭu, a subdivision of Perumpāṇa-pāṭi in Jayaṅkoṇṭa-Cōḻa-maṇṭala, gave land to the god Mahādeva Śiva of the holy Aṟiñcikai-Īśvara temple,——which the lord Śrī-Rājarājadeva had been pleased to build in our city as a resting-place ? paḷḷi-paṭai for the king who fell asleep at Āṟṟūr,——for the sacred temple, for the temple enclosure, for the temple court, for the temple garden, and for the environs of the temple.
+
+The four boundaries of this land are to the west of the river called Nukā; to the north of the limit, eighty-seven rods in length, of the high-road which, at a breadth of two rods, leads westward from the Nukā river along the northern extremity of the wasteland of the garden of the merchant vyāpārin Āccerumāṉ Vayiramēkaṉ, who resides in the high-street of Mummaṭi-Cōḻa in this village; to the east of the street which leads up northward from this limit to Mattavāṇaccēri, the quarter of the dancing-girls of the god of the Cōḷēndrasiṁhīśvara temple; and to the south of the high-road which, at a breadth of four rods, leads eastward to the river called Nukā along the southern extremity of the temple garden on the south of the temple of the lord Cōḷendrasiṁhīśvara. The land enclosed within these four great boundaries, which measures five thousand one hundred and thirty-six and a half kuḻis by the rod of eighteen spans, by which our village is measured and divided, we gave to this god as tax-free temple land. The channel, a quarter rod in breadth, which flows through this land from the river called Nukā and supplies water to this land and to the iluppai field of this god, shall continue to supply water to this land and to the iluppai field of this god.
+
+Thus we, the citizens of Mēṟpāṭi, alias Rājāśrayapuram, having engraved this on stone, gave this land as tax-free temple land. At the bidding of these citizens, I, the accountant karaṇattāṉ of this city, Nārāyaṇaṉ Aṭaikkalavaṉ, wrote this. This is my writing. This gift is placed under the protection of all Māheśvaras.
+</details>
+
+<details><summary>Edition / Commentary — SII 3.15 (ed. Eugen Julius Theodor Hultzsch)</summary>
+
+स्वस्ति श्री [.] तिरुमकळ् पॊलप्पॆरुनिलच्चॆल्वियुन्=तऩक्कॆयुरिमै पूण्टमै मऩक्कॊळ्क्कान्=तळूर् चालै कलमऱुत्तरुळि वॆङ्कैनाटुङ्कङ्कपाटियुनुळम्पपाटियुन्तटीकपाटियुङ्कुटमलैनाटुङ्कॊल्लमुङ्कलिङ्कमुमॆण्टिचै पुकऴ् तरवीऴमण्टलमुमिरट्टपाटियॆऴरैयिलक्कमुन्=तिण्टिऱल् वॆऩ्ऱित्तण्टाऱ्क्कॊण्ट तन्ऩॆऴिल् वळरूऴि ऎल्लायाण्टुन्=तॊऴुतकै विळङ्कुम् याण्टॆय् चॆऴियरैत्तॆचु कॊळ् श्रीकॊविराजराजकॆसरिपन्मरान श्रीराजराजदॆवर्क्कु याण्टु २ १० ९ आवतु जयङ्कॊण्टचॊऴमण्टलत्तुप्पॆरुम्पाणप्पाटित्तूञाट्टु मॆऱ्प्पाटियाकिय राजाश्रयपुरत्तु नकरत्तॊम् आऱ्ऱूरर्त्तुञ्चिऩ तॆवर्क्कुप्पळ्ळिपटैयाक उटैयार् श्रीराजराजदॆवर् ऎङ्कळ् नकरत्तिलॆटुप्पित्तरुळिऩ तिरु अऱिञ्चिकैईश्वरत्तु महादॆवर् श्रीकॊयिलुक्कुन्तिरुच्चुऱ्ऱालैक्कुन्तिरुमुऱ्ऱत्तुक्कुन्तिरुनन्तऩवऩत्तुक्कुम्
+
+मटविळाकत्तुक्कुमाक नाङ्कळित्तॆवऱ्कुक्कुटुत्त निलत्तुक्कॆल्लै नुकावॆऩ्ऩुमाऱ्ऱुक्कु मॆऱ्कुम् इव्वूर् मुम्मटिचॊऴप्पॆरुन्तॆरुविल् व्यापारि आच्चॆरुमाऩ् वयिरमॆकऩ् तॊट्टप्पाऴाऩ निलत्तिऩ् वटवरुकॆय् नुकावाऱ्ऱिनिऩ्ऱुमिरुकॊलकलत्ताल् मॆऱ्कु नॊक्किप्पॊऩ पॆरुवऴि ऎण्पत्तॆऴुकॊलाचऱुतिक्कु वटक्कुमिव्वाचऱुतियॆय् वटक्कु नॊक्किच्चॊळॆन्त्रसिंहीश्वरमुटैय तॆवर् तॆवरटियार् मत्तवाणच्चॆरियॆयॆऱप्पॊऩ तॆरुवुक्कुक्किऴक्कुञ्चॊ ळॆन्त्रसिंहीश्वरमुटैयार् कॊयिलिऩ् तॆऱ्किल् तिरुनन्तऩवऩत्तिऩ् तॆऎऩ्ऩरुकॆय् नुकरवॆऩ्ऩुमाऱ्ऱुक्कॆय् किऴक्कु नॊक्कि नाऱ्कॊलकलत्ताऱ्पॊऩ पॆरुवऴिक्कुत्तॆऱ्कुमिन्नाऱ्पॆरॆल्लैयुळ्ळुमकप्पट्ट निलम् ऎङ्कळूरळन्तु कूऱिट्ट पतिऩॆण्चाण्कॊ{ल्}लाऱ्कुऴि ऐय्यायिरत्तॊरुनूऱ्ऱु मु⟨प्⟩पत्ताऱरैयुमित्तॆवऱ्कुत्तॆवताऩ इऱैयिलियाकक्कुटुत्तॊम् [.] इन्निलत्ताऱॆय् नुकरवॆऩ्ऩुमाऱ्ऱिऩिऩ्ऱुम् इत्तॆ
+
+वरिन्निलत्तुक्कुमिलुप्पैक्कऴऩिक्कुनीर् पाय्न्त वाय्क्काल् काऱ्कॊलकलत्ताल् इत्तॆवरिन्निलत्तुक्कुमिलुप्पैक्कऴऩिक्कुनीर् पायप्पॆऱवुमिप्परिचु तॆवताऩैऱैयिलियाकच्चिलालॆकै चॆय्तु कुटुत्तॊमॆऱ्पाटियाऩ राजाश्रयपुरत्तु नकरत्तॊम् [.] इन्नकरत्तार् चॊल्ल ऎऴुतिऩॆऩ् इन्नकरक्करणत्ताऩ् नारायणऩटैक्कलवऩॆऩ् [.] इवैयॆऩ्ऩॆऴुत्तु .. इतु पऩ्माहॆश्व⟨र⟩रक्षै ..
+</details>

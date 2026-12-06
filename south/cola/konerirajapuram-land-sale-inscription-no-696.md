@@ -1,0 +1,17 @@
++++
+title = "Kōnērirājapuram land sale inscription (No. 696)"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.south.cola.konerirajapuram-land-sale-inscription-no-696`](https://indike.org/pramana/inp.epigraphy.south.cola.konerirajapuram-land-sale-inscription-no-696) · **Language:** `ta` · **Date:** 1110
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+[तॆxत्.] ⟨१⟩ श्रीपुकऴ्मातु विळङ्क जयमातु विरुम्प निलमकळ् वळर मलर्मकळ् पुणर उरिमैयिऱ् चिऱन्त मणिमुटि चूटि मिनवर् निलैकॆट विल्लवर् कुलैत[र ऎऩ मन्नवर्] इटुतिऱै इटत्तिक्कऩैत्तुम् तन् चक्करनटात्[ति विर]सिङ्हासनत्तु अवनिमुऴुतुटैयाळॊटु विऱ्ऱिरुन्तरुळिय कॊविराजकॆसरिपऩ्मरान त्रिभुवनच्चक्करवत्तिकळ् श्रीकॊलॊ- ⟨२⟩ [त्तुङ्क]चॊऴदेवऱ्कु याण्टु ४० आवतु उय्[य*]क्कॊण्टार् वळनाट्टु वॆण्णाट्टु पावैक्कुटियान नित्तविनॊतच्चरुप्पॆतिमङ्कलत्तु [ऒलॊहि] महासभैयॊम् इव्वाट्टै इषभनायऱ्ऱु पू[र्*]व्वपक्षत्तु तिङ्कट् किऴमैयुम् त्रियोदशियुम् पॆऱ्ऱ अत्तत्ति नान्ऱु नम्मुर् तिरुमॆऱ्कॊयिलाऴ्वान् कॊ[यि*]लिलॆ कू- ⟨३⟩ ट्टक् कुऱैक्कूटि इरुन्तु पणिप्पणियाल् पणित्तु इन्नाट्टु ब्रह्मदेशम् तिरुनलत्तु तिरुनलम् उटैयार् कॊयिलिल् आदिचण्डेश्वरदेवर् पण्टारत्तु तॆवर्कऩ्मिकळिटै नाङ्कळ् कॊण्ट काचु इरण्टरैयुम् विलै • म् काचु अरैयुम् आक काचु मुन्ऱुम् शण्डेश्वरदेवर्कन्मिकळ् पक्कल् कॊण्टु मार्कऴित् तिरुवाति- ⟨४⟩ रैत् तिरुनाळिलुम् वैकाचित् तिरुनाळिलुम् शेविक्कुम् श्रीमाहेश्वररै अमुतु चॆविक्क इऱैयिलि चॆ[य्*]तु कुटुत्त निलमावतु [श्री]मतुरान्तकवतिक्कु किऴक्कु श्रीचॊऴकॆरळवाक्कालुक्कु वटक्कु नालाङ् कण्णाऱ्ऱु ••••• निलम् मुम्मावरैयुम् किऴ्पाऱ्कॆल्लै वॆम्पटिकळ् चन्तिरचॆकरन् निलत्तुक्कु मॆर्कु इत्तॆन्पाऱ्कॆल्लै राजॆन्त्रचॊऴन् व •••••- ⟨५⟩ न् विऴुमियॊनॆन् इक्कालुक्कु वटक्कुम् मॆल्पाऱ्कॆल्लै इत्तॆवर् तन्म ••• तॆव विळाकत्तुक् किऴक्कु वटपाऱ्कॆल्लै इम्मटपुऱत्तुक्कु तॆऱ्कुम् आक पॆरुनान्कॆल्लैक्कुळ्ळु नटुपट्ट निलम् मुम्मावरैयुम् पॊत्तकप्पटि ऎऱ्ऱच् चुरुक्कम् उळ्ळटङ्क इऱैयिलि ••••• पॆरुवाचल्वरि ऎच्चॊऱु कूऱ्ऱरिचि वॆलिक्काचुम् म १
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
+[Text.] ⟨1⟩ śrīpukaḻmātu viḷaṅka jayamātu virumpa nilamakaḷ vaḷara malarmakaḷ puṇara Urimaiyiṟ ciṟanta maṇimuṭi cūṭi minavar nilaikeṭa villavar kulaita[ra Eṉa mannavar] Iṭutiṟai Iṭattikkaṉaittum tan cakkaranaṭāt[ti vira]siṅhāsanattu Avanimuḻutuṭaiyāḷoṭu viṟṟiruntaruḷiya kovirājakesaripaṉmarāna tribhuvanaccakkaravattikaḷ śrīkolo- ⟨2⟩ [ttuṅka]coḻadēvaṟku yāṇṭu 40 Āvatu Uy[ya*]kkoṇṭār vaḷanāṭṭu veṇṇāṭṭu pāvaikkuṭiyāna nittavinotaccaruppetimaṅkalattu [olohi] mahāsabhaiyom Ivvāṭṭai Iṣabhanāyaṟṟu pū[r*]vvapakṣattu tiṅkaṭ kiḻamaiyum triyōdaśiyum peṟṟa Attatti nānṟu nammur tirumeṟkoyilāḻvān ko[yi*]lile kū- ⟨3⟩ ṭṭak kuṟaikkūṭi Iruntu paṇippaṇiyāl paṇittu Innāṭṭu brahmadēśam tirunalattu tirunalam Uṭaiyār koyilil Ādicaṇḍēśvaradēvar paṇṭārattu tevarkaṉmikaḷiṭai nāṅkaḷ koṇṭa kācu Iraṇṭaraiyum vilai • m kācu Araiyum Āka kācu munṟum śaṇḍēśvaradēvarkanmikaḷ pakkal koṇṭu mārkaḻit tiruvāti- ⟨4⟩ rait tirunāḷilum vaikācit tirunāḷilum śēvikkum śrīmāhēśvararai Amutu cevikka Iṟaiyili ce[y*]tu kuṭutta nilamāvatu [śrī]maturāntakavatikku kiḻakku śrīcoḻakeraḷavākkālukku vaṭakku nālāṅ kaṇṇāṟṟu ••••• nilam mummāvaraiyum kiḻpāṟkellai vempaṭikaḷ cantiracekaran nilattukku merku Ittenpāṟkellai rājentracoḻan va •••••- ⟨5⟩ n viḻumiyonen Ikkālukku vaṭakkum melpāṟkellai Ittevar tanma ••• teva viḷākattuk kiḻakku vaṭapāṟkellai Immaṭapuṟattukku teṟkum Āka perunānkellaikkuḷḷu naṭupaṭṭa nilam mummāvaraiyum pottakappaṭi Eṟṟac curukkam Uḷḷaṭaṅka Iṟaiyili ••••• peruvācalvari Eccoṟu kūṟṟarici velikkācum ma 1
+</details>
