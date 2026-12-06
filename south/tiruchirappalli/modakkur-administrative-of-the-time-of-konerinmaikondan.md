@@ -1,0 +1,17 @@
++++
+title = "Modakkūr administrative of the time of (?) Kōṉēriṉmaikoṇḍāṉ:"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.south.tiruchirappalli.modakkur-administrative-of-the-time-of-konerinmaikondan`](https://indike.org/pramana/inp.epigraphy.south.tiruchirappalli.modakkur-administrative-of-the-time-of-konerinmaikondan) · **Language:** `ta` · **Date:** 1250
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+श्री परकॆसरि ⟨१⟩ त्रि[भु]वऩच्चक्रवत्ति कॊऩॆरिमैकॊण्टाऩ् वटकॊङ्किल् नरैयऩूर् नाट्टु अटिक्किऴ्त्तळमुम् [पॊङ्]कलूर्क्काल् किरऩूर् उळ्ळिट्ट ऊर्कळुम् अलङ्कियम् तऩि •••ल् पॊङ्कलूर्क्काल्नाटु तलैयूर्नाटु वटकरै मणलूर्नाटु अरैयनाटु किऴङ्कनाटु वॆङ्कालनाटु तट्टैयूर्नाटु इटैप्पुऴुतिनाटु का[ङ्क्]आकवनाटु विरचॊऴवळनाटु वलुप्पुनाटु कुऱुपुनाटु ⟨२⟩ वटपरिचारनाटु काञ्चिक्कूवल्नाटु पून्तुरैऩाटु किऴ्प्पालिऩाटु वटकरैनाटु इन्नाटुकळिल् चिवब्राह्मणक् काणियाळऱ्कुम् तानत्[ता]र्क्कुम् तिरुप्पाण्टिक्कॊटुमुटि ताऩ[त*]ताऱ्कुम् करुवूरिल् ताऩ[त्ता]ऱ्कुम् वॆञ्चमाक्कूटल् ताऩत्ताऱ्कुम् तिरुमुरुकन्पूण्टित् ताऩत्ताऱ्कुम् अविऩाचिआळुटैयार् कॊयिल् ताऩत्ताऱ्कु[म्] तिरुमुक्कूटल् ताऩत्ताऱ्कुम् मऩ्ऩियूर् [ताऩ*]त्ताऱ्कुम् नमॊलै कुटुत्त(प्)पटि- ⟨३⟩ कळाल् उळ्ळ ऒट्टुअ[च्]चु इऴऩ्तॊम् कूत्ताटुऩायनाऱ्कुत् ताङ्कळ् इट्टुक्कुटुत्त अमैप्पि[ऩ्]पटिक्कु नमॊलै यिट्टुत् तण्टक् कटवतल्लवाकवुम् नाटुपिटित्त चामन्तर्कळुक्कुत् ताङ्कळ् कुटुत्तुवरुम् वॆण्टुकॊळ् कुटुक्कक् कटवर्कळल्लवाकवुम् नमॊलै ऎटुत्तुवरु[म्]मवर्कळुक्कु नम्- ⟨४⟩ [प]णङ् कुटुत्तुप् पॊतुवार्कळाकवुम् नम्तूतऱ्कु वऴिवरवु चॊऱु इटक्कटवर्कळल्[लवा]कवुम् इवर्कळुक्कु कैयरिचि ऎरित्तिटक् कटवरल्लवाकवुम् इप्पणम् इरण्टुम् पण[म्] कुटुत्तुप्पॊतुम् ऊर्कळ् इऱुत्तुप् पॊतुवार्कळाकवुम् इतुक्कु नमक्कु इवर्कळ् तन्त अच्चु अऱुनू[ऱ्] • • • ⟨५⟩ [पा]टाक कुटुत्तमैक्कु पतुवारर् अच्चु तरक्कटवतल्लवाकवुम् इप्पटिक्कु चॆम्पिलुञ् चिलैयिलुम् वॆट्टिक् कॊळ्वार्कळाकवुम् इप्पटिक्कुप् पिटिपाटाक नमॊलै कुटुत्तॊम् इवै तॊण्[टैमान्] ऎऴुत्तु इवै कुरुकुलरायऩ् ऎऴुत्तु आण्टु ३ आवतु ॥
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
+śrī parakesari ⟨1⟩ tri[bhu]vaṉaccakravatti koṉerimaikoṇṭāṉ vaṭakoṅkil naraiyaṉūr nāṭṭu Aṭikkiḻttaḷamum [poṅ]kalūrkkāl kiraṉūr Uḷḷiṭṭa Ūrkaḷum Alaṅkiyam taṉi •••l poṅkalūrkkālnāṭu talaiyūrnāṭu vaṭakarai maṇalūrnāṭu Araiyanāṭu kiḻaṅkanāṭu veṅkālanāṭu taṭṭaiyūrnāṭu Iṭaippuḻutināṭu kā[ṅk]ākavanāṭu viracoḻavaḷanāṭu valuppunāṭu kuṟupunāṭu ⟨2⟩ vaṭaparicāranāṭu kāñcikkūvalnāṭu pūnturaiṉāṭu kiḻppāliṉāṭu vaṭakaraināṭu Innāṭukaḷil civabrāhmaṇak kāṇiyāḷaṟkum tānat[tā]rkkum tiruppāṇṭikkoṭumuṭi tāṉa[ta*]tāṟkum karuvūril tāṉa[ttā]ṟkum veñcamākkūṭal tāṉattāṟkum tirumurukanpūṇṭit tāṉattāṟkum Aviṉāciāḷuṭaiyār koyil tāṉattāṟku[m] tirumukkūṭal tāṉattāṟkum maṉṉiyūr [tāṉa*]ttāṟkum namolai kuṭutta(p)paṭi- ⟨3⟩ kaḷāl Uḷḷa Oṭṭua[c]cu Iḻaṉtom kūttāṭuṉāyanāṟkut tāṅkaḷ Iṭṭukkuṭutta Amaippi[ṉ]paṭikku namolai yiṭṭut taṇṭak kaṭavatallavākavum nāṭupiṭitta cāmantarkaḷukkut tāṅkaḷ kuṭuttuvarum veṇṭukoḷ kuṭukkak kaṭavarkaḷallavākavum namolai Eṭuttuvaru[m]mavarkaḷukku nam- ⟨4⟩ [pa]ṇaṅ kuṭuttup potuvārkaḷākavum namtūtaṟku vaḻivaravu coṟu Iṭakkaṭavarkaḷal[lavā]kavum Ivarkaḷukku kaiyarici Erittiṭak kaṭavarallavākavum Ippaṇam Iraṇṭum paṇa[m] kuṭuttuppotum Ūrkaḷ Iṟuttup potuvārkaḷākavum Itukku namakku Ivarkaḷ tanta Accu Aṟunū[ṟ] • • • ⟨5⟩ [pā]ṭāka kuṭuttamaikku patuvārar Accu tarakkaṭavatallavākavum Ippaṭikku cempiluñ cilaiyilum veṭṭik koḷvārkaḷākavum Ippaṭikkup piṭipāṭāka namolai kuṭuttom Ivai toṇ[ṭaimān] Eḻuttu Ivai kurukularāyaṉ Eḻuttu Āṇṭu 3 Āvatu [||*]
+</details>

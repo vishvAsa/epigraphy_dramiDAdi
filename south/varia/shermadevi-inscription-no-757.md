@@ -1,0 +1,17 @@
++++
+title = "Shermadevi inscription (No. 757)"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.south.varia.shermadevi-inscription-no-757`](https://indike.org/pramana/inp.epigraphy.south.varia.shermadevi-inscription-no-757) · **Language:** `ta`
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+⟨१⟩ स्वस्ति श्री ॥ कॊच्चटैयवऱ्मरायिऩ उट् ऐ [यार्] श्रीचु न्त रचॊऴपाण्टियतॆवऱ्- ⟨२⟩ कु याण्टु १२ आवतु राजराजपाण्टिनाट्टु उत्तमचॊऴवळनाट्टु मुळ्ळिनाट्टु ब्रह्म [त्]ऎचम् निकरि- ⟨३⟩ लिचॊऴ चतुर्व्वे तिमङ्कलत्तु चॊळॆ न्ति रचिङ्क ई श्व रत्तु श्रीकयिलायमुट् ऐ यार् श्रीकॊयि- ⟨४⟩ लिलुम् अकनाऴिक् ऐ शिवब्राह्म णर् मातॆवऩ् भवाग्र णियुम् व्[आ]सुदे वऩ् श्रीक ण्ठभ ट्टनुम् अम्पलव- ⟨५⟩ ऩ् नक्कविताऩपट्टनुम् चङ्करनारायण नक्कपिराऩ्पट्टनुम् चङ्करन्[आ*]रायणऩ् करुमाणिक्कम् ऒऱ्ऱियूर् ⟨६⟩ कामनुम् चङ्करन्[आ*]रायणऩ् अटिकळुम् उळ्ळिट्ट अकनाऴिकै शिवब्राह्म णरॊम् ऎङ्कळ् ऐ इक्कॊयि- ⟨७⟩ लिल् तिरुच्चुऱ्ऱुमाटम् ऎटुक्क विचत्तुक्कुक् कॊण्ट काचुक्कु इव्वूर् वासिष्ट ऩ् पॆरुमरुतर् श्रीकण्ट ⟨८⟩ तामॊ दरभट्ट न् पक्कल् कॊण्ट काचु ३६ इक्काचु मुप्पत्ता(आ)ऱुक्कुम् पॊलियूट्टाक इवू[र्] श्रीकयिला- ⟨९⟩ समुटैयार् श्रीकॊयिलिल् [च] न्ति रातित्तवऱ् नित्तम् उऴक्कु [नॆय् अ]ट्टि ऒरु तिरुनॊ न्ता विळक् कॆरिप्पॊमाकवु- ⟨१०⟩ म् इ दे वार्च्चऩै पणि विलैयुम् ऒऱ्ऱियुम् धर्मदा ऩमुम् स्त्रिध ऩमुम् इप्पणि कॊळ्वारॆ इविळक् कॆरिप्पराकवुम् ⟨११⟩ इप्परिचु इप्पङ्कु कॊळ्वार्[ऎ] ऎरिप्पाराकवुम् इप्परिचु ऎरियातु विटिल् अऩ्ऱाळ् कॊविऩुक्कु तिङ्कळ्तॊ- ⟨१२⟩ ऱु मुऩ्ऱु काचु तण्टमुम् वै च्चु पिऩ्ऩैयुम् इत्तिरुनॊ न्ता विळक् कॊऩ्ऱु नित्तम् उऴक्कु नॆय् ⟨१३⟩ अट्टि ऎरिप्पॊमाऩॊम् मातॆवऩ् भ वाक्किरणि उळ्ळिट्ट शिवब्राह्म णरॊम् श्रीक ण्ठ न् तामॊतर- ⟨१४⟩ पट्टऩुक्कु पल् मायॆ श्व र र क्षै ॥ ⟨१५⟩ इक्काचु कॊण्टु इविळक् [क्]ऎरिक्कक् कटवऩाऩ अ[म्]पलव[ऩ्] तिरुवारुर ऩॆऴुत्तु इतु कॊण्- ⟨१६⟩ टिविळक् कॆरिक्ककटव[ऩ्] यिवॊलै ऎऴुतिऩ चङ्करनार्[आ*]यण नक्कपिराऩ्पट्ट नॆ[ऴु]त्तु इक्का- ⟨१७⟩ [चु] कॊण्टि•••• ऒऱ्ऱि•• ऎऴुत्तु ॥
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
+⟨1⟩ svasti śrī [||*] koccaṭaiyavaṟmarāyiṉa Uṭ ai [yār] śrīcu nta racoḻapāṇṭiyatevaṟ- ⟨2⟩ ku yāṇṭu 12 Āvatu rājarājapāṇṭināṭṭu Uttamacoḻavaḷanāṭṭu muḷḷināṭṭu brahma [t]ecam nikari- ⟨3⟩ licoḻa caturvvē timaṅkalattu coḷe nti raciṅka Ī śva rattu śrīkayilāyamuṭ ai yār śrīkoyi- ⟨4⟩ lilum Akanāḻik ai śivabrāhma ṇar mātevaṉ bhavāgra ṇiyum v[ā]sudē vaṉ śrīka ṇṭhabha ṭṭanum Ampalava- ⟨5⟩ ṉ nakkavitāṉapaṭṭanum caṅkaranārāyaṇa nakkapirāṉpaṭṭanum caṅkaran[ā*]rāyaṇaṉ karumāṇikkam Oṟṟiyūr ⟨6⟩ kāmanum caṅkaran[ā*]rāyaṇaṉ Aṭikaḷum Uḷḷiṭṭa Akanāḻikai śivabrāhma ṇarom Eṅkaḷ ai Ikkoyi- ⟨7⟩ lil tiruccuṟṟumāṭam Eṭukka vicattukkuk koṇṭa kācukku Ivvūr vāsiṣṭa ṉ perumarutar śrīkaṇṭa ⟨8⟩ tāmo darabhaṭṭa n pakkal koṇṭa kācu 36 Ikkācu muppattā(ā)ṟukkum poliyūṭṭāka Ivū[r] śrīkayilā- ⟨9⟩ samuṭaiyār śrīkoyilil [ca] nti rātittavaṟ nittam Uḻakku [ney A]ṭṭi Oru tiruno ntā viḷak kerippomākavu- ⟨10⟩ m I dē vārccaṉai paṇi vilaiyum Oṟṟiyum dharmadā ṉamum stridha ṉamum Ippaṇi koḷvāre Iviḷak keripparākavum ⟨11⟩ Ipparicu Ippaṅku koḷvār[e] Erippārākavum Ipparicu Eriyātu viṭil Aṉṟāḷ koviṉukku tiṅkaḷto- ⟨12⟩ ṟu muṉṟu kācu taṇṭamum vai ccu piṉṉaiyum Ittiruno ntā viḷak koṉṟu nittam Uḻakku ney ⟨13⟩ Aṭṭi Erippomāṉom mātevaṉ bha vākkiraṇi Uḷḷiṭṭa śivabrāhma ṇarom śrīka ṇṭha n tāmotara- ⟨14⟩ paṭṭaṉukku pal māye śva ra ra kṣai [||*] ⟨15⟩ Ikkācu koṇṭu Iviḷak [k]erikkak kaṭavaṉāṉa A[m]palava[ṉ] tiruvārura ṉeḻuttu Itu koṇ- ⟨16⟩ ṭiviḷak kerikkakaṭava[ṉ] yivolai Eḻutiṉa caṅkaranār[ā*]yaṇa nakkapirāṉpaṭṭa ne[ḻu]ttu Ikkā- ⟨17⟩ [cu] koṇṭi•••• Oṟṟi•• Eḻuttu [||*]
+</details>

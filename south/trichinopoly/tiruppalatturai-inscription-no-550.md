@@ -1,0 +1,17 @@
++++
+title = "Tiruppalatturai inscription (No. 550)"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.south.trichinopoly.tiruppalatturai-inscription-no-550`](https://indike.org/pramana/inp.epigraphy.south.trichinopoly.tiruppalatturai-inscription-no-550) · **Language:** `ta`
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+⟨१⟩ [स्वस्ति श्री] ॥ [कॊप्]परकॆचरिपऩ्- ⟨२⟩ [मऱ्कु याण्टु पति]नॆ(ऴ्)ऴावतिऩ्• ⟨३⟩ ••• तिरुप्पराय्त्तुऱैप् ⟨४⟩ पॆरुमाऩटिकळ् [अ]ल्लूर् ऊरारिटै•• ⟨५⟩ विलैकॊण्टुटैय नॆटुङ्कूऱै• ⟨६⟩ ••••• ⟨७⟩ ••••• ⟨८⟩ ••••• ⟨९⟩ ••••• ⟨१०⟩ •• ता[ऩा]त्तुक्कुम् तॆऱ्कुम् पऴन्तॆवतानत्तुक्कु मॆक्कुम् [इ]- ⟨११⟩ व्वॆल्लैकळि लकप्पट्ट निलत्ति[ऩाल्] मि[क्काटै]नाक तिरुप्पराय्- ⟨१२⟩ ••• पक्कल् मुम्मावरैयु मिक्कुऱैयिलॆय् वटकिऴक्किल् काणि- ⟨१३⟩ ••• यचरायिरण्टु माक्काणियु मितऩाऩिवैय्क्काणि- ⟨१४⟩ ••• व[मु]त्तिरमङ्कलत्ति••• यम् तळवचक्किल् ⟨१५⟩ •••••• णियुम्• तव- ⟨१६⟩ ••••• तिवचक्कल् ऒरुमा वरै यरैक्काणि- ⟨१७⟩ युम्•• ङ्काट्टिऩ् वटक्किल् चिव[न्]वचक्कल् मॆऱ्ऱलै मुम्मा- ⟨१८⟩ [व]रैयुम् इतऱ्कुक् किऴक्कु विचैयाङ्कुरच्चरुप्पॆतिमङ्कलत्तु ⟨१९⟩ स[भ्] ऐयारिटै विलै कॊण्ट अरैनिलत्तिलुम् वटक्क(ट)टय वचक्क- ⟨२०⟩ ल् निलम् मुऩ्ऱुमा वरैक्काणियुम् इव्वूरॆय् श्रीपूतिवाय्क्काऱ् कि- ⟨२१⟩ ऴ् ईचाऩ सि वर् विलैकॊण्टु तॆवर्क्कु कुटुत्त निलन् तटि इर- ⟨२२⟩ ण्टाय् अरैक्कालुम् पिण्टिक्कऱा[यि]क्कु वटक्कुम् पिलाऱुक्कु किऴ- ⟨२३⟩ ••• कुम् [मऴ]म न्त्र कचैमत्तुक्कु मॆक्कु नळ्ळलू- ⟨२४⟩ रारिटै विलैकॊण्ट निलन् तॆवताऩम्• ऱान्ति ऒरुमावुमाक ऎ- ⟨२५⟩ ऩ्ऱि[न्*] निलम् ऒऩ्ऱॆ मुऩ्ऱुमा वरै यरैक्काणियि• म् ऎऱिऩ ⟨२६⟩ ऒरुमावरै य[रैक्क्]आणियुम् इन्निलङ्कळ् विऱ्• कटुटै- ⟨२७⟩ विचत्तिटैय[ऱ्] इट्टु इव्वॆलि निलत्तालु मळक्कु नॆ- ⟨२८⟩ ल् लाण्टुवरै चूलक्कालाल् नूऱ्ऱुक्कलम् इन्नूऱ्ऱुक् कलत्तिनु- ⟨२९⟩ ञ् चा•• तळत्तु कुळमुम्•• क्कु कलमुम् चितारिक्कुम् • पतिऩ्का- ⟨३०⟩ •• म् पर•••••• ऐवॆ•• ⟨३१⟩ ••• प्पुटवैक्कु कलऩॆ मुक्कुऱुणियुम् इप्प- ⟨३२⟩ टि इन्निलत्ताल्•••••• ⟨३३⟩ मुम् चॆयुम् पाट्टत्ताळरॆयॆ इप्पटि चॆलुत्तुवतु |||—
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
+⟨1⟩ [svasti śrī] [||*] [kop]parakecaripaṉ- ⟨2⟩ [maṟku yāṇṭu pati]ne(ḻ)ḻāvatiṉ• ⟨3⟩ ••• tirupparāyttuṟaip ⟨4⟩ perumāṉaṭikaḷ [a]llūr Ūrāriṭai•• ⟨5⟩ vilaikoṇṭuṭaiya neṭuṅkūṟai• ⟨6⟩ ••••• ⟨7⟩ ••••• ⟨8⟩ ••••• ⟨9⟩ ••••• ⟨10⟩ •• tā[ṉā]ttukkum teṟkum paḻantevatānattukku mekkum [i]- ⟨11⟩ vvellaikaḷi lakappaṭṭa nilatti[ṉāl] mi[kkāṭai]nāka tirupparāy- ⟨12⟩ ••• pakkal mummāvaraiyu mikkuṟaiyiley vaṭakiḻakkil kāṇi- ⟨13⟩ ••• yacarāyiraṇṭu mākkāṇiyu mitaṉāṉivaiykkāṇi- ⟨14⟩ ••• va[mu]ttiramaṅkalatti••• yam taḷavacakkil ⟨15⟩ •••••• ṇiyum• tava- ⟨16⟩ ••••• tivacakkal Orumā varai yaraikkāṇi- ⟨17⟩ yum•• ṅkāṭṭiṉ vaṭakkil civa[n]vacakkal meṟṟalai mummā- ⟨18⟩ [va]raiyum Itaṟkuk kiḻakku vicaiyāṅkuraccaruppetimaṅkalattu ⟨19⟩ sa[bh] Aiyāriṭai vilai koṇṭa Arainilattilum vaṭakka(ṭa)ṭaya vacakka- ⟨20⟩ l nilam muṉṟumā varaikkāṇiyum Ivvūrey śrīpūtivāykkāṟ ki- ⟨21⟩ ḻ Īcāṉa si var vilaikoṇṭu tevarkku kuṭutta nilan taṭi Ira- ⟨22⟩ ṇṭāy Araikkālum piṇṭikkaṟā[yi]kku vaṭakkum pilāṟukku kiḻa- ⟨23⟩ ••• kum [maḻa]ma ntra kacaimattukku mekku naḷḷalū- ⟨24⟩ rāriṭai vilaikoṇṭa nilan tevatāṉam• ṟānti Orumāvumāka E- ⟨25⟩ ṉṟi[n*] nilam Oṉṟe muṉṟumā varai yaraikkāṇiyi• m Eṟiṉa ⟨26⟩ Orumāvarai ya[raikk]āṇiyum Innilaṅkaḷ viṟ• kaṭuṭai- ⟨27⟩ vicattiṭaiya[ṟ] Iṭṭu Ivveli nilattālu maḷakku ne- ⟨28⟩ l lāṇṭuvarai cūlakkālāl nūṟṟukkalam Innūṟṟuk kalattinu- ⟨29⟩ ñ cā•• taḷattu kuḷamum•• kku kalamum citārikkum • patiṉkā- ⟨30⟩ •• m para•••••• Aive•• ⟨31⟩ ••• ppuṭavaikku kalaṉe mukkuṟuṇiyum Ippa- ⟨32⟩ ṭi Innilattāl•••••• ⟨33⟩ mum ceyum pāṭṭattāḷareye Ippaṭi celuttuvatu |||—
+</details>

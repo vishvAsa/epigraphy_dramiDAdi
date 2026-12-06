@@ -1,0 +1,17 @@
++++
+title = "Maṇappaḍaivīḍu land grant inscription (No. 473)"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.south.tinnevelly.manappadaividu-land-grant-inscription-no-473`](https://indike.org/pramana/inp.epigraphy.south.tinnevelly.manappadaividu-land-grant-inscription-no-473) · **Language:** `ta` · **Date:** 1467
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+[तॆxत्.] ⟨१⟩ स्वस्तिश्री ॥ अरुळिच्चॆयल् किऴ्कळक्कूऱ्ऱत्तु ब्रह्मदेशम् श्रीवल्ल- ⟨२⟩ वऩ् मङ्कलत्तु वटकिऴ् पिटाकै अम्पलत्ताटिनल्लूरा- ⟨३⟩ ऩ मणप्पटैवीट्टिल् उटैयार् मुऩ्ऱिश्वरमुटैय नयिऩा- ⟨४⟩ र्क्कु इरण्टु चन्ति चिवलि ऎऴुन्तरुळुम्पटियुम् चित्तिरै चित्तिरैक्कु [म] ⟨५⟩ णवैक्कुवाय्त्तपॆरुमाळै तिरुमञ्चऩमुम् चॆय्वित्तुत् तिरुवु- ⟨६⟩ लाप्पुऱम् ऎऴुन्तरुळुम्पटियुम् माचिमातत्तिल् पुणरकम् आट्टै पिऱ- ⟨७⟩ न्त नाळुक्कु काणियुम् पूचैयुम् नटक्कुम्पटियुम् कऱ्पित्त वकैक्कु म- ⟨८⟩ णक्कुटि मरुतानम्पिकुऱुच्चि मणप्पटैवीटु उळ्ळिट्ट पऱ्ऱिल् अऱु- ⟨९⟩ नूऱ्ऱु नाऱ्पत्तिरण्टामाण्टु कार्मुतलुक्कु पूवऴि पयिर्निऩ्ऱ निलत्तु- ⟨१०⟩ क्कु मात्ताल् कॊट्टै माकाणि आकप् पतिन्तु अतिकारिपॆरिल् कूट्टि- ⟨११⟩ त् तण्टि इऩ्ऩायिऩार्क्कुत् तिरुनट्टप् पॆरुमाळ् पुळ्ळियिल् पत्तु मा निल- ⟨१२⟩ म् पुळ्ळियुम् इट्टु इन्त पुळ्ळियिल् मॆल्वारत्तुक्कु अतिकारियै- ⟨१३⟩ य्क् कॊण्टु कुऱियुम् वाङ्किक् कॊण्टुप् पुळ्ळियिलु उळ्ळ नॆ- ⟨१४⟩ ल्लुक्कुम् तॆवताऩ मुतलुक्कुम् मऱ्ऱुम् नॆल्वकै पण- ⟨१५⟩ वकै उट्प्पट्ट वकैक्कुम् इक्कॊयिलुक्कु आचन्तिराति- ⟨१६⟩ तवऱ् चन्ततिप् पिऱवॆचमॆ काणि आट्चै आक चिपण्टारक् कणक्- ⟨१७⟩ कु ऎऴुतुम्पटि कऱ्पित्त माऱऩ्मङ्कलत्तु पॆरिय तिरुवटि नयिऩार् ⟨१८⟩ उटैयारुम् इक्कॊविलिल् तॆवकऩ्मिकळुम् कूटि कुऱि ऎऴुतिचॆल्- ⟨१९⟩ व्विप्पित्तुक्कॊण्टु इरण्टु चन्ति चिपलियुम् तिरुमञ्चऩमुम् तिरुवि- ⟨२०⟩ ऴाप्पुऱमुम् ऎऴुन्तरुळुवित्तु पूचैयुम् नटक्कुम्पटिक्कु ऎङ्कळुक्कुम् ताऩ- ⟨२१⟩ त्तार्क्कुम् तिरुमुकम् वरुकैयिल् तिरुमुकत्तिऩ्पटियॆ पटित्तरत्तिऩ् ⟨२२⟩ पटिपूचैयुम् नटक्कुम्पटि चन्तिरातित्तवऱ् सन्ततिप् पिऱवॆचमॆ नटक्- ⟨२३⟩ कुम्पटि कल्वॆट्टिक् कुटुत्तॊम् ऊरवर् पणिक्क ऊर्कणक्कु ⟨२४⟩ पॆऱ्ऱपॆरुमाळ् ऎऴुत्तु §
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
+[Text.] ⟨1⟩ svastiśrī [||*] Aruḷicceyal kiḻkaḷakkūṟṟattu brahmadēśam śrīvalla- ⟨2⟩ vaṉ maṅkalattu vaṭakiḻ piṭākai Ampalattāṭinallūrā- ⟨3⟩ ṉa maṇappaṭaivīṭṭil Uṭaiyār muṉṟiśvaramuṭaiya nayiṉā- ⟨4⟩ rkku Iraṇṭu canti civali Eḻuntaruḷumpaṭiyum cittirai cittiraikku [ma] ⟨5⟩ ṇavaikkuvāyttaperumāḷai tirumañcaṉamum ceyvittut tiruvu- ⟨6⟩ lāppuṟam Eḻuntaruḷumpaṭiyum mācimātattil puṇarakam Āṭṭai piṟa- ⟨7⟩ nta nāḷukku kāṇiyum pūcaiyum naṭakkumpaṭiyum kaṟpitta vakaikku ma- ⟨8⟩ ṇakkuṭi marutānampikuṟucci maṇappaṭaivīṭu Uḷḷiṭṭa paṟṟil Aṟu- ⟨9⟩ nūṟṟu nāṟpattiraṇṭāmāṇṭu kārmutalukku pūvaḻi payirniṉṟa nilattu- ⟨10⟩ kku māttāl koṭṭai mākāṇi Ākap patintu Atikāriperil kūṭṭi- ⟨11⟩ t taṇṭi Iṉṉāyiṉārkkut tirunaṭṭap perumāḷ puḷḷiyil pattu mā nila- ⟨12⟩ m puḷḷiyum Iṭṭu Inta puḷḷiyil melvārattukku Atikāriyai- ⟨13⟩ yk koṇṭu kuṟiyum vāṅkik koṇṭup puḷḷiyilu Uḷḷa ne- ⟨14⟩ llukkum tevatāṉa mutalukkum maṟṟum nelvakai paṇa- ⟨15⟩ vakai Uṭppaṭṭa vakaikkum Ikkoyilukku Ācantirāti- ⟨16⟩ tavaṟ cantatip piṟavecame kāṇi Āṭcai Āka cipaṇṭārak kaṇak- ⟨17⟩ ku Eḻutumpaṭi kaṟpitta māṟaṉmaṅkalattu periya tiruvaṭi nayiṉār ⟨18⟩ Uṭaiyārum Ikkovilil tevakaṉmikaḷum kūṭi kuṟi Eḻuticel- ⟨19⟩ vvippittukkoṇṭu Iraṇṭu canti cipaliyum tirumañcaṉamum tiruvi- ⟨20⟩ ḻāppuṟamum Eḻuntaruḷuvittu pūcaiyum naṭakkumpaṭikku Eṅkaḷukkum tāṉa- ⟨21⟩ ttārkkum tirumukam varukaiyil tirumukattiṉpaṭiye paṭittarattiṉ ⟨22⟩ paṭipūcaiyum naṭakkumpaṭi cantirātittavaṟ santatip piṟavecame naṭak- ⟨23⟩ kumpaṭi kalveṭṭik kuṭuttom Ūravar paṇikka Ūrkaṇakku ⟨24⟩ peṟṟaperumāḷ Eḻuttu §
+</details>

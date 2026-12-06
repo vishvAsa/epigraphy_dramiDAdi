@@ -1,0 +1,17 @@
++++
+title = "Allur inscription (No. 694)"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.south.trichinopoly.allur-inscription-no-694`](https://indike.org/pramana/inp.epigraphy.south.trichinopoly.allur-inscription-no-694) · **Language:** `ta`
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+⟨१⟩ स्वस्ति श्री ॥ कॊविराचकॆचरिपऩ्मऱ्कु या- ⟨२⟩ ण्टु ३ - आवतु उऱत्तूर्क्कूऱ्ऱत्तु पुतुक्कुटि ⟨३⟩ अवन्तियकॊवप् पल्लवरैयऩायि[न] मयिलै ति- ⟨४⟩ ण्टऩ् उऱैयूर्क्कूऱ्ऱत्तु अल्लूर् अल्लूर्नक्कऩ्कॊयि- ⟨५⟩ ल् परमेश्व रर्क्कु दे वताऩमाक पण्टु विळैन्तऱियाक् कळर् अ[पॊ]वनमॆ- ⟨६⟩ य् किटन्त निलत्तै विरचॊऴ इळङ्कॊवॆळायिन परान्तकऩ् कुञ्च- ⟨७⟩ रमल्लर्क्कु विण्णप्पञ्चॆय्तु तिरुमुकङ्कॊण्टु अल्- ⟨८⟩ लूर् ऊरार् इटैयुम् विरनारायणपुरत्तु नकरत्तारिटै- ⟨९⟩ युम् उदग पू र्व्व ञ् चॆय्वित्तुक्कॊण्टुम् कल्लि वयक्कि- ⟨१०⟩ ऩ तिण्टऩ्वयक्कलुक् कॆल्लै किऴ्पाऱ्क्कॆल्लै पऴुवूर्- ⟨११⟩ वाय्क्कालुक्कु मॆक्कुम् तॆऩ्पार्क्कॆल्लै चङ्करप्पाटियार्तॊ- ⟨१२⟩ ट्टत्तु मतिट् किऴक्कुवटक्कुम् म्[ऎल्प्]आऱ्कॆल्लै पिण- ⟨१३⟩ म्पॊकु पॆरुवऴिक्कु किऴक्कुम् वटपाऱ्कॆल्लै चन्ति- ⟨१४⟩ र[म]ङ्कलत्तुनिऩ्ऱुम् किऴक्कॊटि किऴ्पऩङ्काट्टुक्- ⟨१५⟩ कॆय् पा[य्न्]त वाय्क्कालुक्कु तॆऱ्कुम् इव्विचैत्त पॆरुना- ⟨१६⟩ ऩ्कॆल्लै उळ्ळकप्पट्ट उण्णिल मॊऴिविऩ्ऱि तॆवताऩ- ⟨१७⟩ माकवुम् । इन्निलत्ताल् निचतञ् चॆल्वताऩपटि तिरुअमुतु ⟨१८⟩ ऒऩ्ऱुक् करिचि पत्तॆट्टुक्कुत्तल चूलनाऴियाल् ऐञ्ञाऴि- ⟨१९⟩ युम् नॆय्यमुतुन् तयिरमुतुग् कऱियमुतु मटैक्कायमु- ⟨२०⟩ तुग् कॊण्टु उच्चम्पॊ[तै]च् चन्तियिल् अमुतुचॆव्- ⟨२१⟩ वताकवु[म्*] इरण्टु तिरुनॊन्ताविळक्कु मिरवुम् पकलु- ⟨२२⟩ म् ऎरिप्पताकवुम् । इप्पटि च न्त्रा तित्तवल् चॆल्व- ⟨२३⟩ त्[आकवु]म् । इतु उण्णिल मॊऴिविऩ्ऱि निर्निल- ⟨२४⟩ मुम् [पु]ऩ्चॆय्युम् मॆऩ्चॆय्युम् इश्रीकॊयिल्प् ⟨२५⟩ [प]ट्टुटैयार्कळॆय् उऴुतुकॊण्टु इत्तिरुनॊन्ताविळक् ⟨२६⟩ किरण्टु मित्तिरुवमुतु ऒऩ्ऱु मुट्टामॆय् चॆलुत्तुवाराक वैत्तॆ- ⟨२७⟩ ऩ् मयिलै तिण्टऩॆऩ् । इतुक्कु नऩ्कु [व्]ऎण्टुवा रटि ऎऩ् तलै- ⟨२८⟩ मॆलऩ । [ति]ङ्कु वॆण्टुवार् वऴि अऱुवार् ॥ इतु पन्मा हॆ श्व र र् रक्षै ॥
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
+⟨1⟩ svasti śrī [||*] kovirācakecaripaṉmaṟku yā- ⟨2⟩ ṇṭu 3 - Āvatu Uṟattūrkkūṟṟattu putukkuṭi ⟨3⟩ Avantiyakovap pallavaraiyaṉāyi[na] mayilai ti- ⟨4⟩ ṇṭaṉ Uṟaiyūrkkūṟṟattu Allūr Allūrnakkaṉkoyi- ⟨5⟩ l paramēśva rarkku dē vatāṉamāka paṇṭu viḷaintaṟiyāk kaḷar A[po]vaname- ⟨6⟩ y kiṭanta nilattai viracoḻa Iḷaṅkoveḷāyina parāntakaṉ kuñca- ⟨7⟩ ramallarkku viṇṇappañceytu tirumukaṅkoṇṭu Al- ⟨8⟩ lūr Ūrār Iṭaiyum viranārāyaṇapurattu nakarattāriṭai- ⟨9⟩ yum Udaga pū rvva ñ ceyvittukkoṇṭum kalli vayakki- ⟨10⟩ ṉa tiṇṭaṉvayakkaluk kellai kiḻpāṟkkellai paḻuvūr- ⟨11⟩ vāykkālukku mekkum teṉpārkkellai caṅkarappāṭiyārto- ⟨12⟩ ṭṭattu matiṭ kiḻakkuvaṭakkum m[elp]āṟkellai piṇa- ⟨13⟩ mpoku peruvaḻikku kiḻakkum vaṭapāṟkellai canti- ⟨14⟩ ra[ma]ṅkalattuniṉṟum kiḻakkoṭi kiḻpaṉaṅkāṭṭuk- ⟨15⟩ key pā[yn]ta vāykkālukku teṟkum Ivvicaitta perunā- ⟨16⟩ ṉkellai Uḷḷakappaṭṭa Uṇṇila moḻiviṉṟi tevatāṉa- ⟨17⟩ mākavum [|*] Innilattāl nicatañ celvatāṉapaṭi tiruamutu ⟨18⟩ Oṉṟuk karici patteṭṭukkuttala cūlanāḻiyāl Aiññāḻi- ⟨19⟩ yum neyyamutun tayiramutug kaṟiyamutu maṭaikkāyamu- ⟨20⟩ tug koṇṭu Uccampo[tai]c cantiyil Amutucev- ⟨21⟩ vatākavu[m*] Iraṇṭu tirunontāviḷakku miravum pakalu- ⟨22⟩ m Erippatākavum [|*] Ippaṭi ca ntrā tittaval celva- ⟨23⟩ t[ākavu]m [|*] Itu Uṇṇila moḻiviṉṟi nirnila- ⟨24⟩ mum [pu]ṉceyyum meṉceyyum Iśrīkoyilp ⟨25⟩ [pa]ṭṭuṭaiyārkaḷey Uḻutukoṇṭu Ittirunontāviḷak ⟨26⟩ kiraṇṭu mittiruvamutu Oṉṟu muṭṭāmey celuttuvārāka vaitte- ⟨27⟩ ṉ mayilai tiṇṭaṉeṉ [|*] Itukku naṉku [v]eṇṭuvā raṭi Eṉ talai- ⟨28⟩ melaṉa [|*] [ti]ṅku veṇṭuvār vaḻi Aṟuvār [||*] Itu panmā he śva ra r rakṣai [||*]
+</details>
