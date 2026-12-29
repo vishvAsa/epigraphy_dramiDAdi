@@ -8,15 +8,15 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-svasti śrī [*] kòḻaṃbè valatītivatsaragatè nīlopalā . . śrīkaṇṭheśvaranāma de-
+स्वस्ति श्री [*] को᳙ळंबे᳙ वलतीतिवत्सरगते᳙ नीलोपला . . श्रीकण्ठेश्वरनाम दे-
 
-vasadanè śrī nīlakaṇṭhātmajaḥ śālāratnamakārayatpratinavaṃ bhā pò[tra]savedikaṃ śrī ra-
+वसदने᳙ श्री नीलकण्ठात्मजः शालारत्नमकारयत्प्रतिनवं भा पो᳙[त्र]सवेदिकं श्री र-
 
-pratapākara puṇyadeśatilaka śrī[kè]jayantaḥ pumān || gāndha[raṃ] ka
+प्रतपाकर पुण्यदेशतिलक श्री[के᳙]जयन्तः पुमान् ॥ गान्ध[रं] क
 
-gaurīguha . . . . puṇyaphalaikapātraṃ . . . ḍò . . rājamada nāntaka śrī
+गौरीगुह . . . . पुण्यफलैकपात्रं . . . डो᳙ . . राजमद नान्तक श्री
 
-prètapākara . . . . . . . . . . . . nnānuyar māṇṭa maṇalè ttu pèrattu kaṇṭan cènnè
+प्रे᳙तपाकर . . . . . . . . . . . . न्नानुयर् माण्ट मणले᳙ त्तु पे᳙रत्तु कण्टन् चे᳙न्ने᳙
 
 पणिचॆ (The last two lines and the word “चॆन्नॆ” are engraved
 

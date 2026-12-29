@@ -8,9 +8,9 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-सिदwइय पुकणलेने छतुदिसिक सगस
+सिदwइय पुकणलेने चतुदिसिक सगस
 
-छुड(?)तिस जेटक बरनके अनजिwइ.
+चुड(?)तिस जेटक बरनके अनजिwइ.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

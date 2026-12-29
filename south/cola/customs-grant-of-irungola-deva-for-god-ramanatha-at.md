@@ -18,7 +18,7 @@ unicode_script = "devanagari"
 
 बागेय बेम् मय्यनु सुङ्क मग ...सारिगेयल्लि अबिनवोऌअलै श्री-रामनाथ-देवर अखण्ड-दीप
 
-नैवेद्य ....... रिगे. ॥ (उसुअल् इम्प्रेचतोर्य् फ्रसेस् अन्द् वेर्से).
+नैवेद्य ....... रिगे. ॥ (usual imprecatory phrases and verse).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

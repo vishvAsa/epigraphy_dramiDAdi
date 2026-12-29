@@ -8,17 +8,17 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-śrīharivasu ciricakāttam ௲६௱௰१ ṉmel karkaṭaka viyāḻaniṉṟa ko-llam a௱e௰ ḷu āvaṇi mī ௰२ u tutikaiyum tiṅkaḷā-
+श्रीहरिवसु चिरिचकात्तम् ௲६௱௰१ ऩ्मॆल् कर्कटक वियाऴनिऩ्ऱ कॊ-ल्लम् अ௱ऎ௰ ळु आवणि मी ௰२ उ तुतिकैयुम् तिङ्कळा-
 
-ṭcaiyum cāttiya nāmayokamum āṉaikkaraṇamum attamum per̆ṟa pi-ṉṉāccaḷ ceyta utakapūṟuva taṉmatāṉap piṟamāṇa-
+ट्चैयुम् चात्तिय नामयॊकमुम् आऩैक्करणमुम् अत्तमुम् पॆर्̆ऱ पि-ऩ्ऩाच्चळ् चॆय्त उतकपूऱुव तऩ्मताऩप् पिऱमाण-
 
-māvatu [|*] kiḷārmaṅkalattu nayiṉār matucūtaṉaviṇṇavar emperumā-ṉār koyil cipaṇṭārattukku nāñcaṉāṭṭu paṟakkaiyil
+मावतु । किळार्मङ्कलत्तु नयिऩार् मतुचूतऩविण्णवर् ऎम्पॆरुमा-ऩार् कॊयिल् चिपण्टारत्तुक्कु नाञ्चऩाट्टु पऱक्कैयिल्
 
-aṇaiñcaperumāḷ kumāracuvāmiyeṉ utakapūṟuva taṉmatāṉap piramā ṇamāka eḻutikkoṭutta paricāvatu [|*] ṣai nayiṉār ko-
+अणैञ्चपॆरुमाळ् कुमारचुवामियॆऩ् उतकपूऱुव तऩ्मताऩप् पिरमा णमाक ऎऴुतिक्कॊटुत्त परिचावतु । षै नयिऩार् कॊ-
 
-vilil nittalppaṭi namakkāram naṭakkumpaṭikku iṉṉāḷ mutal nāḷ kakku namakkāram per ३ āka āvaṇi mī mutal āṭi mī varaikku ḷu kakku ௴ m
+विलिल् नित्तल्प्पटि नमक्कारम् नटक्कुम्पटिक्कु इऩ्ऩाळ् मुतल् नाळ् कक्कु नमक्कारम् पॆर् ३ आक आवणि मी मुतल् आटि मी वरैक्कु ळु कक्कु ௴ म्
 
-௰२ kku nāḷ ३௱६௰ru kku namakkāram per ३९௰ru kku per kakku a-rici nāḻiuri āka arici ४௲६௱४௰२ २ urikku arici २ kku ௺ mī uri āka ௺ ४ ௱ ௱६௰२
+௰२ क्कु नाळ् ३௱६௰रु क्कु नमक्कारम् पॆर् ३९௰रु क्कु पॆर् कक्कु अ-रिचि नाऴिउरि आक अरिचि ४௲६௱४௰२ २ उरिक्कु अरिचि २ क्कु ௺ मी उरि आक ௺ ४ ௱ ௱६௰२
 
 क्कु उ௰कऩ्बडि कॊट्टै २௰ . . . . (details of boundaries etc. follow and a portion is built in by the flooring).
 </details>

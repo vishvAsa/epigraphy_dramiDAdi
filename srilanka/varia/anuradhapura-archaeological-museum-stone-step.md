@@ -8,9 +8,9 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-गल-वॆहॆर्ä पिरिवॆसिकुट दळना-हामियन
+गल-वॆहॆरा पिरिवॆसिकुट दळना-हामियन
 
-करु पिय-ग्äट मॆहि पल सव-सतनट दॆमि
+करु पिय-गाट मॆहि पल सव-सतनट दॆमि
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

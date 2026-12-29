@@ -10,7 +10,7 @@ unicode_script = "devanagari"
 
 स्वस्ति त्ăम्ब्ăटिक्ăळ्ă मिहिन्दल्मि अप रज्-पय्ह्ă गॆहि र-
 
--जॊल्-सम्-दरुय्ŭन् वन्द्मि (म टब्ä नॊ गॊ) .. .. .. .. .. ..
+-जॊल्-सम्-दरुयुन् वन्द्मि (म टबा नॊ गॊ) .. .. .. .. .. ..
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

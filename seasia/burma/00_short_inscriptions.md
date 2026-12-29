@@ -746,6 +746,13 @@ Indra invites Temiya (to be reborn as a man)—2. 9
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+१०. ကီလာဘဏ္ဍကဝိမသ်—၅၄၇
+
+किलाभण्डकwइमंसन—५४७
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 10. ကီလာဘဏ္ဍကဝိမသ်—၅၄၇
 
 Kilābhaṇḍakawimaṁsana—547
@@ -1228,6 +1235,13 @@ The trial with milk—5. 1-20
 - **Pramāṇa:** [`inp.epigraphy.seasia.burma.talaing-plaques-on-the-ananda-mugapakkha-jataka-no-8-545`](https://indike.org/pramana/inp.epigraphy.seasia.burma.talaing-plaques-on-the-ananda-mugapakkha-jataka-no-8-545) · **Language:** `pi` · **Date:** 1098
 
 <details open><summary>मूलम् (देवनागरी)</summary>
+
+८. ပူဝခဇ္ဇနဝိမသ်န—၅၄၅
+
+पूwअखज्जनwइमङ्सन—५४५
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
 
 8. ပူဝခဇ္ဇနဝိမသ်န—၅၄၅
 

@@ -8,29 +8,29 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-kollam eḷa[kūya]a ḷu . .
+कॊल्लम् ऎळ[कूय]अ ळु . .
 
-. viyāḻavāṭcaiyum
+. वियाऴवाट्चैयुम्
 
-. mum pūṟuvapakṣa-
+. मुम् पूऱुवपक्ष-
 
-ttu pañcamiyum variyāṉ-
+त्तु पञ्चमियुम् वरियाऩ्-
 
-yokamum kaṉṉiyāmutta-
+यॊकमुम् कऩ्ऩियामुत्त-
 
-mum koṇṭu nayiṉār iraviva-
+मुम् कॊण्टु नयिऩार् इरविव-
 
-ṉmmarāya ciṟaivāy mūtta ta-
+ऩ्म्मराय चिऱैवाय् मूत्त त-
 
-mpirāṉum vācalkkāriyañ
+म्पिराऩुम् वाचल्क्कारियञ्
 
-ceyvikkum perum aṉukūlat-
+चॆय्विक्कुम् पॆरुम् अऩुकूलत्-
 
-tiṉāle kar̆kuḷattu ter māṭaik-
+तिऩालॆ कर्̆कुळत्तु तॆर् माटैक्-
 
-kuḷḷe ter̆ku teruvil kaṉ-
+कुळ्ळॆ तॆर्̆कु तॆरुविल् कऩ्-
 
-ṉimūlaiyil kulacekarapperumāḷ
+ऩिमूलैयिल् कुलचॆकरप्पॆरुमाळ्
 
 पिळ्ळैयारै पिरदिट्टै (Further lines are damaged)
 </details>

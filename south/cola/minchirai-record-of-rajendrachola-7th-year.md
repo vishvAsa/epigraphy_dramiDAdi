@@ -8,31 +8,31 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-hasi srī [1*] tirumaṉṉi[vaḷara] irunilamaṭantaiyum cīrtta
+हसि स्री [१*] तिरुमऩ्ऩि[वळर] इरुनिलमटन्तैयुम् चीर्त्त
 
-ṉiccelviyum . . ceyap pāvai[yu]n taṉ perunteviyarā-
+ऩिच्चॆल्वियुम् . . चॆयप् पावै[यु]न् तऩ् पॆरुन्तॆवियरा-
 
-ki iṉpuṟa neṭituyilūḻiyum iṭaituṟaināṭun tu-
+कि इऩ्पुऱ नॆटितुयिलूऴियुम् इटैतुऱैनाटुन् तु-
 
-ṭarvaṉavelip paṭar vaṉavāciyum cuḷḷiruḷ mati[ḷ]koḷḷi-
+टर्वऩवॆलिप् पटर् वऩवाचियुम् चुळ्ळिरुळ् मति[ळ्]कॊळ्ळि-
 
-pākaiyum naṇṇar̆ karumaraṇ maṇṇaikkaṭakamuma porukaṭa liḻattara-
+पाकैयुम् नण्णर्̆ करुमरण् मण्णैक्कटकमुम पॊरुकट लिऴत्तर-
 
-yartamuṭiyu māṅkavar cevi[yamo*]ñceḻil muṭiyuma [muṉ]-
+यर्तमुटियु माङ्कवर् चॆवि[यमॊ*]ञ्चॆऴिल् मुटियुम [मुऩ्]-
 
-[ṉavar] pakkal teṉṉavar vaicca cuntaramuṭiyuma in[tiraṉā]mum
+[ऩवर्] पक्कल् तॆऩ्ऩवर् वैच्च चुन्तरमुटियुम इन्[तिरऩा]मुम्
 
-[teṇṭicai] īḻamaṇṭalamuḻuvatum eṟipaṭaik keraḷaṉ muṟai-
+[तॆण्टिचै] ईऴमण्टलमुऴुवतुम् ऎऱिपटैक् कॆरळऩ् मुऱै-
 
-maiyil cūṭuṅ kulataṉamākiya palar pukaḻum ceṅkatir
+मैयिल् चूटुङ् कुलतऩमाकिय पलर् पुकऴुम् चॆङ्कतिर्
 
-mālaic ceṅkatir mālai caṅkatir velai kavittu . . . . .
+मालैच् चॆङ्कतिर् मालै चङ्कतिर् वॆलै कवित्तु . . . . .
 
-. . . taṇṭāl koṇṭa kopparakēcaripaṉmar i[rā*]je-
+. . . तण्टाल् कॊण्ट कॊप्परकेचरिपऩ्मर् इ[रा*]जॆ-
 
-ṉūcoḻatevarkku yāṇṭu e[ḻā]vatu irājarājat teṉṉā-
+ऩूचॊऴतॆवर्क्कु याण्टु ऎ[ऴा]वतु इराजराजत् तॆऩ्ऩा-
 
-ṭṭu muṉciṟai tirumalait tevarkku innāṭṭu ti-
+ट्टु मुऩ्चिऱै तिरुमलैत् तॆवर्क्कु इन्नाट्टु ति-
 
 रुवल्ल ऎऱऩ् . . . . . . . (A few lines are damaged completely).
 </details>

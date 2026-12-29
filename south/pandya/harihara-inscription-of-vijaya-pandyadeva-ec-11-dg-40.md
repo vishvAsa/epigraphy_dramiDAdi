@@ -56,7 +56,7 @@ unicode_script = "devanagari"
 
 पाण्ड्य-कुऌअ-कमऌअ-मार्त्तण्डे परिच्छेदि-गण्डे विजय-पाण्ड्य-देवे सकऌअ-मही-मण्डऌअ . . . .
 
-. . . . . . श्रीमन्-महा-प्रधानः (रेस्त् एफ़्फ़चेद्)
+. . . . . . श्रीमन्-महा-प्रधानः (rest effaced)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

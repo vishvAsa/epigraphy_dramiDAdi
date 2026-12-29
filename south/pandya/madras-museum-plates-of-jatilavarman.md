@@ -10,191 +10,191 @@ unicode_script = "devanagari"
 
 [On the left margin] Svasti [||*]
 
-Brahma vyañjita-viśva-tantram=anaghaṁ vaktraiś=caturbhir=gṛṇan=bibhrad=bāla-
+ब्रह्म व्यञ्जित-विश्व-तन्त्रम्=अनघं वक्त्रैश्=चतुर्भिर्=गृणन्=बिभ्रद्=बाल-
 
-pataṁga-piṁga-latara-cchāyañ=jaṭā-maṇḍalaṁ [|*] ādyan=nābhi-saraḥ-prasūti-kamalaṁ Viṣṇōr=
+पतंग-पिंग-लतर-च्छायञ्=जटा-मण्डलं । आद्यन्=नाभि-सरः-प्रसूति-कमलं विष्णोर्=
 
-kaḥ puṣṇātu pramadañ=cirāya bhavatāṁ puṇyaḥ purāṇō muniḥ [1*] adhiṣṭhāyu-
+कः पुष्णातु प्रमदञ्=चिराय भवतां पुण्यः पुराणो मुनिः [१*] अधिष्ठायु-
 
-māścaryyabhūtād=yugādau yasminn=ēva praviśati punar=vviśvam=ētad=yugā-yasmād=āvirbhavati para-
+माश्चर्य्यभूताद्=युगादौ यस्मिन्न्=एव प्रविशति पुनर्=व्विश्वम्=एतद्=युगा-यस्माद्=आविर्भवति पर-
 
-ntē [|*] tad=vaś=chandōmaya-tanu vayō-vāhanan=daitya-ghāti jyōtiḥ pātu dyu-
+न्ते । तद्=वश्=छन्दोमय-तनु वयो-वाहनन्=दैत्य-घाति ज्योतिः पातु द्यु-
 
-ti-jita-nav-āmbhōdam=ambhōja-nētram [2*] aṁhas-saṁghati-hāriṇōr=ati-dṛḍhā-
+ति-जित-नव्-आम्भोदम्=अम्भोज-नेत्रम् [२*] अंहस्-संघति-हारिणोर्=अति-दृढा-
 
-m=bhaktiṁ yayōḥ kurvvatām=atr=āmutra ca sambhavanty=avikalās=sampa-
+म्=भक्तिं ययोः कुर्व्वताम्=अत्र्=आमुत्र च सम्भवन्त्य्=अविकलास्=सम्प-
 
-ttayō dēhinām [|*] utta[ṁ]s-āmburuha-śriyam kalayatō yāṣuttamā[ṁ*]-
+त्तयो देहिनाम् । उत्त[ं]स्-आम्बुरुह-श्रियम् कलयतो याषुत्तमा[ं*]-
 
-gē lasan-maulau nākasadām Pināki-caraṇau tau vaś=ciraṁ rakṣa-
+गे लसन्-मौलौ नाकसदाम् पिनाकि-चरणौ तौ वश्=चिरं रक्ष-
 
-tām [3*] Āhur=mmūla-prakṛtim=amṛta-jyōtiṣaṁ yasya dēvaṁ yasy=Ā-
+ताम् [३*] आहुर्=म्मूल-प्रकृतिम्=अमृत-ज्योतिषं यस्य देवं यस्य्=आ-
 
-gastyō vijita-Nahuṣ-āmbhōdhi-Vindhyaḥ purōdhāḥ [1*] śaśvad=bhōgyā
+गस्त्यो विजित-नहुष्-आम्भोधि-विन्ध्यः पुरोधाः [१*] शश्वद्=भोग्या
 
-jaladhi-raśanā yēna viśvambhar-ēyaṁ sō=yan=dīrgghañ=jayati yaśa-
+जलधि-रशना येन विश्वम्भर्-एयं सो=यन्=दीर्ग्घञ्=जयति यश-
 
-sā pāṇḍaraḥ Pāṇḍya-vaṁśaḥ [4*] asmin Vāsava-hāra-h[ā]riṣu mahā-ka-
+सा पाण्डरः पाण्ड्य-वंशः [४*] अस्मिन् वासव-हार-ह्[आ]रिषु महा-क-
 
-lp-āpad-uttāriṣu Svargg-īdhīśa-Jalēśa-Bhārata-jaya-khyātēṣu yātēṣv=a-
+ल्प्-आपद्-उत्तारिषु स्वर्ग्ग्-ईधीश-जलेश-भारत-जय-ख्यातेषु यातेष्व्=अ-
 
-taḥ [1*] jātaḥ Pallava-bhañjanō=pi samarē sarvva-kṣamābhṛd-bal-ōnmardd-ānīta-mad-ēbha-bhīma-ka-
+तः [१*] जातः पल्लव-भञ्जनो=पि समरे सर्व्व-क्षमाभृद्-बल्-ओन्मर्द्द्-आनीत-मद्-एभ-भीम-क-
 
-ṭakaḥ Śrī-Māravarmmā nṛpaḥ [5*] tasmāt=Tārādhināthād=Budha iva vibudha[] Pa[t]manābhād=iv=ādyā-
+टकः श्री-मारवर्म्मा नृपः [५*] तस्मात्=ताराधिनाथाद्=बुध इव विबुध[] प[त्]मनाभाद्=इव्=आद्या-
 
-t=Pradyumnō dyumna-dhāmnaś=Tripurabhida iv=ōdyukta-śaktiḥ Kumāraḥ [1*] jāt[aḥ] Jambhāri-kalpō
+त्=प्रद्युम्नो द्युम्न-धाम्नश्=त्रिपुरभिद इव्=ओद्युक्त-शक्तिः कुमारः [१*] जात्[अः] जम्भारि-कल्पो
 
-jagati Jaṭilavarmm=ēti vikhyāta-kīrttiḥ sarvv-ōrvv-īś-ōru-garvva-graha-dahana-vidhān-āpra-
+जगति जटिलवर्म्म्=एति विख्यात-कीर्त्तिः सर्व्व्-ओर्व्व्-ईश्-ओरु-गर्व्व-ग्रह-दहन-विधान्-आप्र-
 
-tipa-pratāpaḥ [6*] Aṇṇan=āgiya alar-kadir-neḍu-vēr-Reṇṇan Vāṇavan Se-
+तिप-प्रतापः [६*] अण्णन्=आगिय अलर्-कदिर्-नेडु-वेर्-रेण्णन् वाणवन् से-
 
-mbiyan Vaḍa-varaiy-iruṅgayal-āṇai oruṅguḍan=aḍā-oli-keḷu-munnīr-ulagu mu-
+म्बियन् वड-वरैय्-इरुङ्गयल्-आणै ओरुङ्गुडन्=अडा-ओलि-केऌउ-मुन्नीर्-उलगु मु-
 
-ḻud=aḷkkum vali-keḷu-tiṇi-dōṇ-maṇṇavar perumān=reṇn-alar=āḍi tem=ba-
+ळुद्=अऌक्कुम् वलि-केऌउ-तिणि-दोण्-मण्णवर् पेरुमान्=रेण्न्-अलर्=आडि तेम्=ब-
 
-ṇar-kuraṭṭi-ppoṉ-malar-puraivil Veḷḷūr Viṇṇañ=
+णर्-कुरट्टि-प्पोऩ्-मलर्-पुरैविल् वेऌऌऊर् विण्णञ्=
 
-ḻiyakkuḍi enr=ivarruḷ-ṭevvar-aḷya=kkoḍin-jilai
+ळियक्कुडि एन्र्=इवर्रुऌ-टेव्वर्-अऌय=क्कोडिन्-जिलै
 
-rukāl vaḷaittum [1*] mā-irum perum-buṉar-Kāviri vaḍa-karai
+रुकाल् वऌऐत्तुम् [१*] मा-इरुम् पेरुम्-बुऩर्-काविरि वड-करै
 
-[y*]iravēli Ayirūr taṇṇilum Pugaliyūrun=tigaḷ-vēl-Ādi-
+[य्*]इरवेलि अयिरूर् तण्णिलुम् पुगलियूरुन्=तिगऌ-वेल्-आदि-
 
-pai ōḍu puraṅgaṇḍ=avaṇ-oli-uḍai-maṇi-ttēr-ādal-vem-m[ā]
+पै ओडु पुरङ्गण्ड्=अवण्-ओलि-उडै-मणि-त्तेर्-आदल्-वेम्-म्[आ]
 
-uḍan kavarndum [1*] Pallavanuṅ-Kēraḷaṉum=āṅg=avarku-p
+उडन् कवर्न्दुम् [१*] पल्लवनुङ्-केरऌअऩुम्=आङ्ग्=अवर्कु-प्
 
-g=āgi=ppal-paḍai-ōḍu pār ñeḷya=ppavvamm=eṉa=pparand[u]
+ग्=आगि=प्पल्-पडै-ओडु पार् ञेऌय=प्पव्वम्म्=एऩ=प्परन्द्[उ]
 
-ndu kuḍa-pāluñ=guṇa-pālumm=aṇuga vandu viṭṭ=iruppa
+न्दु कुड-पालुञ्=गुण-पालुम्म्=अणुग वन्दु विट्ट्=इरुप्प
 
-paḍai-ōḍu mēr-ceṉr=āṅg=iruvarai-um=iru-pālumm=idar-e-
+पडै-ओडु मेर्-चेऩ्र्=आङ्ग्=इरुवरै-उम्=इरु-पालुम्म्=इदर्-ए-
 
-ppaḍai viḍuttu=Kkuḍa-Koṅgatt-aḍaṇ-maṇṇanai-kkoḷ-
+प्पडै विडुत्तु=क्कुड-कोङ्गत्त्-अडण्-मण्णनै-क्कोऌ-
 
-rrōḍuñ-koṇḍu * pōndu koḍi aṇi-maṇi-neḍu-māḍa-Kkūḍan=madil
+र्रोडुञ्-कोण्डु * पोन्दु कोडि अणि-मणि-नेडु-माड-क्कूडन्=मदिल्
 
-ttu vaittu=Kkaṅkabhūmi-adaṇ=aḷavuñ-gadi-muraiśu tan piyar-araiy[a]
+त्तु वैत्तु=क्कङ्कभूमि-अदण्=अऌअवुञ्-गदि-मुरैशु तन् पियर्-अरैय्[अ]
 
-koṅgabhūmi aḍi-ppaḍuttu=kkoḍuñ-jilai- pūṭṭ=iḷvittu=pp[ā]
+कोङ्गभूमि अडि-प्पडुत्तु=क्कोडुञ्-जिलै- पूट्ट्=इऌवित्तु=प्प्[आ]
 
-lai-aṇi-puravir-Kañjivāyappērūr pukku=Ttirumālukk=am[ai-]
+लै-अणि-पुरविर्-कञ्जिवायप्पेरूर् पुक्कु=त्तिरुमालुक्क्=अम्[ऐ-]
 
-d=uraiya=kkuṉram-aṉṉad=ōr-kō[y*]il=ākki-um [1*] āḷ-munnīr=agal=[a-]
+द्=उरैय=क्कुऩ्रम्-अऩ्ऩद्=ओर्-को[य्*]इल्=आक्कि-उम् [१*] आऌ-मुन्नीर्=अगल्=[अ-]
 
-ga agal-vāṉatt=agaḍ=uruñjum pāḷ-niṉ-madil parand=ōṅgi-
+ग अगल्-वाऩत्त्=अगड्=उरुञ्जुम् पाऌ-निऩ्-मदिल् परन्द्=ओङ्गि-
 
-pagalavaṉum=agalav=ōḍum aṇiy-Ilaṅgaiyil=araṇ-id=āgi ma-
+पगलवऩुम्=अगलव्=ओडुम् अणिय्-इलङ्गैयिल्=अरण्-इद्=आगि म-
 
-y-ilaṅgun=neḍu-māḍa-madil Viḻiñam-aduv=aḷya=kkoṇ[ṭu]
+य्-इलङ्गुन्=नेडु-माड-मदिल् विळिञम्-अदुव्=अऌय=क्कोण्[टु]
 
-vēlai urai nīkki verra-ttāṉai Vēṇ-maṉṉaṉai veṉr=aḷ-
+वेलै उरै नीक्कि वेर्र-त्ताऩै वेण्-मऩ्ऩऩै वेऩ्र्=अऌ-
 
-t=avaṇ viḻu-nidi-ōḍu kuṉram-aṉṉa kulai-kkaliṟun=gūnd[a-]
+त्=अवण् विळु-निदि-ओडु कुऩ्रम्-अऩ्ऩ कुलै-क्कलिऱुन्=गून्द्[अ-]
 
-ṇ-māvuṅ=kula-dhaṉamun=naṇ-ṇāḍum-avai koṇḍum [1*] aravinda-mukha[t-]
+ण्-मावुङ्=कुल-धऩमुन्=नण्-णाडुम्-अवै कोण्डुम् [१*] अरविन्द-मुख[त्-]
 
-t=ilaiyavar=ari-neḍuñ-gaṇṇ-ambugaḷār=pōr-maindar pulamb=e[r-]
+त्=इलैयवर्=अरि-नेडुञ्-गण्ण्-अम्बुगऌआर्=पोर्-मैन्दर् पुलम्ब्=ए[र्-]
 
-dum poṉ-māḍa-neḍu-vīdi-Kkaravandapuram poliv=eyda=kkaṇṇ-aga[n-]
+दुम् पोऩ्-माड-नेडु-वीदि-क्करवन्दपुरम् पोलिव्=एय्द=क्कण्ण्-अग[न्-]
 
-rad=ōr-kall-agaḷōḍu viśumbu tōyṇdu mugi=ruñjulil[l=a-]
+रद्=ओर्-कल्ल्-अगऌओडु विशुम्बु तोय्ण्दु मुगि=रुञ्जुलिल्[ल्=अ-]
 
-śamb=arādav=agan-śeṇṇi-nneḍu-madilai vaḍiv=amaittum [1*] ēva[l]
+शम्ब्=अरादव्=अगन्-शेण्णि-न्नेडु-मदिलै वडिव्=अमैत्तुम् [१*] एव[ल्]
 
-mādi-vikramaṅgaḷ=ettuṇaiyō-pala śeydu maṇi-māḍa-Kkūḍa[l]
+मादि-विक्रमङ्गऌ=एत्तुणैयो-पल शेय्दु मणि-माड-क्कूड[ल्]
 
-l pukku Malar-magaḷōḍu vīrr-irundu Manu-darśśita-mārggattin[āl]
+ल् पुक्कु मलर्-मगऌओडु वीर्र्-इरुन्दु मनु-दर्श्शित-मार्ग्गत्तिन्[आल्]
 
-guru-caritaṁ koṇḍāḍi=kkaṇḍaka-śōdhanai tān śeydu kaḍan-ñā-
+गुरु-चरितं कोण्डाडि=क्कण्डक-शोधनै तान् शेय्दु कडन्-ञा-
 
-lam mulud=aḷkkum Pāṇḍya-nāthan paṇḍita-vatsalan vīra-purōgan vi-
+लम् मुलुद्=अऌक्कुम् पाण्ड्य-नाथन् पण्डित-वत्सलन् वीर-पुरोगन् वि-
 
-krama-pāragan parāntakan paramavaiṣṇavan=rāṇ=āgi=nniṉr-ilaṅgu-
+क्रम-पारगन् परान्तकन् परमवैष्णवन्=राण्=आगि=न्निऩ्र्-इलङ्गु-
 
-m maṇi-niṉ-muḍi nila-mannava=Neḍuñjaḍaiyaṟku rājya-varṣam pa-
+म् मणि-निऩ्-मुडि निल-मन्नव=नेडुञ्जडैयऱ्कु राज्य-वर्षम् प-
 
-dinēḻāvadu pār-paṭṭu=ccelā-nirka=ppinṉaiyun=dharmmamēy taṇakk=e-
+दिनेळावदु पार्-पट्टु=च्चेला-निर्क=प्पिन्ऩैयुन्=धर्म्ममेय् तणक्क्=ए-
 
-nṟuṅ=karmmam=āga=ttan karudi Magadham=eṉṉun=naṉ-nāṭṭuṇ=mahīdēva-
+न्ऱुङ्=कर्म्मम्=आग=त्तन् करुदि मगधम्=एऩ्ऩुन्=नऩ्-नाट्टुण्=महीदेव-
 
-rkku vagukkappaṭṭa Śabdaḷ eṉṉuṅ-grāmattuḷ Vidyā-dēvatai yā-
+र्क्कु वगुक्कप्पट्ट शब्दऌ एऩ्ऩुङ्-ग्रामत्तुऌ विद्या-देवतै या-
 
-l virumbappaḍum Bhārggava-gōtra-sambhūtan Āśvalāyana-sūtra-
+ल् विरुम्बप्पडुम् भार्ग्गव-गोत्र-सम्भूतन् आश्वलायन-सूत्र-
 
-ttu Bahvṛjan Sīhu-Miśraṟku magaṇ=āgi yajña-vidyai-ōḍ=eñ-
+त्तु बह्वृजन् सीहु-मिश्रऱ्कु मगण्=आगि यज्ञ-विद्यै-ओड्=एञ्-
 
-jāda-śāstraṅgaḷai=kkarai-kaṇḍa Sujjaṭa-Bhaṭṭaṟku=Tteṇ-Kaḷa-
+जाद-शास्त्रङ्गऌऐ=क्करै-कण्ड सुज्जट-भट्टऱ्कु=त्तेण्-कऌअ-
 
-vaḻi-nāṭṭu Vēḷaṅguḍiyai=ppaṇḍai=ttaṇ paḻam=bē
+वळि-नाट्टु वेऌअङ्गुडियै=प्पण्डै=त्तण् पळम्=बे
 
-r nīkki Śrīvara-maṅgalam=eṉa=ppiyar=iṭṭu brahma-dēyam=ā-
+र् नीक्कि श्रीवर-मङ्गलम्=एऩ=प्पियर्=इट्टु ब्रह्म-देयम्=आ-
 
-ga=kkāraṇmaiyum mīyāṭciyum uḷḷ-aḍaṅga sarvva-
+ग=क्कारण्मैयुम् मीयाट्चियुम् उऌऌ-अडङ्ग सर्व्व-
 
-parihāram=āga=nṉīrōḍ=aṭṭi=kkuḍukkappaṭṭadu [||*] mar-
+परिहारम्=आग=न्ऩीरोड्=अट्टि=क्कुडुक्कप्पट्टदु ॥ मर्-
 
-r=idan peru-nāng=ellai [|*] kīl-ellai Nilaikāṇima-
+र्=इदन् पेरु-नान्ग्=एल्लै । कील्-एल्लै निलैकाणिम-
 
-ṅgalatt=ellaikkum Miḷandiyaṅguḍi ellaikkum
+ङ्गलत्त्=एल्लैक्कुम् मिऌअन्दियङ्गुडि एल्लैक्कुम्
 
-mēkkun-teṉṉ-ellai Perumagaṟrūr-ellaikkuṅ=Kaḷḷ-
+मेक्कुन्-तेऩ्ऩ्-एल्लै पेरुमगऱ्रूर्-एल्लैक्कुङ्=कऌऌ-
 
-kkuḍi ellaikkum vaḍakku=maṇṇiya-śīr=mmē-
+क्कुडि एल्लैक्कुम् वडक्कु=मण्णिय-शीर्=म्मे-
 
-l-ellai Kaḍambaṅguḍi ellaikkum Kuraṅguḍi
+ल्-एल्लै कडम्बङ्गुडि एल्लैक्कुम् कुरङ्गुडि
 
-ellaikkuṅ=kīḻakkum vaḍav-ellai Kārāja-
+एल्लैक्कुङ्=कीळक्कुम् वडव्-एल्लै काराज-
 
-vayal=ellaikku=tterkumm=ivv-iśaitta pe-
+वयल्=एल्लैक्कु=त्तेर्कुम्म्=इव्व्-इशैत्त पे-
 
-ru-nāṅg=ellai agattu=kkalluñ=gaḷḷyu=nā-
+रु-नाङ्ग्=एल्लै अगत्तु=क्कल्लुञ्=गऌऌयु=ना-
 
-ṭṭi maṇṇavaṉadu paṇiyiṉāl vaḍiv=amai-
+ट्टि मण्णवऩदु पणियिऩाल् वडिव्=अमै-
 
-ya piḍi śūḻndān Pāṇḍyaṟku mataṅgajāddhyakṣa-
+य पिडि शूळ्न्दान् पाण्ड्यऱ्कु मतङ्गजाद्ध्यक्ष-
 
-n Pāṇḍi-iḷaṅgō-maṅgala=ppēr-araiśaṇ=ā-
+न् पाण्डि-इऌअङ्गो-मङ्गल=प्पेर्-अरैशण्=आ-
 
-giya Koḷuvūr-kkūṟṟattu=Kkoḷuvūr=cca-
+गिय कोऌउवूर्-क्कूऱ्ऱत्तु=क्कोऌउवूर्=च्च-
 
-ṅgañ=Sirīdaran [|*] iṅg=idaṇukk=āṇattiy=ā-
+ङ्गञ्=सिरीदरन् । इङ्ग्=इदणुक्क्=आणत्तिय्=आ-
 
-y=ttāmra-śāsanañ=jeyvittāṇ vādya-gē-
+य्=त्ताम्र-शासनञ्=जेय्वित्ताण् वाद्य-गे-
 
-ya-saṁgītaṅgaḷāṇ=maliv=eydiya Vaṅga-
+य-संगीतङ्गऌआण्=मलिव्=एय्दिय वङ्ग-
 
-landai Vaidya-kulam viḷaṅga=ttōṉṟi ma-
+लन्दै वैद्य-कुलम् विऌअङ्ग=त्तोऩ्ऱि म-
 
-ṇṇavarku mahā-sāmantan=āy mārr-araiśarai
+ण्णवर्कु महा-सामन्तन्=आय् मार्र्-अरैशरै
 
-vali-tulaikkum Vīramaṅgala=ppēr-araiśa-
+वलि-तुलैक्कुम् वीरमङ्गल=प्पेर्-अरैश-
 
-n=āgiya Dhīrataran Mūrtti-Eyiṉaṉ [|*] marr=idaṇai=
+न्=आगिय धीरतरन् मूर्त्ति-एयिऩऩ् । मर्र्=इदणै=
 
-kkāttāraṇ malar-aḍi eṇ muḍi mēlaṇa e-
+क्कात्तारण् मलर्-अडि एण् मुडि मेलण ए-
 
-nṟu korṟavaṉēy paṇitt-aruḷ=tteṟr=eṉa
+न्ऱु कोर्ऱवऩेय् पणित्त्-अरुऌ=त्तेऱ्र्=एऩ
 
-tāmra-śāsanañ=jeyvittān || Brahmadēya-paripā-
+ताम्र-शासनञ्=जेय्वित्तान् ॥ ब्रह्मदेय-परिपा-
 
-lanād=ṛtē n=ānyad=asti bhuvi dharmma-sādhanam [|*] tasya c=āpaha-
+लनाद्=ऋते न्=आन्यद्=अस्ति भुवि धर्म्म-साधनम् । तस्य च्=आपह-
 
-raṇād=ṛtē tathā n=ānyad=asti bhuvi pāpa-sādhanam [||] Bahubhi-
+रणाद्=ऋते तथा न्=आन्यद्=अस्ति भुवि पाप-साधनम् [॥] बहुभि-
 
-r=vvasudhā dattā rājabhiś=Sagar-ādibhiḥ [|*] yasya yasya yadā bhū-
+र्=व्वसुधा दत्ता राजभिश्=सगर्-आदिभिः । यस्य यस्य यदा भू-
 
-mis=tasya tasya tadā phalam || na viṣaṁ viṣam=ity=āhur=brahmasvaṁ vi-
+मिस्=तस्य तस्य तदा फलम् ॥ न विषं विषम्=इत्य्=आहुर्=ब्रह्मस्वं वि-
 
-ṣam=ucyatē [|*] viṣam=ēkākinaṁ hanti brahmasvaṁ putra-pautri-
+षम्=उच्यते । विषम्=एकाकिनं हन्ति ब्रह्मस्वं पुत्र-पौत्रि-
 
-kam 75|| Brahmasva-rakṣaṇād=anyat=puṇya-mūlan=na vidyatē [|*] tasy=ātilaṅgha-
+कम् ७५॥ ब्रह्मस्व-रक्षणाद्=अन्यत्=पुण्य-मूलन्=न विद्यते । तस्य्=आतिलङ्घ-
 
-nād=anyat=pāpa-mūlan=na vidyatē ६ Paṇḍi=pperum-baṇai-kāraṉ ma-
+नाद्=अन्यत्=पाप-मूलन्=न विद्यते ६ पण्डि=प्पेरुम्-बणै-कारऩ् म-
 
-gaṉ Paṇḍi-pperum-baṇai-kāraṇ=āgiya Arikēsa-
+गऩ् पण्डि-प्पेरुम्-बणै-कारण्=आगिय अरिकेस-
 
-ri eḻuttu ||
+रि एळुत्तु ॥
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-स्वस्ति श्र्î . . . . . . . . . . . . . . कॅरळर् (लिनॆस् इन् थिस् चॊर्रॆस्पॊन्द् wइथ् थॊसॆ इन् नॊ. ३४)
+स्वस्ति श्री . . . . . . . . . . . . . . केरळर् (lines in this correspond with those in No. 34)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

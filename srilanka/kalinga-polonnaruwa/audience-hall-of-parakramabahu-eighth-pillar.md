@@ -8,9 +8,9 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-सिंह्âसनयॆ wæद्æ हुन् कल्æ कड-गॊस्ह्टियॆहि-
+सिंहासनयॆ wæद्æ हुन् कल्æ कड-गॊस्ह्टियॆहि-
 
-æत्तwउण्ट स्थ्âनययि.
+æत्तwउण्ट स्थानययि.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

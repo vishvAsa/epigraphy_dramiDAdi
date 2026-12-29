@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-फ़चॆ १
+Face 1
 
 स्वस्थि(ति) श्री ॥ छन्त्रा(द्रा)-
 

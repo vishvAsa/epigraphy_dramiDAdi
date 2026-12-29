@@ -10,7 +10,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-(१) ....न छ् छ अ (२) ....ण् कि ऴ (३) .......
+(१) ....न च् च अ (२) ....ण् कि ऴ (३) .......
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

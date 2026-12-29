@@ -12,7 +12,7 @@ unicode_script = "devanagari"
 
 (The rest illegible)
 
-बच्क्.—
+Back.—
 
 ऎनक्कुप्पि. . . . . न्द . लूऱ्कळुक्कुन् . . . . . रॆन् पेरिल् मल्लिनात दे . .
 

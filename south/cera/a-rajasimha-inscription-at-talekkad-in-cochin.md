@@ -8,49 +8,49 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-svasti. srī. irāyaciṅkap perumāṉaṭi
+स्वस्ति. स्री. इरायचिङ्कप् पॆरुमाऩटि
 
-kaḷāḷuṉāl tāḻaikkāṭṭuk kamaikkappaṭṭa vāṇikark
+कळाळुऩाल् ताऴैक्काट्टुक् कमैक्कप्पट्ट वाणिकर्क्
 
-kuṇarār avirōtattār̆ pīṭikai kaṭṭuvāṉ amaitta i
+कुणरार् अविरोतत्तार्̆ पीटिकै कट्टुवाऩ् अमैत्त इ
 
-ṭam:— ciṟupaḷḷi atiril mēr̆kku, pērālil vaṭak
+टम्:— चिऱुपळ्ळि अतिरिल् मेर्̆क्कु, पेरालिल् वटक्
 
-kuk, kaḷappaḷḷiyir̆ kiḻakku, kīḻt tirukkōyir̆ṟēvar
+कुक्, कळप्पळ्ळियिर्̆ किऴक्कु, कीऴ्त् तिरुक्कोयिर्̆ऱेवर्
 
-pūmikkutter̆ku. itiṉakattu ūrārār taṭukkavuntaṭu
+पूमिक्कुत्तॆर्̆कु. इतिऩकत्तु ऊरारार् तटुक्कवुन्तटु
 
-māṟavum pīṭikai kaṭṭiluk, tantaiyaiykko
+माऱवुम् पीटिकै कट्टिलुक्, तन्तैयैय्क्कॊ
 
-ṉṟu tāyaik kaḷattiram vaiccārāvō.
+ऩ्ऱु तायैक् कळत्तिरम् वैच्चारावो.
 
-irupatiṉkōl koṭṭir̆ku patiṉoḻi ney koṭuppatu
+इरुपतिऩ्कोल् कॊट्टिर्̆कु पतिऩॊऴि नॆय् कॊटुप्पतु
 
-pāṭṭamāṉār eṭuttukoḷvitu. aḳkālvaruñco
+पाट्टमाऩार् ऎटुत्तुकॊळ्वितु. अक़्काल्वरुञ्चॊ
 
-ṉṟa iṟaiyuntiṟaiyuṅ koḷvatu. ivakaṉ ceṉṟu
+ऩ्ऱ इऱैयुन्तिऱैयुङ् कॊळ्वतु. इवकऩ् चॆऩ्ऱु
 
 विलैयिट्ट सरक्कॆल्लारुङ् गॊळ्वदु. (The remaining lines—13 to 22—are in small characters.)
 
-ivvamaiñca vāṇiyaril maṇikkirāmattārāṉa cāttampakēṉum
+इव्वमैञ्च वाणियरिल् मणिक्किरामत्ताराऩ चात्तम्पकेऩुम्
 
-iravi kottaṉu ivarkaḷiruvarkku miraṇṭumūṟip pīṭikaiyā
+इरवि कॊत्तऩु इवर्कळिरुवर्क्कु मिरण्टुमूऱिप् पीटिकैया
 
-lun neyyillai. iraṇṭukuṭiyilirup ārkku eppērppaṭṭa i
+लुन् नॆय्यिल्लै. इरण्टुकुटियिलिरुप् आर्क्कु ऎप्पेर्प्पट्ट इ
 
-ṟaiyumillai. ikkaccattir̆ kuṭi
+ऱैयुमिल्लै. इक्कच्चत्तिर्̆ कुटि
 
-kku pantalk kāṇamun taṭṭārakkū
+क्कु पन्तल्क् काणमुन् तट्टारक्कू
 
-liyumillai. kaccattilkkuṭi
+लियुमिल्लै. कच्चत्तिल्क्कुटि
 
-ulkum ōṇanellum paṭaiviṉinelluṅ koṭukkakkaṭa
+उल्कुम् ओणनॆल्लुम् पटैविऩिनॆल्लुङ् कॊटुक्कक्कट
 
-var. taṭṭārakkūliyum ulkum aṉukūlañ ceytu (ka or) naṭattum
+वर्. तट्टारक्कूलियुम् उल्कुम् अऩुकूलञ् चॆय्तु (क ऒर्) नटत्तुम्
 
-vaṉmutal kōyil mutal kaccattil kuṭiyuṭaiya peṇṇu
+वऩ्मुतल् कोयिल् मुतल् कच्चत्तिल् कुटियुटैय पॆण्णु
 
-m piḷḷaiyu mataṉkku iṭamuṅ kaccattōṭokkum.
+म् पिळ्ळैयु मतऩ्क्कु इटमुङ् कच्चत्तोटॊक्कुम्.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

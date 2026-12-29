@@ -52,7 +52,7 @@ Pal-puli tātta-kūri.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-वॆङ्को-मलै कछ्छवनु सत्ति.
+वॆङ्को-मलै कच्चवनु सत्ति.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

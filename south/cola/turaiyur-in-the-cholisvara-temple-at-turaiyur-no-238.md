@@ -8,6 +8,15 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+१ स्वस्त्[इ] श्री [॥*] त्रिभुवणच्चक्कर[वत्]तिगळ् श्री-राजराजदेवऱ्कु याण्डु
+
+३वदु मीण-नायऱ्ऱु अपर-पक्षत्तु [ए]कादशि[यु]म् शणि-क्किलमैयुम् पॆऱ्ऱ
+
+शदैयत्तु ना[ळ्].
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 1 Svast[i] śrī [॥*] Tribhuvaṇachchakkara[vat]tigaḷ śrī-Rājarājadēvaṟku yāṇḍu
 
 3vadu Mīṇa-nāyaṟṟu apara-pakshattu [ē]kādaśi[yu]m Śaṇi-kkilamaiyum peṟṟa

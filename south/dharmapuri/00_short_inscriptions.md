@@ -19,7 +19,7 @@ Belgalla in line 1.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-[बीलिग]र इन् लिनॆ ४.
+[बीलिग]र in line 4.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -33,7 +33,7 @@ Belgalla in line 1.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-श्री कड्डिमुळ इन् लिनॆस् २-३.
+श्री कड्डिमुळ in lines 2-3.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

@@ -18,7 +18,7 @@ unicode_script = "devanagari"
 
 वन्नॆहि
 
-असॆळ्ä अव
+असॆळा अव
 
 विसॆविनी द-
 

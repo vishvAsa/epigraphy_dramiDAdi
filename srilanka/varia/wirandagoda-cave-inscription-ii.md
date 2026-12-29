@@ -8,9 +8,9 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-इइ. परुमक सुमन्â पुतह छुड सुमन
+इइ. परुमक सुमना पुतह चुड सुमन
 
-छ बत तिसगुतह छ [*तुदिस*] लेने सगस—
+च बत तिसगुतह च [*तुदिस*] लेने सगस—
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

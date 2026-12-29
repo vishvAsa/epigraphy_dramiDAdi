@@ -14,7 +14,7 @@ unicode_script = "devanagari"
 
 ब.....दॊरॆ अम्बल.........बयिरमङ्गलवन् पदिनय्-दूम्बु-कळनियु...
 
-तूम्बु-पाळु पत्तु पॆसु.....(उसुअल् फ़िनल् फ्रसॆस्) बरॆदॊन् कम्बि-ऊरन्
+तूम्बु-पाळु पत्तु पॆसु.....(usual final phrases) बरॆदॊन् कम्बि-ऊरन्
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

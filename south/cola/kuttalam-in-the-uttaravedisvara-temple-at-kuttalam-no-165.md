@@ -8,6 +8,17 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+स्वस्ति श्री [॥*] तिरिबुवणच्चक्-
+
+करवत्तिगळ् श्र्[ई]-विक्किरम-शो-
+
+ऴदेवऱ्कु याण्[डु] ऎट्टा[वदु मगर]-नायऱ्ऱु पूर्व्व-पक्षत्तु न-
+
+वमियुम् शनि-क्किल[मै]युम् [प्]ऎऱ्ऱ [अ]ऩुलत्तु-नाळ्.
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 Svasti śrī [॥*] Tiribuvaṇachchak-
 
 karavattigaḷ śr[ī]-Vikkirama-Śō-

@@ -24,7 +24,7 @@ unicode_script = "devanagari"
 
 छ-गावुण्डनुम् नल्लूर् ऎऱॆयंग-गावुण्ड . . . ळ्ळूर्-न्नाडॆ कॆल्-नाडॆ पॊऱग् ऎन्दु नुडियल्
 
-का. . . . . . (थॆ रॆस्त् इस् ऎफ़्फ़चॆद्).
+का. . . . . . (the rest is effaced).
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

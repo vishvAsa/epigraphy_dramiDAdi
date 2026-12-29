@@ -34,7 +34,7 @@ unicode_script = "devanagari"
 
 गाण वॊन्दुमं सङ्कर-जीयरिगॆ पञ्च-प्रधानमुं आ-यूर प्रभु .... अन्तॆ हॆग्गडॆयुं सहित-
 
-वागि धारा-पूर्व्वकं माडिकॊट्ट दत्ति (उसुअल् फ़िनल् फ्रसॆस् अन्द् वॆर्सॆ)
+वागि धारा-पूर्व्वकं माडिकॊट्ट दत्ति (usual final phrases and verse)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

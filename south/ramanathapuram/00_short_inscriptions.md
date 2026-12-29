@@ -37,7 +37,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-शिन्नछ्छेवकप्पॆरुमाळ् पिरियाविडै.
+शिन्नच्चेवकप्पॆरुमाळ् पिरियाविडै.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

@@ -24,7 +24,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-४ मान-सारः (बेलोw इन्स्. च्)
+४ मान-सारः (below Ins. C)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
@@ -66,7 +66,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-५ नय-परः (बेलोw इन्स्. द्)
+५ नय-परः (below Ins. D)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

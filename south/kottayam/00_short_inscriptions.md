@@ -24,7 +24,7 @@ Pāṇā kā aṇan koṭṭupiṭōn.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-उपाछण् [पाळि] छु[नाऱु] कॊट्टुपिटोन्.
+उपाचण् [पाळि] चु[नाऱु] कॊट्टुपिटोन्.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

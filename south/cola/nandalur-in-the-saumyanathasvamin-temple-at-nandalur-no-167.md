@@ -8,6 +8,15 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+१ स्व[स्ति] श्री [॥*] राजाधिराजदेवर्कु या[ण्डु १]२आवद्-आन हेमलम्बि-संवत्-
+
+सरत्तु मगर-नायर्ऱु पू[र्व्व]-पक्स्हत्तु [प्र]थमैयम्(युम्) शनि-क्किलम्-
+
+ऐयुम् पॆर्ऱ अविट्टत्तु नाळ्.
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 1 Sva[sti] śrī [॥*] Rājādhirājadēvarku yā[ṇḍu 1]2āvad-āna Hēmalambi-saṁvat-
 
 sarattu Magara-nāyarṟu pū[rvva]-pakshattu [pra]thamaiyam(yum) Śani-kkilam-

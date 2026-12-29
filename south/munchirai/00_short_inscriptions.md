@@ -30,7 +30,7 @@ aḷaruu māṇṭu āṉimātam e௨ pālakkoṭṭu teveṉ teveṉ paṭi-
 
 (नॊ. ५६ ऒफ़् १०९६).
 
-कूरु ळु आवणि मी क:उ तिरुमलै तण्टाल कुमारॆऩ् पल्पपऩापऩ्
+कूरु ळु आवणि मी कउ तिरुमलै तण्टाल कुमारॆऩ् पल्पपऩापऩ्
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

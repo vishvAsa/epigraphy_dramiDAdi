@@ -8,6 +8,19 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+|| स्वस्ति श्री [॥*] तिङ्गळ्=एर् . . . . . . . . .
+
+जयङ्कॊण्ड-शोऴन्=ऎन्नुम् मदि-कॆळु कोव्=इराजकेसरिपन्मर्=आन उडैयार् श्री-राजाधिराजदेव-
+
+र्क्कु याण्डु [२]६आवदु . . . . . . . . . . .
+
+. . . . . इम्याट्टै मीन-नायऱ्ऱु बुदऩ्-किऴ[म्]ऐ पॆऱ्ऱ उ-
+
+त्तिरत्ति=नाऩ्ऱु इरा.
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 || Svasti śrī [॥*] Tiṅgaḷ=ēr . . . . . . . . .
 
 Jayaṅkoṇḍa-Śōḻan=ennum madi-keḷu kōv=Irājakēsaripanmar=āna uḍaiyār śrī-Rājādhirājadēva-

@@ -10,6 +10,19 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
+स्वस्ति श्री [।] बीर-नॊळम्ब-
+
+न राज्यद नविलूर्-आळ् इळ्दु त[गडू]-
+
+र्ग्[ग्]ऎ बिळ्दि छॊगुत्-इळ्दु नॆगव पु[ं]-
+
+[ना]गं कळ्ळर् कादि सत्तं पुन्नाग-
+
+न् - अळियं भावुदॆयॆ
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
 Svasti Śrī [।] Bīra-Noḷamba-
 
 na rājyada Navilūr-āḷ iḷdu Ta[gaḍū]-

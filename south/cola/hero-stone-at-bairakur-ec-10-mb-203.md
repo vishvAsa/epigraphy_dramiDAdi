@@ -14,7 +14,7 @@ unicode_script = "devanagari"
 
 इक्किसि अऴ्कि सत्तन् अवङ्गॆ कल्-नाटु पॆर्म्माडिय सामन्तप्पन् कॊट्ट कऴनि
 
-ऒक्कण्डुगं कॆऱॆय कॆळगॆ . . . न्दादिङ्ग् उय्यल . . . पोपा (उसुअल् फ़िनल् फ्रसॆस्)
+ऒक्कण्डुगं कॆऱॆय कॆळगॆ . . . न्दादिङ्ग् उय्यल . . . पोपा (usual final phrases)
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

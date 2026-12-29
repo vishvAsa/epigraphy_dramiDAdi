@@ -131,7 +131,7 @@ The slave of Kaḍa Maḍabi .. .. .. .. .. ..
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-पिळियान्ä व्äसि वल्-जॆटुन्गॆ पिय-ग्äट्
+पिळियाना वासि वल्-जॆटुन्गॆ पिय-गाट्
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

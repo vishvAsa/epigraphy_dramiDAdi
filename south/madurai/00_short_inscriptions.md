@@ -38,7 +38,7 @@ Mā[t*]tireyi pon ko[l]vaṉ Atāṉ. Ends with a symbol.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-नार्पॊ एर् [छॆ] य . . [छॆ आ]य्छा(ऩ्)य्.
+नार्पॊ एर् [चॆ] य . . [चॆ आ]य्चा(ऩ्)य्.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

@@ -79,9 +79,9 @@ When he is seated on his Lion-throne, this is the place for the sheriffs.
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-सिञ्ह्âसनयॆ wæड्æ हुन् कल्æ सॆनॆwइरदुन्ट
+सिञ्हासनयॆ wæड्æ हुन् कल्æ सॆनॆwइरदुन्ट
 
-स्थ्âनययि.
+स्थानययि.
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

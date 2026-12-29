@@ -12,7 +12,7 @@ unicode_script = "devanagari"
 
 -वल् करन सल-व[डु]-ना-
 
--वन् क्äर्äवू गल् न्äवयि. [इइ*]
+-वन् कारावू गल् नावयि. [इइ*]
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

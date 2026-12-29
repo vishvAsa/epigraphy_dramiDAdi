@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-दण्ड्-अनत-नरेन्द्रेņअ
+दण्ड्-अनत-नरेन्द्रेण
 
 नरेन्द्रेन्-ऐस्ह कारितः []
 

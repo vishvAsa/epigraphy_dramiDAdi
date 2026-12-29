@@ -8,91 +8,91 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-hari srī [||*] e-
+हरि स्री ॥ ऎ-
 
-kāllam ६௱-
+काल्लम् ६௱-
 
-caya ḷu paṅkuṉi mī
+चय ळु पङ्कुऩि मी
 
-ya:uu pūva-pakṣattu
+यउउ पूव-पक्षत्तु
 
-ēkātaciyuḻa veḷ-
+एकातचियुऴ वॆळ्-
 
-ḷikkiḻamaiyum su-
+ळिक्किऴमैयुम् सु-
 
-ka-yomamum pe-
+क-यॊममुम् पॆ-
 
-r̆ṟa pūyattinnāḷ na-
+र्̆ऱ पूयत्तिन्नाळ् न-
 
-āñcanāṭṭukku kiḻā-
+आञ्चनाट्टुक्कु किऴा-
 
-rmaṅkalamāṉa cuhi-
+र्मङ्कलमाऩ चुहि-
 
-māṉameruc catuve-
+माऩमॆरुच् चतुवॆ-
 
-timaṅkalattu nayiṉā-
+तिमङ्कलत्तु नयिऩा-
 
-r matucūtaṉaviṇṇa-
+र् मतुचूतऩविण्ण-
 
-va remperumāṉuk-
+व रॆम्पॆरुमाऩुक्-
 
-ku pantiraṭip pūcai-
+कु पन्तिरटिप् पूचै-
 
-kku namakkārattukku
+क्कु नमक्कारत्तुक्कु
 
-muṭpaṭṭa vakaikku
+मुट्पट्ट वकैक्कु
 
-kīḻapperūr srīvīra-
+कीऴप्पॆरूर् स्रीवीर-
 
-iravi iravivanma ti-
+इरवि इरविवन्म ति-
 
-ruppāppūr mūttatiru-
+रुप्पाप्पूर् मूत्ततिरु-
 
 वडि यिरुन्दरुळिय (A few lines damaged.)
 
-ceytaṭi . . ṅyum
+चॆय्तटि . . ङ्युम्
 
-āka uce . . yum
+आक उचॆ . . युम्
 
-valikolli kiḻārma-
+वलिकॊल्लि किऴार्म-
 
-ṅkalam uḷḷiṭṭa par̆ṟi-
+ङ्कलम् उळ्ळिट्ट पर्̆ऱि-
 
-l paṭṭivāriyam pāci pa-
+ल् पट्टिवारियम् पाचि प-
 
-āṭṭam iṭaṅkai ūt-
+आट्टम् इटङ्कै ऊत्-
 
-taip pāṭṭam uḷḷiṭṭa vakai-
+तैप् पाट्टम् उळ्ळिट्ट वकै-
 
-yum ceṭṭikaḷ peri-
+युम् चॆट्टिकळ् पॆरि-
 
-l ulāvukāṭcai uṇṭi-
+ल् उलावुकाट्चै उण्टि-
 
-kai nūltaraku pākkutta-
+कै नूल्तरकु पाक्कुत्त-
 
-raku piṭikaikūli cekki-
+रकु पिटिकैकूलि चॆक्कि-
 
-ṟai taṟikkaṭamai ceṉai-
+ऱै तऱिक्कटमै चॆऩै-
 
-aṅkāṭi paccaippāṭ-
+अङ्काटि पच्चैप्पाट्-
 
-ṭam oli vaṇṇārppā-
+टम् ऒलि वण्णार्प्पा-
 
-ṟai koṭiyāyam paḷḷam,
+ऱै कॊटियायम् पळ्ळम्,
 
-maṇakkuṭi ūrpati yuḷ-
+मणक्कुटि ऊर्पति युळ्-
 
-ḷiṭṭa par̆ṟil vaḻiyāyamum
+ळिट्ट पर्̆ऱिल् वऴियायमुम्
 
-kūṭa nayiṉā[r*]ci paṇṭārat-
+कूट नयिऩा[र्*]चि पण्टारत्-
 
-til kaiyyāṇṭu ko-
+तिल् कैय्याण्टु कॊ-
 
-ṇṭu naṭakkumpaṭi kar̆-
+ण्टु नटक्कुम्पटि कर्̆-
 
-pitta pūcaikku amutu-
+पित्त पूचैक्कु अमुतु-
 
-paṭiyu maṭai a:uyum
+पटियु मटै अउयुम्
 
 नमक्कारम् पॆर् ऒऩ्ऱुक्कु (The writing stops with this).
 </details>

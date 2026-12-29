@@ -10,39 +10,39 @@ unicode_script = "devanagari"
 
 Here lieth the body of
 
-Major Peter Charles Ever . . . . .
+मजॊर् पॆतॆर् छर्लॆस् ऎवॆर् . . . . .
 
-in his Majes . . . . . . . .
+इन् हिस् मजॆस् . . . . . . . .
 
-Travancore . . . . . . . .
+त्रवन्चॊरॆ . . . . . . . .
 
-p . . . . . . . . . . . .
+प् . . . . . . . . . . . .
 
-being . . . . . . . . . . .
+बॆइन्ग् . . . . . . . . . . .
 
-inta yiṭattil
+इन्त यिटत्तिल्
 
-aṭakkappaṭṭa carīram tiruva-
+अटक्कप्पट्ट चरीरम् तिरुव-
 
-raṅkoṭṭu rācciyattil caṅkai-
+रङ्कॊट्टु राच्चियत्तिल् चङ्कै-
 
-ka poṟanta muṭitarikkappaṭṭa
+क पॊऱन्त मुटितरिक्कप्पट्ट
 
-makārācā avarkaḷ paṭai-
+मकाराचा अवर्कळ् पटै-
 
-ṟāṇukaḷil mecar pīttar cāṟa-
+ऱाणुकळिल् मॆचर् पीत्तर् चाऱ-
 
-llīcu evureṭṭu avarkaḷ veku
+ल्लीचु ऎवुरॆट्टु अवर्कळ् वॆकु
 
-nāḷāy cevukattile cevi-
+नाळाय् चॆवुकत्तिलॆ चॆवि-
 
-ttu yiruntu १ḷaeyaa ḷu puraṭṭa-
+त्तु यिरुन्तु १ळऎयअ ळु पुरट्ट-
 
-āci mī yaka:u maraṇamaṭainta-
+आचि मी यकउ मरणमटैन्त-
 
-ār . vayacu ṅayaṅa . oru pāmaṇṭalam
+आर् . वयचु ङयङ . ऒरु पामण्टलम्
 
-veṇṭikkoḷḷavum .
+वॆण्टिक्कॊळ्ळवुम् .
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>
