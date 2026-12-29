@@ -12,27 +12,27 @@ unicode_script = "devanagari"
 
 ऋषभम्
 
-[…] [लिस्त् ओफ़् स्वरस् प्रोबब्ल्य् दिस्प्लयेद् इन् चोलुम्न्स्]
+[…] [list of svaras probably displayed in columns]
 
 गान्धाऋअम्
 
-[…] [लिस्त् ओफ़् स्वरस् प्रोबब्ल्य् दिस्प्लयेद् इन् चोलुम्न्स्]
+[…] [list of svaras probably displayed in columns]
 
 पञ्चमम्
 
-[…] [लिस्त् ओफ़् स्वरस् प्रोबब्ल्य् दिस्प्लयेद् इन् चोलुम्न्स्]
+[…] [list of svaras probably displayed in columns]
 
 घैवतम्
 
-[…] [लिस्त् ओफ़् स्वरस् प्रोबब्ल्य् दिस्प्लयेद् इन् चोलुम्न्स्]
+[…] [list of svaras probably displayed in columns]
 
 निषादम्
 
-[…] [लिस्त् ओफ़् स्वरस् प्रोबब्ल्य् दिस्प्लयेद् इन् चोलुम्न्स्]
+[…] [list of svaras probably displayed in columns]
 
 मध्यमम्
 
-[…] [लिस्त् ओफ़् स्वरस् प्रोबब्ल्य् दिस्प्लयेद् इन् चोलुम्न्स्]
+[…] [list of svaras probably displayed in columns]
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

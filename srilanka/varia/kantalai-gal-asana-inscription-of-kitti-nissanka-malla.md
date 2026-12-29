@@ -92,7 +92,7 @@ unicode_script = "devanagari"
 
 [ब्] -डा हिन्दिना
 
-[च्] çइलासनययि [फ़िस्ह् स्य्म्बॊल्] [फ़िस्ह् स्य्म्बॊल्]
+[च्] çइलासनययि [fish symbol] [fish symbol]
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

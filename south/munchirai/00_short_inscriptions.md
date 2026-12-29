@@ -10,7 +10,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-(नॊ. ६० ऒफ़् १०९६).
+(No. 60 of 1096).
 
 अळरुउ माण्टु आऩिमातम् ऎ२ पालक्कॊट्टु तॆवॆऩ् तॆवॆऩ् पटि-
 </details>
@@ -28,7 +28,7 @@ aḷaruu māṇṭu āṉimātam e௨ pālakkoṭṭu teveṉ teveṉ paṭi-
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-(नॊ. ५६ ऒफ़् १०९६).
+(No. 56 of 1096).
 
 कूरु ळु आवणि मी कउ तिरुमलै तण्टाल कुमारॆऩ् पल्पपऩापऩ्
 </details>

@@ -138,7 +138,7 @@ unicode_script = "devanagari"
 
 कॊट्ट दति (here follow details of gift and usual final verse) स्थानिक . . . पति हिरिय-चक्कनम-
 
-जीय्य (ऒथॆर्स् नमॆद्) . . . . . मङ्गळ महा श्री
+जीय्य (others named) . . . . . मङ्गळ महा श्री
 </details>
 
 <details><summary>Original / Transliteration (Latn)</summary>

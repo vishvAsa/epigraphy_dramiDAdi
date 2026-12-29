@@ -8,7 +8,7 @@ unicode_script = "devanagari"
 
 <details open><summary>मूलम् (देवनागरी)</summary>
 
-स्वस्ति श्री पुकल्-मादु (थॆ रॆमैन्दॆर् चॊर्रॆस्पॊन्द्स् wइथ् थॆ नॊ. ७ ऒफ़् थिस् तलुक़्, दॊwन् तॊ) याण्डु ३५ आवदु
+स्वस्ति श्री पुकल्-मादु (the remainder corresponds with the No. 7 of this Taluq, down to) याण्डु ३५ आवदु
 
 ......
 </details>
